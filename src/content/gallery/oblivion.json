@@ -336,6 +336,80 @@
       ]
     },
     {
+      "slug": "vim-b0fa6353ece3",
+      "title": "Vim",
+      "kittingTypes": [
+        "Accent - Vim"
+      ],
+      "images": [
+        {
+          "alt": "Vim 이미지 1",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/oblivion/kit-b0fa6353ece3d1a5-gallery-0-abf6bafb006c-gallery-6x5-23e4efa7fd49-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/oblivion/kit-b0fa6353ece3d1a5-gallery-0-abf6bafb006c-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/oblivion/kit-b0fa6353ece3d1a5-gallery-0-abf6bafb006c-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/oblivion/kit-b0fa6353ece3d1a5-gallery-0-abf6bafb006c-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "alternate-function",
+      "title": "Alternate Function",
+      "kittingTypes": [
+        "Accent - Function"
+      ],
+      "images": [
+        {
+          "alt": "Alternate Function 이미지 1",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/oblivion/kit-963a86cf869192cf-gallery-0-bfbd60cffc9a-gallery-6x5-23e4efa7fd49-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/oblivion/kit-963a86cf869192cf-gallery-0-bfbd60cffc9a-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/oblivion/kit-963a86cf869192cf-gallery-0-bfbd60cffc9a-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/oblivion/kit-963a86cf869192cf-gallery-0-bfbd60cffc9a-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "extension",
       "title": "Extension",
       "kittingTypes": [

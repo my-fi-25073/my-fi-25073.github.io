@@ -123,6 +123,8 @@ const records = defineCollection({
         })).optional(),
         label: z.string().min(1),
         isFactoryConfiguration: z.literal(true).optional(),
+        donorDescription: z.string().min(1).optional(),
+        sharedCover: galleryImage.optional(),
         isStock: z.boolean().optional(),
         coverImageIndex: z.number().int().nonnegative().nullable().optional(),
         switchSpecifications: z.object({

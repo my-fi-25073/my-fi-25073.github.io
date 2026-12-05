@@ -53,6 +53,7 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
         <ul class="kl-gallery" data-gallery-role="archive">
           {tunings.map(({ label, href, tuning }) => <li set:html={renderGalleryCard({
             title: label, href, kind: 'switch', image: galleryImage(switchCoverImage(tuning), 'switch'),
+            metadata: [{ value: tuning.donorDescription }],
             placeholderLogo: galleryImage(placeholderLogo, 'vendor'),
           })} />)}
         </ul>

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "kind": "keycap-series",
+  "slug": "cadet",
+  "title": "Cadet",
+  "category": "keycaps",
+  "manufacturer": "XMI",
+  "profile": "Cherry-Clone",
+  "manufacturingProcess": "Dye Sub",
+  "sleeveStatus": null,
+  "createdAt": null,
+  "materials": [
+    "PBT"
+  ],
+  "colors": [],
+  "compatibility": [
+    "MX"
+  ],
+  "kits": [
+    {
+      "slug": "base",
+      "title": "Base",
+      "kittingTypes": [
+        "Base - Simple"
+      ],
+      "images": [
+        {
+          "alt": "Base 이미지 1",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/cadet/kit-aafbd5ffd4054102-gallery-0-b1fef64a4493-gallery-6x5-23e4efa7fd49-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/cadet/kit-aafbd5ffd4054102-gallery-0-b1fef64a4493-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/cadet/kit-aafbd5ffd4054102-gallery-0-b1fef64a4493-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/cadet/kit-aafbd5ffd4054102-gallery-0-b1fef64a4493-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "alt": "Cadet 이미지 1",
+      "presentation": "render",
+      "galleryVariants": [
+        {
+          "src": "/media/cadet/series-cfc23889a398bc97-gallery-0-fc2ead41ba11-gallery-6x5-5332ac4ca83a-640.webp",
+          "width": 640,
+          "height": 533
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/cadet/series-cfc23889a398bc97-gallery-0-fc2ead41ba11-640.avif",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/media/cadet/series-cfc23889a398bc97-gallery-0-fc2ead41ba11-1280.avif",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/media/cadet/series-cfc23889a398bc97-gallery-0-fc2ead41ba11-2400.avif",
+          "width": 2400,
+          "height": 1800
+        }
+      ]
+    }
+  ]
+}

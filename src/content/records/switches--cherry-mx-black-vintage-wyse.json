@@ -23,32 +23,27 @@
   },
   "tunings": [
     {
-      "label": "Wyse Vintage 35g · 205 G0",
+      "donorDescription": "DASCOM DAS 320 · 1993",
+      "label": "Wyse Vintage Black",
       "spring": {
-        "resolution": "selected",
-        "name": "Sprit Supreme 35g",
-        "status": null,
-        "specifications": {
-          "actuation_force": "25.5g",
-          "bottom_out_force": "35g",
-          "length": "13.75mm",
-          "spring_stage": "single-stage"
-        }
+        "resolution": "unknown",
+        "name": null,
+        "status": null
       },
       "isStock": false,
       "housingFit": {
-        "state": "applied",
-        "method": "film",
-        "material": "TX PET Film 0.150mm"
+        "state": "unknown",
+        "method": null,
+        "material": null
       },
       "lubrication": {
         "spring": {
-          "state": "applied",
-          "name": "Krytox GPL 105"
+          "state": "unknown",
+          "name": null
         },
         "stem": {
-          "state": "applied",
-          "name": "Krytox GPL 205 G0"
+          "state": "unknown",
+          "name": null
         }
       },
       "images": [
@@ -57,260 +52,26 @@
           "presentation": "render",
           "galleryVariants": [
             {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-0-80558b3fcd34-gallery-4x3-5332ac4ca83a-640.webp",
+              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-ef0e9a2eedb2-gallery-0-ee7ddf1908b3-gallery-4x3-5332ac4ca83a-640.webp",
               "width": 640,
               "height": 480
             }
           ],
           "variants": [
             {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-0-80558b3fcd34-640.avif",
+              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-ef0e9a2eedb2-gallery-0-ee7ddf1908b3-640.avif",
               "width": 640,
-              "height": 538
+              "height": 584
             },
             {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-0-80558b3fcd34-1280.avif",
-              "width": 1280,
-              "height": 1077
-            },
-            {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-0-80558b3fcd34-2400.avif",
-              "width": 1378,
-              "height": 1159
-            }
-          ]
-        },
-        {
-          "alt": "Cherry MX Black Vintage Wyse 사진 2",
-          "presentation": "photo",
-          "galleryVariants": [
-            {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-1-80b04553dc2a-gallery-4x3-23e4efa7fd49-640.webp",
-              "width": 640,
-              "height": 480
-            }
-          ],
-          "variants": [
-            {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-1-80b04553dc2a-640.avif",
-              "width": 640,
-              "height": 680
-            },
-            {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-1-80b04553dc2a-1280.avif",
-              "width": 1280,
-              "height": 1360
-            },
-            {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-1-80b04553dc2a-2400.avif",
-              "width": 1663,
-              "height": 1767
-            }
-          ]
-        },
-        {
-          "alt": "Cherry MX Black Vintage Wyse 사진 3",
-          "presentation": "photo",
-          "galleryVariants": [
-            {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-2-5557e18f6657-gallery-4x3-23e4efa7fd49-640.webp",
-              "width": 640,
-              "height": 480
-            }
-          ],
-          "variants": [
-            {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-2-5557e18f6657-640.avif",
-              "width": 640,
-              "height": 624
-            },
-            {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-2-5557e18f6657-1280.avif",
-              "width": 1280,
-              "height": 1249
-            },
-            {
-              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-2-5557e18f6657-2400.avif",
-              "width": 1807,
-              "height": 1763
+              "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-ef0e9a2eedb2-gallery-0-ee7ddf1908b3-1280.avif",
+              "width": 1272,
+              "height": 1161
             }
           ]
         }
       ],
-      "components": [
-        {
-          "role": "spring",
-          "kind": "spring",
-          "name": "Sprit Supreme 35g",
-          "manufacturer": "Sprit",
-          "series": "Supreme",
-          "force": "35g",
-          "specifications": [
-            {
-              "label": "Actuation",
-              "value": "25.5g"
-            },
-            {
-              "label": "Bottom-out",
-              "value": "35g"
-            },
-            {
-              "label": "Length",
-              "value": "13.75mm"
-            },
-            {
-              "label": "Stages",
-              "value": "single-stage"
-            }
-          ],
-          "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
-            "preserveColor": true,
-            "presentation": "icon",
-            "galleryVariants": [
-              {
-                "src": "/media/switches/tuning-components/component-7834e1c42f3828393a73db9910b29ba0598d9ffbcdcf1a08348fbf1d99c29128-gallery-4x3-5c6247caf940-640.webp",
-                "width": 640,
-                "height": 480
-              }
-            ],
-            "variants": [
-              {
-                "src": "/media/switches/tuning-components/component-7834e1c42f3828393a73db9910b29ba0598d9ffbcdcf1a08348fbf1d99c29128-640.avif",
-                "width": 640,
-                "height": 356
-              },
-              {
-                "src": "/media/switches/tuning-components/component-7834e1c42f3828393a73db9910b29ba0598d9ffbcdcf1a08348fbf1d99c29128-1280.avif",
-                "width": 1280,
-                "height": 711
-              },
-              {
-                "src": "/media/switches/tuning-components/component-7834e1c42f3828393a73db9910b29ba0598d9ffbcdcf1a08348fbf1d99c29128-2400.avif",
-                "width": 2048,
-                "height": 1138
-              }
-            ]
-          }
-        },
-        {
-          "role": "stem_lubricant",
-          "kind": "lubricant",
-          "name": "Krytox GPL 205 G0",
-          "manufacturer": "Krytox",
-          "series": null,
-          "force": null,
-          "specifications": [
-            {
-              "label": "Type",
-              "value": "Grease"
-            }
-          ],
-          "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
-            "preserveColor": true,
-            "presentation": "icon",
-            "galleryVariants": [
-              {
-                "src": "/media/switches/tuning-components/component-d51a412533c4712ff601b3ebfc273a3f8795bad3fcdb9555417582569972eaa9-gallery-4x3-b4dfa0792a62-640.webp",
-                "width": 640,
-                "height": 480
-              }
-            ],
-            "variants": [
-              {
-                "src": "/media/switches/tuning-components/component-d51a412533c4712ff601b3ebfc273a3f8795bad3fcdb9555417582569972eaa9-640.avif",
-                "width": 357,
-                "height": 123
-              }
-            ]
-          }
-        },
-        {
-          "role": "spring_lubricant",
-          "kind": "lubricant",
-          "name": "Krytox GPL 105",
-          "manufacturer": "Krytox",
-          "series": null,
-          "force": null,
-          "specifications": [
-            {
-              "label": "Type",
-              "value": "Oil"
-            }
-          ],
-          "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
-            "preserveColor": true,
-            "presentation": "icon",
-            "galleryVariants": [
-              {
-                "src": "/media/switches/tuning-components/component-d51a412533c4712ff601b3ebfc273a3f8795bad3fcdb9555417582569972eaa9-gallery-4x3-b4dfa0792a62-640.webp",
-                "width": 640,
-                "height": 480
-              }
-            ],
-            "variants": [
-              {
-                "src": "/media/switches/tuning-components/component-d51a412533c4712ff601b3ebfc273a3f8795bad3fcdb9555417582569972eaa9-640.avif",
-                "width": 357,
-                "height": 123
-              }
-            ]
-          }
-        },
-        {
-          "role": "gap_adjustment",
-          "kind": "material",
-          "name": "TX PET Film 0.150mm",
-          "manufacturer": "TX",
-          "series": null,
-          "force": null,
-          "specifications": [],
-          "image": {
-            "alt": "TX PET Film 0.150mm",
-            "presentation": "render",
-            "galleryVariants": [
-              {
-                "src": "/media/switches/tuning-components/component-86745f0edd0b73981999e6abc6b07d9f9e3ff40c70d10af38e5675e448cb1098-gallery-4x3-5332ac4ca83a-640.webp",
-                "width": 640,
-                "height": 480
-              }
-            ],
-            "variants": [
-              {
-                "src": "/media/switches/tuning-components/component-86745f0edd0b73981999e6abc6b07d9f9e3ff40c70d10af38e5675e448cb1098-640.avif",
-                "width": 640,
-                "height": 640
-              },
-              {
-                "src": "/media/switches/tuning-components/component-86745f0edd0b73981999e6abc6b07d9f9e3ff40c70d10af38e5675e448cb1098-1280.avif",
-                "width": 1254,
-                "height": 1254
-              }
-            ]
-          },
-          "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
-            "preserveColor": true,
-            "presentation": "icon",
-            "galleryVariants": [
-              {
-                "src": "/media/switches/tuning-components/component-e57ddda60baa3d4fb5c7710ac8622aa69032bf7a4d0e4a0ccd8cfef5c6b303e0-gallery-4x3-b4dfa0792a62-640.webp",
-                "width": 640,
-                "height": 480
-              }
-            ],
-            "variants": [
-              {
-                "src": "/media/switches/tuning-components/component-e57ddda60baa3d4fb5c7710ac8622aa69032bf7a4d0e4a0ccd8cfef5c6b303e0-640.avif",
-                "width": 425,
-                "height": 210
-              }
-            ]
-          }
-        }
-      ],
+      "components": [],
       "coverImageIndex": 0
     }
   ],
@@ -321,82 +82,21 @@
       "presentation": "render",
       "galleryVariants": [
         {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-0-80558b3fcd34-gallery-4x3-5332ac4ca83a-640.webp",
+          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-ef0e9a2eedb2-gallery-0-ee7ddf1908b3-gallery-4x3-5332ac4ca83a-640.webp",
           "width": 640,
           "height": 480
         }
       ],
       "variants": [
         {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-0-80558b3fcd34-640.avif",
+          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-ef0e9a2eedb2-gallery-0-ee7ddf1908b3-640.avif",
           "width": 640,
-          "height": 538
+          "height": 584
         },
         {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-0-80558b3fcd34-1280.avif",
-          "width": 1280,
-          "height": 1077
-        },
-        {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-0-80558b3fcd34-2400.avif",
-          "width": 1378,
-          "height": 1159
-        }
-      ]
-    },
-    {
-      "alt": "Cherry MX Black Vintage Wyse 사진 2",
-      "presentation": "photo",
-      "galleryVariants": [
-        {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-1-80b04553dc2a-gallery-4x3-23e4efa7fd49-640.webp",
-          "width": 640,
-          "height": 480
-        }
-      ],
-      "variants": [
-        {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-1-80b04553dc2a-640.avif",
-          "width": 640,
-          "height": 680
-        },
-        {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-1-80b04553dc2a-1280.avif",
-          "width": 1280,
-          "height": 1360
-        },
-        {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-1-80b04553dc2a-2400.avif",
-          "width": 1663,
-          "height": 1767
-        }
-      ]
-    },
-    {
-      "alt": "Cherry MX Black Vintage Wyse 사진 3",
-      "presentation": "photo",
-      "galleryVariants": [
-        {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-2-5557e18f6657-gallery-4x3-23e4efa7fd49-640.webp",
-          "width": 640,
-          "height": 480
-        }
-      ],
-      "variants": [
-        {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-2-5557e18f6657-640.avif",
-          "width": 640,
-          "height": 624
-        },
-        {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-2-5557e18f6657-1280.avif",
-          "width": 1280,
-          "height": 1249
-        },
-        {
-          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-18579c14cf6b-source-gallery-2-5557e18f6657-2400.avif",
-          "width": 1807,
-          "height": 1763
+          "src": "/media/switches/cherry-mx-black-vintage-wyse/182a440ce5aa1419-ef0e9a2eedb2-gallery-0-ee7ddf1908b3-1280.avif",
+          "width": 1272,
+          "height": 1161
         }
       ]
     }

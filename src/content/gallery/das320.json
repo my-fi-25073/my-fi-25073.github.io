@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "kind": "keycap-series",
+  "slug": "das320",
+  "title": "DAS320",
+  "category": "keycaps",
+  "manufacturer": "SP",
+  "profile": "DCS",
+  "manufacturingProcess": "Double Shot",
+  "sleeveStatus": "슬리브 없음",
+  "createdAt": null,
+  "materials": [
+    "ABS"
+  ],
+  "colors": [],
+  "compatibility": [
+    "MX"
+  ],
+  "kits": [
+    {
+      "slug": "base",
+      "title": "Base",
+      "kittingTypes": [
+        "Base - Standard"
+      ],
+      "images": [
+        {
+          "alt": "Base 이미지 1",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/das320/kit-00e21613b83c4c71-gallery-0-89667b5f53b1-gallery-6x5-23e4efa7fd49-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/das320/kit-00e21613b83c4c71-gallery-0-89667b5f53b1-640.avif",
+              "width": 640,
+              "height": 295
+            },
+            {
+              "src": "/media/das320/kit-00e21613b83c4c71-gallery-0-89667b5f53b1-1280.avif",
+              "width": 1280,
+              "height": 590
+            },
+            {
+              "src": "/media/das320/kit-00e21613b83c4c71-gallery-0-89667b5f53b1-2400.avif",
+              "width": 2400,
+              "height": 1106
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "alt": "DAS320 이미지 1",
+      "presentation": "render",
+      "galleryVariants": [
+        {
+          "src": "/media/das320/series-d85c99ada7ddef16-gallery-0-4f34df418a6e-gallery-6x5-5332ac4ca83a-640.webp",
+          "width": 640,
+          "height": 533
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/das320/series-d85c99ada7ddef16-gallery-0-4f34df418a6e-640.avif",
+          "width": 640,
+          "height": 533
+        },
+        {
+          "src": "/media/das320/series-d85c99ada7ddef16-gallery-0-4f34df418a6e-1280.avif",
+          "width": 1280,
+          "height": 1067
+        },
+        {
+          "src": "/media/das320/series-d85c99ada7ddef16-gallery-0-4f34df418a6e-2400.avif",
+          "width": 1374,
+          "height": 1145
+        }
+      ]
+    }
+  ]
+}

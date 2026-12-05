@@ -171,7 +171,7 @@ img { display: block; max-width: 100%; }
 .k-nav:is(.active,[aria-current]) { border-left-color: var(--k-ink); font-weight: var(--k-weight-strong); }
 [data-ui="media"] { display: block; width: 100%; padding: 0; border: 0; background: transparent; color: inherit; cursor: zoom-in; }
 [data-ui="text"] { --k-button-min-width: 0px; --k-button-padding: 0px; justify-content: flex-start; white-space: normal; text-align: start; }
-[data-ui="lightbox"] { --k-ink: var(--k-panel); --k-focus: var(--k-panel); --k-secondary-hover-bg: transparent; }
+[data-ui="lightbox"] { color-scheme: dark; }
 @media (prefers-reduced-motion: reduce) { .k-button-progress { animation: none; } }
 
 .k-tabs[aria-orientation="vertical"] { display: grid; gap: 0; border: 0; }

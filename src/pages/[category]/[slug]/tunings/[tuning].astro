@@ -50,6 +50,7 @@ const specificationImages = tuning.isStock || tuning.isFactoryConfiguration
         <span aria-hidden="true">←</span> {productTitle}
       </a>
       <h1>{label}</h1>
+      {tuning.donorDescription && <p class="switch-product-link">{tuning.donorDescription}</p>}
     </header>
 
     <ImageGallery images={detailImages} label={title} />

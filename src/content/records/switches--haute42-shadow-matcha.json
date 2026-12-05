@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "kind": "switch-product",
+  "slug": "haute42-shadow-matcha",
+  "title": "Haute42 Shadow Matcha",
+  "category": "switches",
+  "manufacturer": "Kailh",
+  "manufacturers": [
+    "Kailh"
+  ],
+  "footprintType": "Choc v2 (PG1353)",
+  "switchTypes": [
+    "Linear"
+  ],
+  "isFranken": false,
+  "catalogOrder": 1000000,
+  "tunings": [
+    {
+      "label": "Stock",
+      "spring": {
+        "resolution": "unknown",
+        "name": null,
+        "status": null
+      },
+      "isStock": true,
+      "isFactoryConfiguration": true,
+      "switchSpecifications": {
+        "actuationForce": "35g ± 10g",
+        "actuationTravel": "0.8mm ± 0.3mm",
+        "totalTravel": "1.8mm ± 0.3mm"
+      },
+      "housingFit": {
+        "state": "none",
+        "method": null,
+        "material": null
+      },
+      "lubrication": {
+        "spring": {
+          "state": "unknown",
+          "name": null
+        },
+        "stem": {
+          "state": "unknown",
+          "name": null
+        }
+      },
+      "images": [],
+      "components": [],
+      "coverImageIndex": null,
+      "sharedCover": {
+        "alt": "Haute42 Shadow Matcha 사진 1",
+        "presentation": "render",
+        "galleryVariants": [
+          {
+            "src": "/media/switches/haute42-shadow-matcha/fc20ce3dcf7d9fce-fc20ce3dcf7d-gallery-0-0e2ca6a334fa-cutout-bd2e8e38133d-gallery-4x3-cadb6405780e-640.webp",
+            "width": 640,
+            "height": 480
+          }
+        ],
+        "variants": [
+          {
+            "src": "/media/switches/haute42-shadow-matcha/fc20ce3dcf7d9fce-fc20ce3dcf7d-gallery-0-0e2ca6a334fa-cutout-bd2e8e38133d-640.avif",
+            "width": 640,
+            "height": 640
+          },
+          {
+            "src": "/media/switches/haute42-shadow-matcha/fc20ce3dcf7d9fce-fc20ce3dcf7d-gallery-0-0e2ca6a334fa-cutout-bd2e8e38133d-1280.avif",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "alt": "Haute42 Shadow Matcha 사진 1",
+      "presentation": "render",
+      "galleryVariants": [
+        {
+          "src": "/media/switches/haute42-shadow-matcha/fc20ce3dcf7d9fce-fc20ce3dcf7d-gallery-0-0e2ca6a334fa-cutout-bd2e8e38133d-gallery-4x3-cadb6405780e-640.webp",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/switches/haute42-shadow-matcha/fc20ce3dcf7d9fce-fc20ce3dcf7d-gallery-0-0e2ca6a334fa-cutout-bd2e8e38133d-640.avif",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "src": "/media/switches/haute42-shadow-matcha/fc20ce3dcf7d9fce-fc20ce3dcf7d-gallery-0-0e2ca6a334fa-cutout-bd2e8e38133d-1280.avif",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    }
+  ],
+  "manufacturerLogo": {
+    "alt": "Kailh logo",
+    "preserveColor": true,
+    "presentation": "icon",
+    "galleryVariants": [
+      {
+        "src": "/media/switches/manufacturer-logos/manufacturer-7125352fdfe715f10395338f3417c05777400ac0628aa243524857975a7ae7fd-gallery-4x3-b4dfa0792a62-640.webp",
+        "width": 640,
+        "height": 480
+      }
+    ],
+    "variants": [
+      {
+        "src": "/media/switches/manufacturer-logos/brand-e254d4762b59dd8b590c343706301e8fda8a5ae2b77748e2c83edd922bf568b1.webp",
+        "width": 640,
+        "height": 220
+      }
+    ]
+  },
+  "coverImageIndex": 0,
+  "coverIsProductImage": true
+}

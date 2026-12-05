@@ -21,9 +21,96 @@
     "sortOrder": 2,
     "isRepresentative": false
   },
-  "tunings": [],
+  "tunings": [
+    {
+      "donorDescription": "Cherry G80-1000 HAD/18 · 1990 (C32)",
+      "label": "West German Vintage Black",
+      "spring": {
+        "resolution": "unknown",
+        "name": null,
+        "status": null
+      },
+      "isStock": false,
+      "housingFit": {
+        "state": "unknown",
+        "method": null,
+        "material": null
+      },
+      "lubrication": {
+        "spring": {
+          "state": "unknown",
+          "name": null
+        },
+        "stem": {
+          "state": "unknown",
+          "name": null
+        }
+      },
+      "images": [
+        {
+          "alt": "Cherry Vintage 사진 1",
+          "presentation": "render",
+          "galleryVariants": [
+            {
+              "src": "/media/switches/cherry-vintage/6a1c5cef9eb0a302-0decc83afdf9-gallery-0-71d82c1a290d-gallery-4x3-5332ac4ca83a-640.webp",
+              "width": 640,
+              "height": 480
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/switches/cherry-vintage/6a1c5cef9eb0a302-0decc83afdf9-gallery-0-71d82c1a290d-640.avif",
+              "width": 640,
+              "height": 330
+            },
+            {
+              "src": "/media/switches/cherry-vintage/6a1c5cef9eb0a302-0decc83afdf9-gallery-0-71d82c1a290d-1280.avif",
+              "width": 1280,
+              "height": 660
+            },
+            {
+              "src": "/media/switches/cherry-vintage/6a1c5cef9eb0a302-0decc83afdf9-gallery-0-71d82c1a290d-2400.avif",
+              "width": 2400,
+              "height": 1238
+            }
+          ]
+        }
+      ],
+      "components": [],
+      "coverImageIndex": 0
+    }
+  ],
   "parts": [],
-  "images": [],
+  "images": [
+    {
+      "alt": "Cherry Vintage 사진 1",
+      "presentation": "render",
+      "galleryVariants": [
+        {
+          "src": "/media/switches/cherry-vintage/6a1c5cef9eb0a302-0decc83afdf9-gallery-0-71d82c1a290d-gallery-4x3-5332ac4ca83a-640.webp",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/switches/cherry-vintage/6a1c5cef9eb0a302-0decc83afdf9-gallery-0-71d82c1a290d-640.avif",
+          "width": 640,
+          "height": 330
+        },
+        {
+          "src": "/media/switches/cherry-vintage/6a1c5cef9eb0a302-0decc83afdf9-gallery-0-71d82c1a290d-1280.avif",
+          "width": 1280,
+          "height": 660
+        },
+        {
+          "src": "/media/switches/cherry-vintage/6a1c5cef9eb0a302-0decc83afdf9-gallery-0-71d82c1a290d-2400.avif",
+          "width": 2400,
+          "height": 1238
+        }
+      ]
+    }
+  ],
   "modelCover": {
     "alt": "MX Black",
     "presentation": "render",

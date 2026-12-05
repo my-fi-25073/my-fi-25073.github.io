@@ -351,6 +351,12 @@ export function initializeMultiSelects(root = document) {
         const text = document.createElement('span');
         text.textContent = option.textContent;
         row.append(checkbox, text);
+        // Keep focus inside the popup until the label's native click toggles its checkbox.
+        row.addEventListener('mousedown', event => {
+          if (event.button !== 0 || event.target === checkbox) return;
+          event.preventDefault();
+          if (!checkbox.disabled) checkbox.focus({ preventScroll: true });
+        });
         checkbox.addEventListener('change', () => {
           option.selected = checkbox.checked;
           synchronize();

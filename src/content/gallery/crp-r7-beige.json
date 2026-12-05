@@ -173,6 +173,34 @@
       ],
       "images": [
         {
+          "alt": "Alphas - Peacock 이미지 2",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/crp-r7-beige/kit-9fa96fe21d5c8e72-gallery-1-ec56b633a408-gallery-6x5-23e4efa7fd49-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/crp-r7-beige/kit-9fa96fe21d5c8e72-gallery-1-ec56b633a408-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/crp-r7-beige/kit-9fa96fe21d5c8e72-gallery-1-ec56b633a408-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/crp-r7-beige/kit-9fa96fe21d5c8e72-gallery-1-ec56b633a408-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        },
+        {
           "alt": "Alphas - Peacock 이미지 1",
           "presentation": "photo",
           "galleryVariants": [
@@ -330,6 +358,34 @@
       ],
       "images": [
         {
+          "alt": "Alphas - Greek 이미지 2",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/crp-r7-beige/kit-ff636addf31d2b0c-gallery-1-88804e98eec0-gallery-6x5-23e4efa7fd49-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/crp-r7-beige/kit-ff636addf31d2b0c-gallery-1-88804e98eec0-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/crp-r7-beige/kit-ff636addf31d2b0c-gallery-1-88804e98eec0-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/crp-r7-beige/kit-ff636addf31d2b0c-gallery-1-88804e98eec0-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        },
+        {
           "alt": "Alphas - Greek 이미지 1",
           "presentation": "photo",
           "galleryVariants": [
@@ -366,6 +422,34 @@
         "Alpha - Arabic"
       ],
       "images": [
+        {
+          "alt": "Alphas - Arabic 이미지 2",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/crp-r7-beige/kit-5c6664c70948462e-gallery-1-5893cb13061a-gallery-6x5-23e4efa7fd49-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/crp-r7-beige/kit-5c6664c70948462e-gallery-1-5893cb13061a-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/crp-r7-beige/kit-5c6664c70948462e-gallery-1-5893cb13061a-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/crp-r7-beige/kit-5c6664c70948462e-gallery-1-5893cb13061a-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        },
         {
           "alt": "Alphas - Arabic 이미지 1",
           "presentation": "photo",

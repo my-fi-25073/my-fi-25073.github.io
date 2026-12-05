@@ -54,13 +54,17 @@ function iconMarkup(kind) {
  */
 export function galleryImage(image, kind = 'switch') {
   if (!image) return null;
-  const variants = (image.galleryVariants ?? image.variants ?? []).toSorted((a, b) => a.width - b.width);
+  const fullKeycapPhoto = galleryProfile(kind) === 'keycap' && (image.presentation ?? image.mode) === 'photo';
+  const candidates = fullKeycapPhoto ? image.variants : image.galleryVariants;
+  const variants = (candidates ?? image.variants ?? image.galleryVariants ?? []).toSorted((a, b) => a.width - b.width);
   const first = variants[0];
   let src = image.galleryUrl ?? image.frameUrl ?? first?.src ?? image.url ?? image.thumbnailUrl ?? image.src;
+  if (fullKeycapPhoto) src = first?.src ?? image.thumbnailUrl ?? image.url ?? image.src ?? src;
   if (src?.startsWith('/media/')) {
     const url = new URL(src, 'http://keylog.local');
     if (url.searchParams.get('frame') === 'gallery') {
-      url.searchParams.set('aspect', galleryAspectRatio(kind));
+      if (fullKeycapPhoto) url.searchParams.delete('frame');
+      else url.searchParams.set('aspect', galleryAspectRatio(kind));
       src = url.pathname + url.search + url.hash;
     }
   }
@@ -73,7 +77,7 @@ export function galleryImage(image, kind = 'switch') {
     alt: image.alt ?? '',
     presentation: image.presentation ?? image.mode ?? (kind === 'vendor' ? 'icon' : kind === 'keyboard' ? 'photo' : 'render'),
     eager: image.eager === true,
-    framed: image.framed === true || Boolean(image.galleryUrl || image.galleryVariants?.length),
+    framed: !fullKeycapPhoto && (image.framed === true || Boolean(image.galleryUrl || image.galleryVariants?.length)),
     preserveColor: image.preserveColor === true,
     brandLabel: image.brandLabel,
     springLabel: image.springLabel,

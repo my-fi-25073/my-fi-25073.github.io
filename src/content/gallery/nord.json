@@ -29,24 +29,24 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-89192dc98249-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a7eaba5ea66e-gallery-6x5-23e4efa7fd49-640.webp",
               "width": 640,
               "height": 533
             }
           ],
           "variants": [
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-89192dc98249-640.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a7eaba5ea66e-640.avif",
               "width": 640,
               "height": 480
             },
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-89192dc98249-1280.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a7eaba5ea66e-1280.avif",
               "width": 1280,
               "height": 960
             },
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-89192dc98249-2400.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a7eaba5ea66e-2400.avif",
               "width": 2400,
               "height": 1800
             }
@@ -57,24 +57,24 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-706a63860b5f-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-ea1a2a082389-gallery-6x5-23e4efa7fd49-640.webp",
               "width": 640,
               "height": 533
             }
           ],
           "variants": [
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-706a63860b5f-640.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-ea1a2a082389-640.avif",
               "width": 640,
               "height": 480
             },
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-706a63860b5f-1280.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-ea1a2a082389-1280.avif",
               "width": 1280,
               "height": 960
             },
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-706a63860b5f-2400.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-ea1a2a082389-2400.avif",
               "width": 2400,
               "height": 1800
             }

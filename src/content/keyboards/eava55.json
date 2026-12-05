@@ -105,6 +105,34 @@
       "presentation": "photo",
       "galleryVariants": [
         {
+          "src": "/media/keyboards/eava55/66f273f0c1107292-gallery-0-a343564d2f3d-gallery-16x9-23e4efa7fd49-640.webp",
+          "width": 640,
+          "height": 360
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/eava55/66f273f0c1107292-gallery-0-a343564d2f3d-640.avif",
+          "width": 640,
+          "height": 268
+        },
+        {
+          "src": "/media/keyboards/eava55/66f273f0c1107292-gallery-0-a343564d2f3d-1280.avif",
+          "width": 1280,
+          "height": 537
+        },
+        {
+          "src": "/media/keyboards/eava55/66f273f0c1107292-gallery-0-a343564d2f3d-2400.avif",
+          "width": 2400,
+          "height": 1006
+        }
+      ]
+    },
+    {
+      "alt": "Eava55 사진 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
           "src": "/media/keyboards/eava55/66f273f0c1107292-source-gallery-0-db74ced7bfca-gallery-16x9-23e4efa7fd49-640.webp",
           "width": 640,
           "height": 360

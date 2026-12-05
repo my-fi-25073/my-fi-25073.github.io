@@ -5,7 +5,9 @@ import { publicSwitchTuningRoute } from './switch-tuning-route.mjs';
 
 export type SwitchTuning = DomainRecord['tunings'][number];
 
-export function switchCoverImage({ images, coverImageIndex }: DomainRecord | SwitchTuning) {
+export function switchCoverImage(record: DomainRecord | SwitchTuning) {
+  if ('sharedCover' in record && record.sharedCover) return record.sharedCover;
+  const { images, coverImageIndex } = record;
   return coverImageIndex === null ? undefined : images[coverImageIndex ?? 0];
 }
 

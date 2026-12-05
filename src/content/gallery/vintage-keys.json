@@ -31,21 +31,26 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/vintage-keys/kit-361600b571932ced-gallery-0-a018d79b3c75-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/vintage-keys/kit-361600b571932ced-gallery-0-fe985d7324d5-gallery-6x5-23e4efa7fd49-640.webp",
               "width": 640,
               "height": 533
             }
           ],
           "variants": [
             {
-              "src": "/media/vintage-keys/kit-361600b571932ced-gallery-0-a018d79b3c75-640.avif",
+              "src": "/media/vintage-keys/kit-361600b571932ced-gallery-0-fe985d7324d5-640.avif",
               "width": 640,
               "height": 480
             },
             {
-              "src": "/media/vintage-keys/kit-361600b571932ced-gallery-0-a018d79b3c75-1280.avif",
-              "width": 1024,
-              "height": 768
+              "src": "/media/vintage-keys/kit-361600b571932ced-gallery-0-fe985d7324d5-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/vintage-keys/kit-361600b571932ced-gallery-0-fe985d7324d5-2400.avif",
+              "width": 2400,
+              "height": 1800
             }
           ]
         },
@@ -86,21 +91,26 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/vintage-keys/kit-fa20097e5ac31d09-gallery-0-63a92fe7a4c0-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/vintage-keys/kit-fa20097e5ac31d09-gallery-0-ca7d5030a280-gallery-6x5-23e4efa7fd49-640.webp",
               "width": 640,
               "height": 533
             }
           ],
           "variants": [
             {
-              "src": "/media/vintage-keys/kit-fa20097e5ac31d09-gallery-0-63a92fe7a4c0-640.avif",
+              "src": "/media/vintage-keys/kit-fa20097e5ac31d09-gallery-0-ca7d5030a280-640.avif",
               "width": 640,
               "height": 853
             },
             {
-              "src": "/media/vintage-keys/kit-fa20097e5ac31d09-gallery-0-63a92fe7a4c0-1280.avif",
-              "width": 768,
-              "height": 1024
+              "src": "/media/vintage-keys/kit-fa20097e5ac31d09-gallery-0-ca7d5030a280-1280.avif",
+              "width": 1280,
+              "height": 1707
+            },
+            {
+              "src": "/media/vintage-keys/kit-fa20097e5ac31d09-gallery-0-ca7d5030a280-2400.avif",
+              "width": 2400,
+              "height": 3200
             }
           ]
         }
@@ -118,21 +128,26 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/vintage-keys/kit-4049576dff1f93c4-gallery-0-38a7cddce40b-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/vintage-keys/kit-4049576dff1f93c4-gallery-0-c13d14781dfe-gallery-6x5-23e4efa7fd49-640.webp",
               "width": 640,
               "height": 533
             }
           ],
           "variants": [
             {
-              "src": "/media/vintage-keys/kit-4049576dff1f93c4-gallery-0-38a7cddce40b-640.avif",
+              "src": "/media/vintage-keys/kit-4049576dff1f93c4-gallery-0-c13d14781dfe-640.avif",
               "width": 640,
               "height": 480
             },
             {
-              "src": "/media/vintage-keys/kit-4049576dff1f93c4-gallery-0-38a7cddce40b-1280.avif",
-              "width": 1024,
-              "height": 768
+              "src": "/media/vintage-keys/kit-4049576dff1f93c4-gallery-0-c13d14781dfe-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/vintage-keys/kit-4049576dff1f93c4-gallery-0-c13d14781dfe-2400.avif",
+              "width": 2400,
+              "height": 1800
             }
           ]
         },
@@ -174,21 +189,26 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/vintage-keys/kit-d8325b2797c791e0-gallery-0-0078baa7f9b1-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/vintage-keys/kit-d8325b2797c791e0-gallery-0-379bb846723c-gallery-6x5-23e4efa7fd49-640.webp",
               "width": 640,
               "height": 533
             }
           ],
           "variants": [
             {
-              "src": "/media/vintage-keys/kit-d8325b2797c791e0-gallery-0-0078baa7f9b1-640.avif",
+              "src": "/media/vintage-keys/kit-d8325b2797c791e0-gallery-0-379bb846723c-640.avif",
               "width": 640,
               "height": 480
             },
             {
-              "src": "/media/vintage-keys/kit-d8325b2797c791e0-gallery-0-0078baa7f9b1-1280.avif",
-              "width": 1024,
-              "height": 768
+              "src": "/media/vintage-keys/kit-d8325b2797c791e0-gallery-0-379bb846723c-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/vintage-keys/kit-d8325b2797c791e0-gallery-0-379bb846723c-2400.avif",
+              "width": 2400,
+              "height": 1800
             }
           ]
         },
@@ -234,21 +254,26 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/vintage-keys/kit-658b4a2fb909972b-gallery-0-04781d88f366-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/vintage-keys/kit-658b4a2fb909972b-gallery-0-00b90f05eb38-gallery-6x5-23e4efa7fd49-640.webp",
               "width": 640,
               "height": 533
             }
           ],
           "variants": [
             {
-              "src": "/media/vintage-keys/kit-658b4a2fb909972b-gallery-0-04781d88f366-640.avif",
+              "src": "/media/vintage-keys/kit-658b4a2fb909972b-gallery-0-00b90f05eb38-640.avif",
               "width": 640,
               "height": 480
             },
             {
-              "src": "/media/vintage-keys/kit-658b4a2fb909972b-gallery-0-04781d88f366-1280.avif",
-              "width": 1024,
-              "height": 768
+              "src": "/media/vintage-keys/kit-658b4a2fb909972b-gallery-0-00b90f05eb38-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/vintage-keys/kit-658b4a2fb909972b-gallery-0-00b90f05eb38-2400.avif",
+              "width": 2400,
+              "height": 1800
             }
           ]
         },
@@ -290,21 +315,95 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/vintage-keys/kit-67cc1e2f00bba168-gallery-0-557125ce4e7b-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/vintage-keys/kit-67cc1e2f00bba168-gallery-0-1902cc3fb985-gallery-6x5-23e4efa7fd49-640.webp",
               "width": 640,
               "height": 533
             }
           ],
           "variants": [
             {
-              "src": "/media/vintage-keys/kit-67cc1e2f00bba168-gallery-0-557125ce4e7b-640.avif",
+              "src": "/media/vintage-keys/kit-67cc1e2f00bba168-gallery-0-1902cc3fb985-640.avif",
               "width": 640,
               "height": 495
             },
             {
-              "src": "/media/vintage-keys/kit-67cc1e2f00bba168-gallery-0-557125ce4e7b-1280.avif",
+              "src": "/media/vintage-keys/kit-67cc1e2f00bba168-gallery-0-1902cc3fb985-1280.avif",
               "width": 1058,
               "height": 819
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "beige-2000s-7081f9e9a013",
+      "title": "Beige 2000s",
+      "kittingTypes": [
+        "Child - Indicator"
+      ],
+      "images": [
+        {
+          "alt": "Beige 2000s 이미지 1",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/vintage-keys/kit-7081f9e9a01358ca-gallery-0-be7705b042e4-gallery-6x5-23e4efa7fd49-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/vintage-keys/kit-7081f9e9a01358ca-gallery-0-be7705b042e4-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/vintage-keys/kit-7081f9e9a01358ca-gallery-0-be7705b042e4-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/vintage-keys/kit-7081f9e9a01358ca-gallery-0-be7705b042e4-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "beige-2000s-68c5d5a192bf",
+      "title": "Beige 2000s",
+      "kittingTypes": [
+        "Child - Indicator"
+      ],
+      "images": [
+        {
+          "alt": "Beige 2000s 이미지 1",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/vintage-keys/kit-68c5d5a192bf7c8d-gallery-0-4f18dc5741d6-gallery-6x5-23e4efa7fd49-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/vintage-keys/kit-68c5d5a192bf7c8d-gallery-0-4f18dc5741d6-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/vintage-keys/kit-68c5d5a192bf7c8d-gallery-0-4f18dc5741d6-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/vintage-keys/kit-68c5d5a192bf7c8d-gallery-0-4f18dc5741d6-2400.avif",
+              "width": 2400,
+              "height": 1800
             }
           ]
         }
