@@ -13,6 +13,64 @@ const icons = {
   vendor: '<path d="M3 13h26L26 5H6l-3 8Zm2 0v15h22V13M12 28V18h8v10M3 13c0 4 6 4 6 0 0 4 7 4 7 0 0 4 7 4 7 0 0 4 6 4 6 0"/>',
 };
 
+// Each gallery owns its drag session. Destinations are positions in its displayed order.
+export function galleryReorder(ids, move) {
+  let source;
+  let highlighted;
+  function clearHighlight() {
+    highlighted?.classList.remove('kit-drop-target');
+    highlighted = null;
+  }
+  return (card, id, focusTarget) => {
+    if (ids.length < 2) return;
+    card.draggable = true;
+    card.querySelectorAll('img, a').forEach(child => { child.draggable = false; });
+    card.addEventListener('dragstart', event => {
+      if (event.target.closest('[data-action-menu], button') && !focusTarget.contains(event.target)) {
+        event.preventDefault();
+        return;
+      }
+      source = id;
+      event.dataTransfer.effectAllowed = 'move';
+      event.dataTransfer.setData('text/plain', String(id));
+    });
+    card.addEventListener('dragover', event => {
+      if (source == null) return;
+      event.preventDefault();
+      event.stopPropagation();
+      event.dataTransfer.dropEffect = 'move';
+      clearHighlight();
+      if (source !== id) { highlighted = card; card.classList.add('kit-drop-target'); }
+    });
+    card.addEventListener('dragleave', () => { if (highlighted === card) clearHighlight(); });
+    card.addEventListener('drop', event => {
+      if (source == null) return;
+      event.preventDefault();
+      event.stopPropagation();
+      clearHighlight();
+      if (source !== id) move(source, ids.indexOf(id));
+      source = null;
+    });
+    card.addEventListener('dragend', () => { source = null; clearHighlight(); });
+    if (card.querySelector('[data-gallery-action="previous"]')) return;
+    const actions = document.createElement('div');
+    actions.className = 'kl-order-actions';
+    for (const step of [-1, 1]) {
+      const destination = ids.indexOf(id) + step;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'k-button';
+      button.dataset.iconOnly = '';
+      button.textContent = step < 0 ? '←' : '→';
+      button.setAttribute('aria-label', step < 0 ? 'Move earlier' : 'Move later');
+      button.disabled = destination < 0 || destination >= ids.length;
+      button.addEventListener('click', () => move(id, destination));
+      actions.append(button);
+    }
+    card.append(actions);
+  };
+}
+
 function escapeHtml(value) {
   return String(value ?? '').replace(/[&<>"']/gu, (character) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -54,16 +112,21 @@ function iconMarkup(kind) {
  */
 export function galleryImage(image, kind = 'switch') {
   if (!image) return null;
-  const fullKeycapPhoto = galleryProfile(kind) === 'keycap' && (image.presentation ?? image.mode) === 'photo';
-  const candidates = fullKeycapPhoto ? image.variants : image.galleryVariants;
+  const profile = galleryProfile(kind);
+  const original = image.variants?.[0] ?? image;
+  const wideKeyboard = profile === 'keyboard' && original.width && original.height
+    && original.width * 9 > original.height * 16;
+  const fullPhoto = (image.presentation ?? image.mode ?? (kind === 'keyboard' ? 'photo' : null)) === 'photo'
+    && (profile === 'keycap' || wideKeyboard);
+  const candidates = fullPhoto ? image.variants : image.galleryVariants;
   const variants = (candidates ?? image.variants ?? image.galleryVariants ?? []).toSorted((a, b) => a.width - b.width);
   const first = variants[0];
   let src = image.galleryUrl ?? image.frameUrl ?? first?.src ?? image.url ?? image.thumbnailUrl ?? image.src;
-  if (fullKeycapPhoto) src = first?.src ?? image.thumbnailUrl ?? image.url ?? image.src ?? src;
+  if (fullPhoto) src = first?.src ?? (wideKeyboard ? image.galleryUrl : null) ?? image.thumbnailUrl ?? image.url ?? image.src ?? src;
   if (src?.startsWith('/media/')) {
     const url = new URL(src, 'http://keylog.local');
     if (url.searchParams.get('frame') === 'gallery') {
-      if (fullKeycapPhoto) url.searchParams.delete('frame');
+      if (fullPhoto) url.searchParams.delete('frame');
       else url.searchParams.set('aspect', galleryAspectRatio(kind));
       src = url.pathname + url.search + url.hash;
     }
@@ -77,7 +140,7 @@ export function galleryImage(image, kind = 'switch') {
     alt: image.alt ?? '',
     presentation: image.presentation ?? image.mode ?? (kind === 'vendor' ? 'icon' : kind === 'keyboard' ? 'photo' : 'render'),
     eager: image.eager === true,
-    framed: !fullKeycapPhoto && (image.framed === true || Boolean(image.galleryUrl || image.galleryVariants?.length)),
+    framed: !fullPhoto && (image.framed === true || Boolean(image.galleryUrl || image.galleryVariants?.length)),
     preserveColor: image.preserveColor === true,
     brandLabel: image.brandLabel,
     springLabel: image.springLabel,

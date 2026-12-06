@@ -3,6 +3,8 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import DisplayFields from '../../components/DisplayFields.astro';
 import ImageGallery from '../../components/ImageGallery.astro';
 import Lightbox from '../../components/Lightbox.astro';
+import UsedKeyboards from '../../components/UsedKeyboards.astro';
+import FootprintView from '../../components/FootprintView.astro';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import { buildDomainFields } from '../../lib/domain-display';
 import { switchModelFamilies } from '../../lib/switch-models';
@@ -27,7 +29,6 @@ const record = records[0];
 if (!family && record.modelFamily) return Astro.redirect(`/switches/${record.modelFamily.slug}/`);
 const title = family ? record.modelFamily!.title : record.title;
 const fields = family ? [
-  { key: 'name', label: 'Name', value: title },
   ...['manufacturer','footprintType','switchTypes'].flatMap(key => {
     const values = [...new Set(records.flatMap(item => key === 'manufacturer' ? item.manufacturers??(item.manufacturer?[item.manufacturer]:[]) : key === 'footprintType' ? item.footprintType ? [item.footprintType] : [] : item.switchTypes))];
     const label = {manufacturer:'Manufacturer',footprintType:'Footprint',switchTypes:'Type'}[key]!;
@@ -47,6 +48,7 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
 <SiteLayout title={title}>
   <article class="detail shell">
     <header class="detail-header"><h1>{title}</h1></header>
+    {fields.length > 0 && <DisplayFields fields={fields} variant="detail" textFootprint />}
     {sections.map(({ label, tunings, placeholderLogo }) => (family || tunings.length > 0) && (
       <section class="record-section switch-tunings kl-gallery-scope" aria-label={label}>
         <div class="section-heading"><h2>{label}</h2></div>
@@ -59,15 +61,16 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
         </ul>
       </section>
     ))}
-    {!family && record.tunings.length === 0 && <ImageGallery images={record.images} label={title} />}
+    {!family && record.tunings.length === 0 && <div class="switch-photos"><ImageGallery images={record.images} label={title} compact /></div>}
     {!family && record.parts.length > 0 && (
       <dl class="product-parts" aria-label="Franken components">
         {record.parts.map((part) => <div><dt>{partLabels[part.role]}</dt><dd>{part.donor}</dd></div>)}
       </dl>
     )}
-    {fields.length > 0 && <section class="series-properties" aria-label="Switch information">
-      <DisplayFields fields={fields} variant="detail" />
-    </section>}
+    <UsedKeyboards kind="switch" componentHrefs={sections.flatMap(section => section.tunings.map(t => t.href))} />
+    {fields.filter(field => field.key === 'footprintType').map(field => (
+      <details class="k-disclosure record-section"><summary>{field.value} footprint</summary><FootprintView name={field.value} /></details>
+    ))}
   </article>
   <Lightbox />
 </SiteLayout>

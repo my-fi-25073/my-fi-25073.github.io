@@ -1,5 +1,6 @@
 import type { DisplayField } from './gallery-display';
 import collectionData from '../data/collections.json';
+import { mountNames } from '../../public/ui/keyboard-mount.mjs';
 import { groupsForCollectionView, matchesCollectionGroup, type CollectionManifest } from './collection-views';
 
 export interface KeyboardRecord {
@@ -72,7 +73,7 @@ export function buildKeyboardDetailFields(record: KeyboardRecord): DisplayField[
   return [
     ...dateField(record.lastBuiltAt),
     ...keyboardLayoutFields(record.layouts),
-    ...listField('mounts', '마운트', record.mounts.filter((label) => label !== '마운트')),
+    ...listField('mounts', '마운트', mountNames(record.mounts)),
     ...listField('plateMaterials', '보강판 재질', record.plates.filter((label) => plateMaterials.has(label))),
     ...listField('plateDesigns', '보강판 형태', record.plates.filter((label) => plateDesigns.has(label))),
     ...listField('plates', '보강판', record.plates.filter(

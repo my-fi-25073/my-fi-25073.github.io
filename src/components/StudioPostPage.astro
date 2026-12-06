@@ -3,6 +3,8 @@ import type { CollectionEntry } from 'astro:content';
 import ArticlePage from './ArticlePage.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import PhotoCollage from './PhotoCollage.astro';
+import Lightbox from './Lightbox.astro';
+import PhotologShare from './PhotologShare.astro';
 interface Props { post: CollectionEntry<'posts'> | CollectionEntry<'photoPosts'> }
 const {post}=Astro.props;
 const section=post.data.section;
@@ -13,16 +15,17 @@ const section=post.data.section;
     <header class="detail-header"><h1>{post.data.title}</h1>
       {post.data.title !== post.data.publishedAt.toISOString().slice(0, 10) &&
         <time>{post.data.publishedAt.toISOString().slice(0, 10)}</time>}
+      {section === 'photolog' && <PhotologShare />}
     </header>
     {post.data.body && <p class="post-body">{post.data.body}</p>}
     {section === 'photolog' && post.data.images.length > 0 && <PhotoCollage images={post.data.images}
       portraitColumn={post.id === 'photo-7217128b-0037-48c7-9b92-b49eceefe9b6'}
       fillLast={post.id === 'photo-c1d0637d-3616-408b-a2f2-8b8653fa4e92'} />}
     {section === 'buildlog' && post.data.images.length > 0 && <section class="post-album" aria-label="Photos">
-    <div class="album-track" tabindex={post.data.images.length > 1 ? 0 : undefined}>
+    <div class="album-track" data-image-gallery tabindex={post.data.images.length > 1 ? 0 : undefined}>
     {post.data.images.map((image, index) => {
       const variant = image.variants[image.variants.length - 1];
-      return <figure><img src={variant.src} width={variant.width} height={variant.height} alt={image.alt} loading={index ? 'lazy' : 'eager'} /></figure>;
+      return <figure><button class="image-gallery-button" type="button" data-ui="media" data-lightbox-open data-full={variant.src} data-alt={image.alt} aria-label={`Open photo ${index + 1}`}><img src={variant.src} width={variant.width} height={variant.height} alt={image.alt} loading={index ? 'lazy' : 'eager'} /></button></figure>;
     })}
     </div>
     {post.data.images.length > 1 && <div class="album-controls" hidden>
@@ -32,6 +35,7 @@ const section=post.data.section;
     </div>}
     </section>}
   </article>
+  {section === 'buildlog' && post.data.images.length > 0 && <Lightbox />}
 </SiteLayout>}
 <style>
   .post-body { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.7; }
@@ -40,6 +44,7 @@ const section=post.data.section;
   .album-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
   .album-track figure { flex: 0 0 100%; min-width: 0; margin: 0; display: grid; place-items: center; scroll-snap-align: start; }
   .album-track img { display: block; max-width: 100%; width: auto; height: auto; max-height: 75dvh; }
+  .album-track .image-gallery-button { width: fit-content; }
   .album-controls:not([hidden]) { display: flex; justify-content: center; align-items: center; gap: var(--k-space-3); }
 </style>
 <script>

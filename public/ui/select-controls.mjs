@@ -19,6 +19,15 @@ export function openSelect(select) {
 }
 export function closeSelect(select) { controllers.get(select)?.close(false); }
 
+export function selectedValuesInOrder(select) {
+  const selected = Array.from(select.selectedOptions, option => option.value);
+  const configuration = configurations.get(select);
+  if (!configuration?.selectionOrder) return selected;
+  configuration.selectionOrder = [...new Set([...configuration.selectionOrder, ...selected])]
+    .filter(value => selected.includes(value));
+  return [...configuration.selectionOrder];
+}
+
 export function copyTokens(source, target) {
   const style = getComputedStyle(source);
   for (const name of style) {
@@ -179,7 +188,7 @@ export function initializeSelects(root = document) {
       activeSelect?.close(false);
       opened = true;
       activeSelect = { trigger, panel, close, position: () => positionPopup(trigger, panel),
-        dismiss: () => configuration.commitOnDismiss !== false && highlighted >= 0 && !options[highlighted]?.action ? choose(highlighted, false) : close(false) };
+        dismiss: () => close(false) };
       copyTokens(trigger, panel);
       panel.hidden = false;
       trigger.setAttribute('aria-expanded', 'true');
@@ -245,8 +254,7 @@ export function initializeSelects(root = document) {
         const indices = enabledIndices();
         setHighlight(event.key === 'Home' ? indices[0] ?? -1 : indices.at(-1) ?? -1);
       } else if (event.key === 'Tab' && opened) {
-        if (configuration.commitOnDismiss !== false && highlighted >= 0 && !options[highlighted]?.action) choose(highlighted);
-        else close(false);
+        close(false);
       } else if (!searchable && event.key.length === 1 && !event.metaKey && !event.ctrlKey && !event.altKey) {
         event.preventDefault();
         if (!opened) open();
@@ -312,8 +320,49 @@ export function initializeMultiSelects(root = document) {
     lifetime.disposeWith(() => { close(false); panel.remove(); });
     lifetime.listen(document, 'keylog:popup-open', event => { if (event.detail !== trigger && opened) close(false); });
     lifetime.listen(select.form || select, 'reset', () => queueMicrotask(() => select.dispatchEvent(new Event('change'))));
+    const configuration = configurations.get(select);
+    const initialOrder = configuration?.selectionOrder?.slice();
+    const orderList = document.createElement('ol');
+    orderList.className = 'k-selection-order';
+    orderList.setAttribute('aria-label', 'Selected order');
+    if (initialOrder) lifetime.listen(select.form || select, 'reset', () => { configuration.selectionOrder = initialOrder.slice(); });
+    function renderOrder(selected) {
+      orderList.replaceChildren();
+      if (selected.length < 2) return;
+      selected.forEach((option, index) => {
+        const row = document.createElement('li');
+        const title = document.createElement('span');
+        title.textContent = option.textContent;
+        row.append(title);
+        for (const step of [-1, 1]) {
+          const target = index + step;
+          const move = document.createElement('button');
+          move.type = 'button';
+          move.className = 'k-button';
+          move.dataset.variant = 'quiet';
+          move.dataset.iconOnly = '';
+          move.textContent = step < 0 ? '↑' : '↓';
+          move.setAttribute('aria-label', 'Move ' + option.textContent + (step < 0 ? ' earlier' : ' later'));
+          move.disabled = target < 0 || target >= selected.length;
+          move.onclick = () => {
+            const order = selectedValuesInOrder(select);
+            [order[index], order[target]] = [order[target], order[index]];
+            configuration.selectionOrder = order;
+            select.dispatchEvent(new Event('change', { bubbles: true }));
+            const buttons = orderList.children[target].querySelectorAll('button');
+            const next = buttons[step < 0 ? 0 : 1];
+            (next.disabled ? orderList.children[target].querySelector('button:enabled') : next).focus();
+          };
+          row.append(move);
+        }
+        orderList.append(row);
+      });
+    }
     function synchronize() {
-      value.textContent = Array.from(select.selectedOptions).map(option => option.textContent).join(', ') || '선택';
+      const options = new Map(Array.from(select.selectedOptions, option => [option.value, option]));
+      const selected = selectedValuesInOrder(select).map(value => options.get(value));
+      const formatSelection = configurations.get(select)?.formatSelection;
+      value.textContent = (formatSelection ? formatSelection(selected) : selected.map(option => option.textContent).join(', ')) || select.dataset.placeholder || '선택';
       trigger.disabled = select.disabled;
       for (const attribute of ['aria-invalid', 'aria-describedby', 'aria-required']) {
         const value = attribute === 'aria-required' ? (select.required ? 'true' : null) : select.getAttribute(attribute);
@@ -321,6 +370,7 @@ export function initializeMultiSelects(root = document) {
       }
       if (select.disabled && opened) close(false);
       if (!opened) return;
+      if (initialOrder) renderOrder(selected);
       panel.querySelectorAll('input').forEach((checkbox, index) => {
         checkbox.checked = select.options[index].selected;
         checkbox.disabled = select.options[index].disabled && !(select.options[index].selected && select.options[index].hasAttribute('data-removable'));
@@ -341,6 +391,7 @@ export function initializeMultiSelects(root = document) {
       activeSelect = { trigger, panel, close, position: () => positionPopup(trigger, panel), dismiss: () => close(false) };
       copyTokens(trigger, panel);
       panel.replaceChildren();
+      if (initialOrder) panel.append(orderList);
       for (const option of select.options) {
         const group = option.parentElement;
         if (group?.tagName === 'OPTGROUP' && group.firstElementChild === option) {
@@ -366,7 +417,6 @@ export function initializeMultiSelects(root = document) {
         });
         checkbox.addEventListener('change', () => {
           option.selected = checkbox.checked;
-          synchronize();
           select.dispatchEvent(new Event('change', { bubbles: true }));
         });
         panel.append(row);
@@ -376,6 +426,7 @@ export function initializeMultiSelects(root = document) {
       hint.textContent = select.options.length ? '복수 선택 · Esc로 목록 닫기' : '선택할 항목이 없습니다.';
       panel.append(hint);
       panel.hidden = false;
+      synchronize();
       trigger.setAttribute('aria-expanded', 'true');
       positionPopup(trigger, panel);
       const first = panel.querySelector('input:not(:disabled)');
@@ -389,7 +440,7 @@ export function initializeMultiSelects(root = document) {
     });
     panel.addEventListener('keydown', event => {
       if (event.key !== 'Tab') return;
-      const controls = Array.from(panel.querySelectorAll('input:not(:disabled)'));
+      const controls = Array.from(panel.querySelectorAll('button:enabled, input:enabled'));
       const boundary = event.shiftKey ? controls[0] : controls.at(-1);
       if (document.activeElement === boundary) close();
     });

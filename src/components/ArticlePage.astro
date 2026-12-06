@@ -1,6 +1,7 @@
 ---
 import {render,type CollectionEntry} from 'astro:content';
 import SiteLayout from '../layouts/SiteLayout.astro';
+import PhotologShare from './PhotologShare.astro';
 import data from '../data/pcbs.json';
 interface Props {post:CollectionEntry<'posts'>}
 const {post}=Astro.props,{Content}=await render(post),section=post.data.section,label=section==='photolog'?'Photolog':'Buildlog';
@@ -9,7 +10,7 @@ const pcbs=post.data.pcbs.map(slug=>{const record=data.items.find(pcb=>pcb.slug=
 <SiteLayout title={post.data.title} description={post.data.description}>
   <article class="shell article">
     <a href={`/${section}/`}>← {label}</a>
-    <header class="detail-header"><h1>{post.data.title}</h1><time datetime={post.data.publishedAt.toISOString()}>{post.data.publishedAt.toISOString().slice(0,10)}</time></header>
+    <header class="detail-header"><h1>{post.data.title}</h1><time datetime={post.data.publishedAt.toISOString()}>{post.data.publishedAt.toISOString().slice(0,10)}</time>{section === 'photolog' && <PhotologShare />}</header>
     <div class="article-body"><Content/></div>
     {pcbs.length>0&&<section class="related"><h2>PCB</h2><ul>{pcbs.map(pcb=><li><a href={`/pcbs/${pcb.slug}/`}>{pcb.title}</a></li>)}</ul></section>}
   </article>

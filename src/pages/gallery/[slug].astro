@@ -5,6 +5,7 @@ import Lightbox from '../../components/Lightbox.astro';
 import DisplayFields from '../../components/DisplayFields.astro';
 import ImageGallery from '../../components/ImageGallery.astro';
 import KitGallery from '../../components/KitGallery.astro';
+import UsedKeyboards from '../../components/UsedKeyboards.astro';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import { buildSeriesFields, galleryDisplay } from '../../lib/gallery-display';
 
@@ -22,6 +23,7 @@ interface Props {
 
 const { entry } = Astro.props;
 const gallery = entry.data;
+const seriesHref = `/gallery/${gallery.slug}/`;
 const detailFields = buildSeriesFields(gallery, galleryDisplay.seriesDetail);
 ---
 
@@ -31,13 +33,20 @@ const detailFields = buildSeriesFields(gallery, galleryDisplay.seriesDetail);
       <h1>{gallery.title}</h1>
     </header>
 
-    <ImageGallery images={gallery.images} label={gallery.title} kind="keycap" />
-
-    <KitGallery seriesTitle={gallery.title} kits={gallery.kits} />
-
-    <section class="series-properties" aria-label="키캡 정보">
+    <section class="series-overview" aria-label="Series information">
+      {gallery.images.length > 0 && <div class="sleeve"><ImageGallery images={gallery.images} label={gallery.title} kind="keycap" compact /></div>}
       <DisplayFields fields={detailFields} variant="detail" />
     </section>
+    <KitGallery seriesSlug={gallery.slug} kits={gallery.kits} />
+    <UsedKeyboards kind="keycap" componentHrefs={[seriesHref, ...gallery.kits.map(kit => seriesHref + '#' + kit.slug)]} />
   </article>
   <Lightbox />
 </SiteLayout>
+<style>
+  .series-overview { display: flex; gap: var(--k-space-4); align-items: start; }
+  .sleeve { width: clamp(5rem, 16vw, 10rem); flex: none; }
+  .series-overview :global(dl) { flex: 1; min-width: 0; }
+  @media (max-width: 640px) {
+    .series-overview :global(.display-fields.is-detail) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--k-space-2); }
+  }
+</style>

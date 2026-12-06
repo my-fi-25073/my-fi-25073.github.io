@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import DisplayFields from '../../../../components/DisplayFields.astro';
 import ImageGallery from '../../../../components/ImageGallery.astro';
 import Lightbox from '../../../../components/Lightbox.astro';
+import UsedKeyboards from '../../../../components/UsedKeyboards.astro';
 import SiteLayout from '../../../../layouts/SiteLayout.astro';
 import { renderTuningComponent, tuningComponentRoleLabels } from '../../../../../public/ui/tuning-components.mjs';
 import {
@@ -15,18 +16,20 @@ export async function getStaticPaths() {
   const entries = await getCollection('records');
   return entries.flatMap(({ data: record }) => publicSwitchTunings(record).map(({ key, label, tuning }) => ({
     params: { category: 'switches', slug: record.slug, tuning: key },
-    props: { productTitle: record.modelFamily?.title ?? record.title, productSlug: record.modelFamily?.slug ?? record.slug, label, tuning },
+    props: { productTitle: record.modelFamily?.title ?? record.title, productSlug: record.modelFamily?.slug ?? record.slug, label, tuning, record },
   })));
 }
 
 interface Props {
+  record: import('../../../../lib/domain-display').DomainRecord;
   productTitle: string;
   productSlug: string;
   label: string;
   tuning: SwitchTuning;
 }
 
-const { productTitle, productSlug, label, tuning } = Astro.props;
+import { buildDomainFields } from '../../../../lib/domain-display';
+const { productTitle, productSlug, label, tuning, record } = Astro.props;
 const title = productTitle === label ? label : `${productTitle} · ${label}`;
 const components = tuning.components ?? [];
 const fields = buildSwitchTuningFields(tuning).filter(field => {
@@ -53,21 +56,20 @@ const specificationImages = tuning.isStock || tuning.isFactoryConfiguration
       {tuning.donorDescription && <p class="switch-product-link">{tuning.donorDescription}</p>}
     </header>
 
-    <ImageGallery images={detailImages} label={title} />
+    <div class="switch-overview">
+      {detailImages.length > 0 && <div class="switch-photos"><ImageGallery images={detailImages} label={title} compact /></div>}
+      <DisplayFields fields={[...buildDomainFields(record), ...fields]} variant="detail" textFootprint />
+    </div>
     {components.length > 0 && <section class="record-section kl-gallery-scope" aria-label="구성 부품">
       <div class="kl-gallery" data-gallery-role="relation">
         {components.map(component => <section class="k-tuning-component"><h2>{tuningComponentRoleLabels[component.role]}</h2><Fragment set:html={renderTuningComponent(component)} /></section>)}
       </div>
     </section>}
 
-    {fields.length > 0 && (
-      <section class="series-properties" aria-label="세팅 사양">
-        <DisplayFields fields={fields} variant="detail" />
-      </section>
-    )}
     {specificationImages.length > 0 && <section class="record-section" aria-label="Stock specifications">
       <ImageGallery images={specificationImages} label={`${productTitle} Stock specifications`} />
     </section>}
+    <UsedKeyboards kind="switch" componentHrefs={[`/switches/${record.slug}/tunings/${Astro.params.tuning}/`]} />
   </article>
   <Lightbox />
 </SiteLayout>
@@ -82,8 +84,4 @@ const specificationImages = tuning.isStock || tuning.isFactoryConfiguration
     font-size: 14px;
   }
 
-  .switch-product-link:hover {
-    text-decoration: underline;
-    text-underline-offset: .18em;
-  }
 </style>

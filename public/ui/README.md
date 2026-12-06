@@ -13,12 +13,16 @@
 
 버튼은 `k-button`과 `data-variant="primary|secondary|quiet|danger"`를 사용합니다. 아이콘 전용은 `data-icon-only`, 내비게이션은 `k-nav` 또는 `k-tab`, 사진 확대는 `data-ui="media"`입니다. 비동기 동작은 `setButtonBusy`로 폭과 상태를 유지합니다. 필터·정렬 도구에도 같은 컨트롤을 사용합니다.
 
-선택 목록과 작업 메뉴는 `k-popover` 표면과 공통 옵션 행 규격을 사용합니다. 벤더 검색과 저장된 보기 선택도 `select-controls.mjs`를 사용하며 별도 목록 버튼을 만들지 않습니다. 즉시 저장되는 선택은 `configureSelect`의 `commitOnDismiss: false`로 검색·Tab·외부 클릭에 의한 쓰기를 막습니다. 신규 항목 생성 여부는 호출자가 `createAction`으로 결정합니다.
+Studio와 공개 페이지에서 호버로 밑줄을 추가하거나 굵게 만들지 않습니다. 키보드 포커스는 공통 포커스 표시를 사용합니다.
+
+선택 목록과 작업 메뉴는 `k-popover` 표면과 공통 옵션 행 규격을 사용합니다. 벤더 검색과 저장된 보기 선택도 `select-controls.mjs`를 사용합니다. 단일 선택은 항목을 클릭하거나 키보드로 확정할 때 반영하며 Tab과 외부 클릭은 목록을 닫습니다. 신규 항목 생성 여부는 호출자가 `createAction`으로 결정합니다.
 
 스크롤바의 크기·막대·바탕색은 `--k-scrollbar-*` 토큰이 소유합니다. 페이지와 팝업에서 별도 스크롤바 CSS를 추가하지 않습니다. 제조사 표기는 등록된 로고 데이터와 `renderBrandMark` / `k-brand-mark`를 사용합니다.
 
 입력값의 원천은 native `input`, `select`, `textarea`입니다. 표시용 combobox·달력은 해당 값을 투영하며 취소, 비활성, 제한값, 필드 검증을 유지합니다. 프로그램에서 값을 바꾼 뒤에는 `change` 이벤트를 전달합니다. 숨겨진 원천 필드의 포커스는 `focusControl`, 폼 검증은 `validateForm`을 사용합니다. 브라우저 confirm과 reportValidity 대신 공통 확인창과 인라인 오류를 사용합니다.
 
 갤러리 목록에는 `kl-gallery`와 등록된 `data-gallery-role`을 지정합니다. 포함 영역은 `kl-gallery-scope`입니다. 카드 종류는 렌더러가 `data-gallery-profile`로 정합니다. 이미지의 원본·승인된 로고·가공 정책을 CSS에서 변경하지 않습니다.
+
+선택 순서에 의미가 있는 복수 선택은 `configureSelect`에 레코드의 `selectionOrder`를 전달하고 `selectedValuesInOrder`로 읽습니다. Mount는 이 순서로 조합명을 표시합니다. 선택지 목록의 순서는 Dropdown DB에서 관리합니다.
 
 확인 경로: 공개 `npm run verify`, Studio의 기존 UI·saved-view·gallery-media 테스트, 실제 폼 저장/재열기, 좁은 화면, 키보드 선택·취소. 파일 선택창과 IME 등 OS UI는 브라우저에 맡깁니다.

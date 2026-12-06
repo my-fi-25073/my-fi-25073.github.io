@@ -1,10 +1,12 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import type { DisplayField } from './gallery-display';
 import pcbCatalog from '../data/pcbs.json';
+import { kitPath } from './kit-path';
 import { buildSwitchTuningFields, publicSwitchTunings, switchCoverImage } from './switch-tuning-display';
 
 export type BuildComponentCover = CollectionEntry<'gallery'>['data']['images'][number];
 export interface BuildComponentPresentation {
+  href?: string;
   cover?: BuildComponentCover;
   placeholderLogo?: BuildComponentCover;
   productTitle?: string;
@@ -27,7 +29,7 @@ export async function loadBuildComponentCoverResolver() {
     const href = `/gallery/${gallery.slug}/`;
     components.set(href, { cover: gallery.images[0] });
     for (const kit of gallery.kits) {
-      components.set(`${href}#${kit.slug}`, { cover: kit.images[0] });
+      components.set(`${href}#${kit.slug}`, { href: kitPath(gallery.slug, kit.slug), cover: kit.images[0] });
     }
   }
   for (const { data: record } of switches) {

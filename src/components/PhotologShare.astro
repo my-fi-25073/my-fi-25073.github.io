@@ -1,0 +1,27 @@
+---
+const url = new URL(Astro.url.pathname, Astro.site).href;
+---
+<span class="photolog-share">
+  <button type="button" class="k-button" data-variant="quiet" data-post-url={url} aria-live="polite">Share</button>
+  <input hidden readonly type="url" value={url} aria-label="Photolog post link" />
+</span>
+<script>
+  for (const button of document.querySelectorAll<HTMLButtonElement>('[data-post-url]')) {
+    button.addEventListener('click', async () => {
+      const input = button.nextElementSibling as HTMLInputElement;
+      if (navigator.clipboard) {
+        try {
+          await navigator.clipboard.writeText(button.dataset.postUrl!);
+          input.hidden = true;
+          button.textContent = 'Link copied';
+          return;
+        } catch (error) {
+          if (!(error instanceof DOMException && error.name === 'NotAllowedError')) throw error;
+        }
+      }
+      input.hidden = false;
+      input.focus();
+      input.select();
+    });
+  }
+</script>

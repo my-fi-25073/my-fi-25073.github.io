@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import SiteLayout from '../../../../layouts/SiteLayout.astro';
+import ImageGallery from '../../../../components/ImageGallery.astro';
+import Lightbox from '../../../../components/Lightbox.astro';
+import UsedKeyboards from '../../../../components/UsedKeyboards.astro';
+export async function getStaticPaths() {
+  return (await getCollection('gallery')).flatMap(({data}) => data.kits.map(kit => ({
+    params: { slug: data.slug, kit: kit.slug }, props: { series: data.title, kit },
+  })));
+}
+const {series, kit} = Astro.props;
+const seriesHref = `/gallery/${Astro.params.slug}/`;
+---
+<SiteLayout title={`${series} · ${kit.title}`}>
+  <article class="detail shell">
+    <header class="detail-header">
+      <a class="k-link" href={seriesHref}>← {series}</a>
+      <h1>{kit.title}</h1>
+      {kit.kittingTypes.length > 0 && <p>{kit.kittingTypes.join(' · ')}</p>}
+    </header>
+    <div class="kit-overview">
+      {kit.images.length > 0 && <div class="kit-detail-photos"><ImageGallery images={kit.images} label={kit.title} kind="kit" compact /></div>}
+      <UsedKeyboards kind="keycap" componentHrefs={[seriesHref + '#' + kit.slug]} />
+    </div>
+  </article>
+  <Lightbox />
+</SiteLayout>
+<style>
+  .kit-detail-photos { max-width: 32rem; }
+  @media (min-width: 800px) {
+    .kit-overview { display: flex; align-items: start; gap: var(--k-space-6); }
+    .kit-detail-photos { flex: 1; }
+    .kit-overview > :global(section) { flex: 1; min-width: 0; margin-top: 0; }
+  }
+</style>

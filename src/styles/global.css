@@ -66,7 +66,6 @@ img { display: block; max-width: 100%; }
 
 .home-section + .home-section { margin-top: var(--k-section-space); }
 .home-section .section-heading a { display: inline-flex; min-height: 44px; align-items: center; color: var(--k-muted); font-size: 13px; }
-.home-section .section-heading a:hover { text-decoration: underline; }
 .recap-year-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
 .recap-chart { margin-bottom: 24px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
@@ -76,6 +75,13 @@ img { display: block; max-width: 100%; }
 .section-heading h2 { margin: 0; font-size: 18px; font-weight: 600; }
 .section-heading + .kl-gallery { margin-top: 16px; }
 .series-properties { margin-top: 24px; }
+.switch-overview { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--k-space-5); }
+.switch-overview > dl { flex: 1 1 18rem; min-width: 0; }
+.switch-photos { width: min(100%, 20rem); }
+@media (max-width: 640px) {
+  .switch-overview { flex-direction: column; }
+  .switch-overview > dl { order: -1; flex: auto; width: 100%; }
+}
 .display-fields.is-detail { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 24px; border-block: 1px solid var(--k-rule); }
 .display-fields.is-detail .display-field { padding: 12px 0; }
 .display-fields.is-detail dd { margin-top: 4px; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }

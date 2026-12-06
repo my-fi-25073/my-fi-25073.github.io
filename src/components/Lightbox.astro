@@ -22,6 +22,7 @@
     const count = dialog.querySelector('[data-lightbox-count]');
     const previous = dialog.querySelector('[data-lightbox-prev]');
     const next = dialog.querySelector('[data-lightbox-next]');
+    const photoKey = (trigger: HTMLElement) => trigger.dataset.full?.split('/media/').at(-1) ?? '';
     let current = 0;
     let origin: HTMLElement | null = null;
     let activeTriggers: HTMLElement[] = [];
@@ -43,9 +44,7 @@
       render();
     };
 
-    triggers.forEach((trigger) => {
-      trigger.addEventListener('click', (event) => {
-        event.preventDefault();
+    function openPhoto(trigger: HTMLElement) {
         const gallery = trigger.closest('[data-image-gallery]');
         activeTriggers = gallery
           ? [...gallery.querySelectorAll<HTMLElement>('[data-lightbox-open]')]
@@ -53,10 +52,18 @@
         current = activeTriggers.indexOf(trigger);
         origin = trigger;
         render();
-        dialog.showModal();
+        if (dialog instanceof HTMLDialogElement && !dialog.open) dialog.showModal();
         document.documentElement.classList.add('has-lightbox');
+    }
+    triggers.forEach((trigger) => {
+      trigger.addEventListener('click', (event) => {
+        event.preventDefault();
+        openPhoto(trigger);
       });
     });
+    const requested = new URL(location.href).searchParams.get('photo');
+    const initial = requested && triggers.find(trigger => photoKey(trigger) === requested);
+    if (initial) openPhoto(initial);
     previous?.addEventListener('click', () => move(-1));
     next?.addEventListener('click', () => move(1));
     dialog.addEventListener('keydown', (event) => {
@@ -65,6 +72,11 @@
     });
     dialog.addEventListener('close', () => {
       document.documentElement.classList.remove('has-lightbox');
+      const url = new URL(location.href);
+      if (url.searchParams.has('photo')) {
+        url.searchParams.delete('photo');
+        history.replaceState(history.state, '', url);
+      }
       if (origin instanceof HTMLElement) origin.focus();
     });
 

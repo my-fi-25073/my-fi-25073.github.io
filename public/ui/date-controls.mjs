@@ -182,8 +182,9 @@ export function initializeDates(root = document) {
           else if (event.key === 'Home') offset = -current.getUTCDay();
           else if (event.key === 'End') offset = 6 - current.getUTCDay();
           else if (event.key === 'PageUp' || event.key === 'PageDown') {
+            if (event.shiftKey) return;
             event.preventDefault();
-            moveMonth((event.key === 'PageUp' ? -1 : 1) * (event.shiftKey ? 12 : 1));
+            moveMonth(event.key === 'PageUp' ? -1 : 1);
             return;
           } else return;
           event.preventDefault();
@@ -239,7 +240,7 @@ export function initializeDates(root = document) {
     input.addEventListener('keydown', event => {
       if (event.isComposing) return;
       if (event.key === 'Enter') { event.preventDefault(); commit(input.value.trim()); }
-      else if (event.key === 'ArrowDown' && event.altKey) { event.preventDefault(); open(); }
+      else if (event.key === 'ArrowDown' && !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey) { event.preventDefault(); open(); }
       else if (event.key === 'Escape' && !opened) { input.value = native.value; setError(''); }
     });
     panel.addEventListener('keydown', event => {

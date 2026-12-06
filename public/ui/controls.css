@@ -13,10 +13,10 @@ img { display: block; max-width: 100%; }
 .k-button[data-variant="primary"] { background: var(--k-action-bg); border-color: var(--k-action-bg); color: var(--k-action-fg); }
 .k-button[data-variant="primary"]:is(:hover,[data-state="hover"]):not(:disabled) { background: var(--k-action-hover-bg); border-color: var(--k-action-hover-bg); }
 .k-button[data-variant="quiet"] { background: transparent; border-color: transparent; }
-.k-button[data-variant="quiet"]:is(:hover,[data-state="hover"]):not(:disabled) { background: transparent; text-decoration: underline; text-underline-offset: .3em; }
+.k-button[data-variant="quiet"]:is(:hover,[data-state="hover"]):not(:disabled) { background: transparent; }
 .k-button[data-variant="quiet"][data-icon-only]:is(:hover,[data-state="hover"]):not(:disabled) { background: var(--k-surface); text-decoration: none; }
 .k-button[data-variant="danger"] { color: var(--k-ink); background: transparent; border-color: transparent; }
-.k-button[data-variant="danger"]:is(:hover,[data-state="hover"]):not(:disabled) { background: var(--k-surface); text-decoration: underline; text-underline-offset: .3em; }
+.k-button[data-variant="danger"]:is(:hover,[data-state="hover"]):not(:disabled) { background: var(--k-surface); }
 .k-button:active:not(:disabled), .k-button[data-variant]:active:not(:disabled), .k-button[data-state="pressed"] { background: var(--k-ink); color: var(--k-panel); border-color: var(--k-ink); }
 .k-button[data-icon-only] { width: var(--k-control-height); min-width: var(--k-control-height); padding-inline: var(--k-space-2); }
 .k-button svg, .k-icon { width: var(--k-icon-size); height: var(--k-icon-size); flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
@@ -37,7 +37,6 @@ img { display: block; max-width: 100%; }
 .k-brand-mark { display: block; flex: none; width: auto; max-width: var(--k-brand-max-width); height: var(--k-brand-height); object-fit: contain; }
 :root[data-theme="dark"] .k-brand-heading .k-brand-mark { filter: url("./brand-contrast.svg#dark-ink"); }
 .k-brand-heading { display: flex; align-items: center; gap: var(--k-space-3); }
-.k-link:hover { text-decoration-thickness: 2px; }
 .k-field { display: grid; gap: var(--k-space-2); align-content: start; min-width: 0; }
 .k-field > span:first-child { font-size: var(--k-type-control); font-weight: var(--k-weight-strong); }
 .k-input, .k-textarea { min-height: var(--k-control-height); width: 100%; min-width: 0; padding: var(--k-field-padding-y) var(--k-space-3); color: var(--k-ink); border: var(--k-border-width) solid var(--k-field-border); border-radius: var(--k-control-radius); background: var(--k-field-background); font-family: var(--k-font); font-size: var(--k-field-font); line-height: 1.4; }
@@ -61,6 +60,10 @@ img { display: block; max-width: 100%; }
 .k-search-mark { display: grid; place-items: center; flex: none; width: calc(var(--k-icon-size) + var(--k-space-3)); padding-left: var(--k-space-3); color: var(--k-muted); }
 .k-search-clear[data-empty] { visibility: hidden; }
 .k-select-shell { min-width: 0; }
+.k-selection-order { list-style: none; margin: 0; padding: 0; }
+.k-selection-order:not(:empty) { margin-bottom: var(--k-space-2); border-bottom: var(--k-border-width) solid var(--k-rule); }
+.k-selection-order li { display: flex; align-items: center; padding-inline: var(--k-space-3); }
+.k-selection-order li > span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .k-select-trigger { display: flex; align-items: center; justify-content: space-between; gap: var(--k-control-gap); width: 100%; min-height: var(--k-control-height); padding: var(--k-field-padding-y) var(--k-space-3); color: var(--k-ink); background: var(--k-field-background); border: var(--k-border-width) solid var(--k-field-border); border-radius: var(--k-control-radius); font-family: var(--k-font); font-size: var(--k-field-font); line-height: 1.4; text-align: left; }
 .k-select-trigger:hover:not(:disabled), .k-select-trigger[aria-expanded="true"] { border-color: var(--k-ink); }
 .k-select-trigger:disabled { color: var(--k-muted); background: var(--k-surface); border-color: var(--k-rule); cursor: not-allowed; }
