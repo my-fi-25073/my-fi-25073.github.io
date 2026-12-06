@@ -2,7 +2,7 @@ import { galleryProfile, galleryAspectRatio } from './gallery-profiles.mjs';
 export { galleryAspectRatio } from './gallery-profiles.mjs';
 /**
  * @typedef {{src:string,width:number,height:number}} ImageVariant
- * @typedef {{src?:string,url?:string,thumbnailUrl?:string,galleryUrl?:string,frameUrl?:string,srcset?:string,sizes?:string,width?:number,height?:number,alt?:string,presentation?:'icon'|'photo'|'render',mode?:'icon'|'photo'|'render',eager?:boolean,framed?:boolean,fillFrame?:boolean,preserveColor?:boolean,brandLabel?:string,springLabel?:{series:string,force:string},variants?:ImageVariant[],galleryVariants?:ImageVariant[]}} GalleryImage
+ * @typedef {{src?:string,url?:string,thumbnailUrl?:string,galleryUrl?:string,frameUrl?:string,srcset?:string,sizes?:string,width?:number,height?:number,alt?:string,presentation?:'icon'|'photo'|'render',mode?:'icon'|'photo'|'render',eager?:boolean,framed?:boolean,fillFrame?:boolean,seriesBackground?:string,preserveColor?:boolean,brandLabel?:string,springLabel?:{series:string,force:string},variants?:ImageVariant[],galleryVariants?:ImageVariant[]}} GalleryImage
  * @typedef {{title:string,href?:string,image?:GalleryImage|null,placeholderLogo?:GalleryImage|null,kind?:string,metadata?:Array<{label?:string,value:unknown}>,attributes?:Record<string,unknown>,headingLevel?:number,previewImage?:GalleryImage|null,actions?:Array<{id:string,label:string}>,linkAttributes?:Record<string,unknown>}} GalleryCard
  */
 const icons = {
@@ -140,12 +140,33 @@ export function galleryImage(image, kind = 'switch') {
   };
 }
 
+// Backgrounds sampled from the original artwork for these reviewed series covers.
+const seriesArtworkBackgrounds = new Map([
+  ['48b65f00a22b', '#f6f6f6'], // Signature Plastics
+  ['58e96f5eaffc', '#f5f5f5'],
+  ['e24346e0b48a', '#f5f5f5'],
+  ['30c949fe9393', '#ffffff'], // KBDfans
+  ['e073080fad33', '#ffffff'], // PFU
+  ['aec04dc6ca7b', '#ffffff'], // Kailh
+  ['522c8e25edfa', '#ffffff'], // Chosfox
+  ['35b95939862c', '#ffffff'], // KLP diagram
+  ['fa65c9d06fe2', '#ffffff'], // CLP diagram
+  ['87cca4665ad1', '#f9c461'], // Cherry Vintage
+  ['cb41e66d0952', '#456656'], // PFF Verdant Retro
+  ['73dd0fbeb7b3', '#e7e5da'], // LCK Retro
+  ['5e31feedfdc7', '#ab1f33'], // NuPhy Coast
+  ['8ce065b18235', '#c1bdb7'], // MBK Engage
+]);
+
 /** Apply the series-list crop to the primary photo only. */
 export function keycapSeriesCover(image, manufacturer, sleeveStatus) {
   if (!image || (manufacturer === 'GMK' && sleeveStatus === '슬리브 있음')) {
     return galleryImage(image, 'keycap');
   }
   const original = galleryImage({ ...image, galleryUrl: undefined, frameUrl: undefined, galleryVariants: undefined }, 'keycap');
+  const digest = original.src?.match(/(?:\/media\/|-)([a-f0-9]{12})(?:[a-f0-9]{52}\?|-[0-9]+\.)/u)?.[1];
+  const seriesBackground = seriesArtworkBackgrounds.get(digest);
+  if (seriesBackground) return { ...original, seriesBackground };
   return { ...original, fillFrame: true };
 }
 
@@ -174,7 +195,10 @@ export function renderGalleryMedia(image, kind = 'switch', placeholderLogo = nul
   const value = galleryImage(image, kind);
   const src = safeUrl(value?.src);
   const mode = src && ['icon', 'photo', 'render'].includes(value.presentation) ? value.presentation : 'icon';
-  const imageHtml = src ? `<img${image?.fillFrame ? ' data-fit="cover"' : ''} src="${escapeHtml(src)}"${value.srcset ? ` srcset="${escapeHtml(value.srcset)}" sizes="${escapeHtml(value.sizes)}"` : ''}${value.width ? ` width="${Number(value.width)}"` : ''}${value.height ? ` height="${Number(value.height)}"` : ''} alt="${escapeHtml(value.alt)}" loading="${value.eager ? 'eager' : 'lazy'}" decoding="async">` : '';
+  const fit = image?.seriesBackground && /^#[0-9a-f]{6}$/iu.test(image.seriesBackground)
+    ? ` data-fit="artwork" style="background-color:${image.seriesBackground}"`
+    : image?.fillFrame ? ' data-fit="cover"' : '';
+  const imageHtml = src ? `<img${fit} src="${escapeHtml(src)}"${value.srcset ? ` srcset="${escapeHtml(value.srcset)}" sizes="${escapeHtml(value.sizes)}"` : ''}${value.width ? ` width="${Number(value.width)}"` : ''}${value.height ? ` height="${Number(value.height)}"` : ''} alt="${escapeHtml(value.alt)}" loading="${value.eager ? 'eager' : 'lazy'}" decoding="async">` : '';
   const logo = !src && iconKind(kind) !== 'switch' && placeholderLogo
     ? galleryImage({ ...placeholderLogo, galleryUrl: undefined, galleryVariants: undefined }, 'vendor') : null;
   const logoSrc = safeUrl(logo?.src);
