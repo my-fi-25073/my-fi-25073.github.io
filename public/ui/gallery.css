@@ -51,6 +51,7 @@
   border-color: transparent;
 }
 .kl-media > img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.kl-media > img[data-fit="cover"] { object-fit: cover; }
 .kl-media[data-media-kind="icon"] > img {
   width: var(--k-icon-occupancy-x); height: var(--k-icon-occupancy-y); object-fit: contain; filter: var(--k-silhouette, brightness(0));
 }

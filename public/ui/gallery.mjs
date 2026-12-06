@@ -2,7 +2,7 @@ import { galleryProfile, galleryAspectRatio } from './gallery-profiles.mjs';
 export { galleryAspectRatio } from './gallery-profiles.mjs';
 /**
  * @typedef {{src:string,width:number,height:number}} ImageVariant
- * @typedef {{src?:string,url?:string,thumbnailUrl?:string,galleryUrl?:string,frameUrl?:string,srcset?:string,sizes?:string,width?:number,height?:number,alt?:string,presentation?:'icon'|'photo'|'render',mode?:'icon'|'photo'|'render',eager?:boolean,framed?:boolean,preserveColor?:boolean,brandLabel?:string,springLabel?:{series:string,force:string},variants?:ImageVariant[],galleryVariants?:ImageVariant[]}} GalleryImage
+ * @typedef {{src?:string,url?:string,thumbnailUrl?:string,galleryUrl?:string,frameUrl?:string,srcset?:string,sizes?:string,width?:number,height?:number,alt?:string,presentation?:'icon'|'photo'|'render',mode?:'icon'|'photo'|'render',eager?:boolean,framed?:boolean,fillFrame?:boolean,preserveColor?:boolean,brandLabel?:string,springLabel?:{series:string,force:string},variants?:ImageVariant[],galleryVariants?:ImageVariant[]}} GalleryImage
  * @typedef {{title:string,href?:string,image?:GalleryImage|null,placeholderLogo?:GalleryImage|null,kind?:string,metadata?:Array<{label?:string,value:unknown}>,attributes?:Record<string,unknown>,headingLevel?:number,previewImage?:GalleryImage|null,actions?:Array<{id:string,label:string}>,linkAttributes?:Record<string,unknown>}} GalleryCard
  */
 const icons = {
@@ -140,6 +140,15 @@ export function galleryImage(image, kind = 'switch') {
   };
 }
 
+/** Apply the series-list crop to the primary photo only. */
+export function keycapSeriesCover(image, manufacturer, sleeveStatus) {
+  if (!image || (manufacturer === 'GMK' && sleeveStatus === '슬리브 있음')) {
+    return galleryImage(image, 'keycap');
+  }
+  const original = galleryImage({ ...image, galleryUrl: undefined, frameUrl: undefined, galleryVariants: undefined }, 'keycap');
+  return { ...original, fillFrame: true };
+}
+
 /** A manufacturer mark uses the approved source image without a gallery frame.
  * The adjacent heading owns its accessible name.
  * @param {GalleryImage|null|undefined} logo
@@ -165,7 +174,7 @@ export function renderGalleryMedia(image, kind = 'switch', placeholderLogo = nul
   const value = galleryImage(image, kind);
   const src = safeUrl(value?.src);
   const mode = src && ['icon', 'photo', 'render'].includes(value.presentation) ? value.presentation : 'icon';
-  const imageHtml = src ? `<img src="${escapeHtml(src)}"${value.srcset ? ` srcset="${escapeHtml(value.srcset)}" sizes="${escapeHtml(value.sizes)}"` : ''}${value.width ? ` width="${Number(value.width)}"` : ''}${value.height ? ` height="${Number(value.height)}"` : ''} alt="${escapeHtml(value.alt)}" loading="${value.eager ? 'eager' : 'lazy'}" decoding="async">` : '';
+  const imageHtml = src ? `<img${image?.fillFrame ? ' data-fit="cover"' : ''} src="${escapeHtml(src)}"${value.srcset ? ` srcset="${escapeHtml(value.srcset)}" sizes="${escapeHtml(value.sizes)}"` : ''}${value.width ? ` width="${Number(value.width)}"` : ''}${value.height ? ` height="${Number(value.height)}"` : ''} alt="${escapeHtml(value.alt)}" loading="${value.eager ? 'eager' : 'lazy'}" decoding="async">` : '';
   const logo = !src && iconKind(kind) !== 'switch' && placeholderLogo
     ? galleryImage({ ...placeholderLogo, galleryUrl: undefined, galleryVariants: undefined }, 'vendor') : null;
   const logoSrc = safeUrl(logo?.src);

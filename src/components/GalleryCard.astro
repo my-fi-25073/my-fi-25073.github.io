@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { galleryImage, renderGalleryCard } from '../../public/ui/gallery.mjs';
+import { galleryImage, keycapSeriesCover, renderGalleryCard } from '../../public/ui/gallery.mjs';
 import { buildSeriesFields, galleryDisplay } from '../lib/gallery-display';
 interface Props {
   gallery: CollectionEntry<'gallery'>['data'];
@@ -23,7 +23,7 @@ const metadata = buildSeriesFields(gallery, showProfile && !cardKeys.includes('p
 const searchText = [gallery.title, gallery.manufacturer ?? '', gallery.profile ?? '', ...gallery.kits.map((kit) => kit.title)].join(' ').toLocaleLowerCase('ko');
 const card = renderGalleryCard({
   title: gallery.title, href: `/gallery/${gallery.slug}/`, kind: 'keycap', headingLevel,
-  image: galleryImage(cover, 'keycap'), previewImage: galleryImage(kitPhoto, 'keycap'), metadata,
+  image: keycapSeriesCover(cover, gallery.manufacturer, gallery.sleeveStatus), previewImage: galleryImage(kitPhoto, 'keycap'), metadata,
   attributes: { 'data-archive-card': true, 'data-search': searchText, 'data-groups': JSON.stringify(groups) },
 });
 ---
