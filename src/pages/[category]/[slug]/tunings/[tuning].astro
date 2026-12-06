@@ -1,13 +1,10 @@
 ---
 import { getCollection } from 'astro:content';
-import DisplayFields from '../../../../components/DisplayFields.astro';
-import ImageGallery from '../../../../components/ImageGallery.astro';
+import SwitchTuningSpecs from '../../../../components/SwitchTuningSpecs.astro';
 import Lightbox from '../../../../components/Lightbox.astro';
 import UsedKeyboards from '../../../../components/UsedKeyboards.astro';
 import SiteLayout from '../../../../layouts/SiteLayout.astro';
-import { renderTuningComponent, tuningComponentRoleLabels } from '../../../../../public/ui/tuning-components.mjs';
 import {
-  buildSwitchTuningFields,
   publicSwitchTunings,
   type SwitchTuning,
 } from '../../../../lib/switch-tuning-display';
@@ -28,22 +25,9 @@ interface Props {
   tuning: SwitchTuning;
 }
 
-import { buildDomainFields } from '../../../../lib/domain-display';
 const { productTitle, productSlug, label, tuning, record } = Astro.props;
 const title = productTitle === label ? label : `${productTitle} · ${label}`;
-const components = tuning.components ?? [];
-const fields = buildSwitchTuningFields(tuning).filter(field => {
-  if (components.some(c=>c.role==='spring') && ['spring','initial_force','actuation_force','tactile_force','bottom_out_force','final_force','length','spring_stage'].includes(field.key)) return false;
-  if (components.some(c=>c.role==='stem_lubricant') && field.key==='stemLubrication') return false;
-  if (components.some(c=>c.role==='spring_lubricant') && field.key==='springLubrication') return false;
-  if (components.some(c=>c.role==='stem_lubricant') && components.some(c=>c.role==='spring_lubricant') && field.key==='lubrication') return false;
-  return true;
-});
-const detailImages = tuning.detailImageIndexes
-  ? tuning.detailImageIndexes.map((index) => tuning.images[index]).filter(Boolean)
-  : tuning.images;
-const specificationImages = tuning.isStock || tuning.isFactoryConfiguration
-  ? tuning.specificationImages ?? [] : [];
+
 ---
 
 <SiteLayout title={title}>
@@ -56,19 +40,7 @@ const specificationImages = tuning.isStock || tuning.isFactoryConfiguration
       {tuning.donorDescription && <p class="switch-product-link">{tuning.donorDescription}</p>}
     </header>
 
-    <div class="switch-overview">
-      {detailImages.length > 0 && <div class="switch-photos"><ImageGallery images={detailImages} label={title} compact /></div>}
-      <DisplayFields fields={[...buildDomainFields(record), ...fields]} variant="detail" textFootprint />
-    </div>
-    {components.length > 0 && <section class="record-section kl-gallery-scope" aria-label="구성 부품">
-      <div class="kl-gallery" data-gallery-role="relation">
-        {components.map(component => <section class="k-tuning-component"><h2>{tuningComponentRoleLabels[component.role]}</h2><Fragment set:html={renderTuningComponent(component)} /></section>)}
-      </div>
-    </section>}
-
-    {specificationImages.length > 0 && <section class="record-section" aria-label="Stock specifications">
-      <ImageGallery images={specificationImages} label={`${productTitle} Stock specifications`} />
-    </section>}
+    <SwitchTuningSpecs {record} {tuning} {title} includeProduct />
     <UsedKeyboards kind="switch" componentHrefs={[`/switches/${record.slug}/tunings/${Astro.params.tuning}/`]} />
   </article>
   <Lightbox />

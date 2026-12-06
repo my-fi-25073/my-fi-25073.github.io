@@ -64,7 +64,7 @@ const presets = requiredCollectionView(manifest, 'keyboard-all').view.projection
         <p class="visually-hidden" aria-live="polite">Results: <span data-result-count>{records.length}</span></p>
         <div data-keyboard-gallery>
     {displayGroups.map(({ label, records }) => (
-      <section class="archive-section kl-gallery-scope" aria-label={label ?? '키보드 목록'} data-archive-group>
+      <section class="archive-section kl-gallery-scope" aria-label={label ?? 'Keyboard list'} data-archive-group>
         {label && <div class="section-heading"><h2>{label}</h2></div>}
         <div class="gallery-grid kl-gallery" data-gallery-role="archive">
           {records.map((keyboard) => {
@@ -77,7 +77,7 @@ const presets = requiredCollectionView(manifest, 'keyboard-all').view.projection
       </section>
     ))}
     <template data-keyboard-preset-section>
-      <section class="archive-section kl-gallery-scope" aria-label="키보드 목록">
+      <section class="archive-section kl-gallery-scope" aria-label="Keyboard list">
         <div class="section-heading" hidden><h2></h2></div>
         <div class="gallery-grid kl-gallery" data-gallery-role="archive"></div>
       </section>

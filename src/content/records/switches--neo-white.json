@@ -23,7 +23,8 @@
         "status": null,
         "specifications": {
           "bottom_out_force": "58g",
-          "length": "21.5mm"
+          "length": "21.5mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Neo White 사진 1",
+          "alt": "Neo White Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Neo White 사진 2",
+          "alt": "Neo White Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -106,6 +107,10 @@
             {
               "label": "Length",
               "value": "21.5mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -135,7 +140,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Neo White 사진 1",
+      "alt": "Neo White Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -158,7 +163,7 @@
       ]
     },
     {
-      "alt": "Neo White 사진 2",
+      "alt": "Neo White Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

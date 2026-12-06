@@ -23,7 +23,8 @@
         "status": "partial",
         "specifications": {
           "actuation_force": "50g ± 10g",
-          "length": "15.5mm"
+          "length": "15.5mm",
+          "spring_type": "Middle"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Lofree Wizard 사진 1",
+          "alt": "Lofree Wizard Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -62,7 +63,7 @@
           ]
         },
         {
-          "alt": "Lofree Wizard 사진 2",
+          "alt": "Lofree Wizard Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -92,7 +93,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Lofree Wizard 사진 1",
+      "alt": "Lofree Wizard Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -110,7 +111,7 @@
       ]
     },
     {
-      "alt": "Lofree Wizard 사진 2",
+      "alt": "Lofree Wizard Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

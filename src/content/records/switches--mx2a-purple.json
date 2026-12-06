@@ -52,7 +52,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Purple 사진 1",
+          "alt": "MX2A Purple Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -70,7 +70,7 @@
           ]
         },
         {
-          "alt": "MX2A Purple 사진 2",
+          "alt": "MX2A Purple Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -98,7 +98,7 @@
           ]
         },
         {
-          "alt": "MX2A Purple 사진 3",
+          "alt": "MX2A Purple Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -133,7 +133,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "MX2A Purple 사진 1",
+      "alt": "MX2A Purple Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -151,7 +151,7 @@
       ]
     },
     {
-      "alt": "MX2A Purple 사진 2",
+      "alt": "MX2A Purple Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -179,7 +179,7 @@
       ]
     },
     {
-      "alt": "MX2A Purple 사진 3",
+      "alt": "MX2A Purple Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {

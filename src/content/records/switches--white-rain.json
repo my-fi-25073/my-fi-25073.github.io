@@ -43,7 +43,7 @@
       },
       "images": [
         {
-          "alt": "White Rain 사진 1",
+          "alt": "White Rain Photo 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -66,7 +66,7 @@
           ]
         },
         {
-          "alt": "White Rain 사진 2",
+          "alt": "White Rain Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -101,7 +101,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "White Rain 사진 1",
+      "alt": "White Rain Photo 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -124,7 +124,7 @@
       ]
     },
     {
-      "alt": "White Rain 사진 2",
+      "alt": "White Rain Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

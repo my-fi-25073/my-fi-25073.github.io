@@ -22,10 +22,10 @@
         "name": "Gateron Factory Spring 55g",
         "status": null,
         "specifications": {
-          "actuation_force": "60g ± 15g",
-          "bottom_out_force": "55g ± 5g",
+          "actuation_force": "60g",
+          "bottom_out_force": "55g",
           "length": "16.5mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Long"
         }
       },
       "isStock": true,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "LP NuPhy Moss 사진 1",
+          "alt": "LP NuPhy Moss Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "alt": "LP NuPhy Moss 사진 2",
+          "alt": "LP NuPhy Moss Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -99,23 +99,23 @@
           "name": "Gateron Factory Spring 55g",
           "manufacturer": "Gateron",
           "series": "Factory",
-          "force": "55g ± 5g",
+          "force": "55g",
           "specifications": [
             {
               "label": "Actuation",
-              "value": "60g ± 15g"
+              "value": "60g"
             },
             {
               "label": "Bottom-out",
-              "value": "55g ± 5g"
+              "value": "55g"
             },
             {
               "label": "Length",
               "value": "16.5mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Long"
             }
           ],
           "manufacturerLogo": {
@@ -145,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "LP NuPhy Moss 사진 1",
+      "alt": "LP NuPhy Moss Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "alt": "LP NuPhy Moss 사진 2",
+      "alt": "LP NuPhy Moss Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

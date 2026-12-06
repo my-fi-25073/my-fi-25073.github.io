@@ -44,7 +44,7 @@
       },
       "images": [
         {
-          "alt": "Bordeaux 사진 1",
+          "alt": "Bordeaux Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +67,7 @@
           ]
         },
         {
-          "alt": "Bordeaux 사진 2",
+          "alt": "Bordeaux Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -135,7 +135,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Bordeaux 사진 1",
+      "alt": "Bordeaux Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -158,7 +158,7 @@
       ]
     },
     {
-      "alt": "Bordeaux 사진 2",
+      "alt": "Bordeaux Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

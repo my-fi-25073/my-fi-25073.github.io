@@ -27,7 +27,7 @@
       ],
       "images": [
         {
-          "alt": "Blue Stripe 이미지 1",
+          "alt": "Blue Stripe Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -64,7 +64,7 @@
       ],
       "images": [
         {
-          "alt": "Extension 이미지 1",
+          "alt": "Extension Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -96,7 +96,7 @@
   ],
   "images": [
     {
-      "alt": "Blue Alert 이미지 1",
+      "alt": "Blue Alert Images 1",
       "presentation": "render",
       "galleryVariants": [
         {

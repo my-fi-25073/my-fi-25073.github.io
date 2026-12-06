@@ -28,7 +28,7 @@
       ],
       "images": [
         {
-          "alt": "Base 이미지 1",
+          "alt": "Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -56,7 +56,7 @@
           ]
         },
         {
-          "alt": "Base 이미지 2",
+          "alt": "Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -93,7 +93,7 @@
       ],
       "images": [
         {
-          "alt": "Classified 이미지 1",
+          "alt": "Classified Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -130,7 +130,7 @@
       ],
       "images": [
         {
-          "alt": "Eyes Only 이미지 1",
+          "alt": "Eyes Only Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -162,7 +162,7 @@
   ],
   "images": [
     {
-      "alt": "Redacted 이미지 1",
+      "alt": "Redacted Images 1",
       "presentation": "render",
       "galleryVariants": [
         {

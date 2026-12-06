@@ -32,7 +32,7 @@
           "actuation_force": "25.5g",
           "bottom_out_force": "35g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -53,7 +53,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Nixie 사진 1",
+          "alt": "MX2A Nixie Photo 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -81,7 +81,7 @@
           ]
         },
         {
-          "alt": "MX2A Nixie 사진 2",
+          "alt": "MX2A Nixie Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -121,8 +121,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -279,7 +279,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "MX2A Nixie 사진 1",
+      "alt": "MX2A Nixie Photo 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -307,7 +307,7 @@
       ]
     },
     {
-      "alt": "MX2A Nixie 사진 2",
+      "alt": "MX2A Nixie Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

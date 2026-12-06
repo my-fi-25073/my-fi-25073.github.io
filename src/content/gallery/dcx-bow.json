@@ -25,7 +25,7 @@
       ],
       "images": [
         {
-          "alt": "Base 이미지 1",
+          "alt": "Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -53,7 +53,7 @@
           ]
         },
         {
-          "alt": "Base 이미지 2",
+          "alt": "Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -85,7 +85,7 @@
   ],
   "images": [
     {
-      "alt": "DCX BoW 이미지 1",
+      "alt": "DCX BoW Images 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "alt": "DCX BoW 이미지 1",
+      "alt": "DCX BoW Images 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -141,7 +141,7 @@
       ]
     },
     {
-      "alt": "DCX BoW 이미지 2",
+      "alt": "DCX BoW Images 2",
       "presentation": "render",
       "galleryVariants": [
         {

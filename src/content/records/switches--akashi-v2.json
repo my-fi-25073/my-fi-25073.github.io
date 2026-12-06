@@ -24,7 +24,8 @@
         "specifications": {
           "actuation_force": "37g",
           "bottom_out_force": "45g",
-          "length": "22mm"
+          "length": "22mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -45,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Akashi v2 사진 1",
+          "alt": "Akashi v2 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +69,7 @@
           ]
         },
         {
-          "alt": "Akashi v2 사진 2",
+          "alt": "Akashi v2 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -116,6 +117,10 @@
             {
               "label": "Length",
               "value": "22mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -145,7 +150,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Akashi v2 사진 1",
+      "alt": "Akashi v2 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -168,7 +173,7 @@
       ]
     },
     {
-      "alt": "Akashi v2 사진 2",
+      "alt": "Akashi v2 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

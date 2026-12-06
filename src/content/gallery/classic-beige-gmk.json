@@ -27,7 +27,7 @@
       ],
       "images": [
         {
-          "alt": "Exotic Base 이미지 1",
+          "alt": "Exotic Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -55,7 +55,7 @@
           ]
         },
         {
-          "alt": "Exotic Base 이미지 2",
+          "alt": "Exotic Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -92,7 +92,7 @@
       ],
       "images": [
         {
-          "alt": "Katakana 이미지 1",
+          "alt": "Katakana Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -129,7 +129,7 @@
       ],
       "images": [
         {
-          "alt": "Hiragana 이미지 1",
+          "alt": "Hiragana Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -166,7 +166,7 @@
       ],
       "images": [
         {
-          "alt": "UK 이미지 1",
+          "alt": "UK Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -203,7 +203,7 @@
       ],
       "images": [
         {
-          "alt": "Italy 이미지 1",
+          "alt": "Italy Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -240,7 +240,7 @@
       ],
       "images": [
         {
-          "alt": "France 이미지 1",
+          "alt": "France Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -277,7 +277,7 @@
       ],
       "images": [
         {
-          "alt": "Colevrak 이미지 1",
+          "alt": "Colevrak Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -314,7 +314,7 @@
       ],
       "images": [
         {
-          "alt": "Command 이미지 1",
+          "alt": "Command Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -351,7 +351,7 @@
       ],
       "images": [
         {
-          "alt": "Icon Mod 이미지 1",
+          "alt": "Icon Mod Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -388,7 +388,7 @@
       ],
       "images": [
         {
-          "alt": "Row 5 이미지 1",
+          "alt": "Row 5 Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -420,7 +420,7 @@
   ],
   "images": [
     {
-      "alt": "Classic Beige (GMK) 이미지 1",
+      "alt": "Classic Beige (GMK) Images 1",
       "presentation": "render",
       "galleryVariants": [
         {

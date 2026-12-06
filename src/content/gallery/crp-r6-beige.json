@@ -25,7 +25,7 @@
       ],
       "images": [
         {
-          "alt": "Base - 2551-HAD 이미지 1",
+          "alt": "Base - 2551-HAD Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -53,7 +53,7 @@
           ]
         },
         {
-          "alt": "Base - 2551-HAD 이미지 2",
+          "alt": "Base - 2551-HAD Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -81,7 +81,7 @@
           ]
         },
         {
-          "alt": "Base - 2551-HAD 이미지 3",
+          "alt": "Base - 2551-HAD Images 3",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -109,7 +109,7 @@
           ]
         },
         {
-          "alt": "Base - 2551-HAD 이미지 4",
+          "alt": "Base - 2551-HAD Images 4",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -141,7 +141,7 @@
   ],
   "images": [
     {
-      "alt": "CRP R6 Beige 이미지 1",
+      "alt": "CRP R6 Beige Images 1",
       "presentation": "render",
       "galleryVariants": [
         {

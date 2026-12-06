@@ -33,33 +33,9 @@
     "keycaps": [
       {
         "kind": "series",
-        "title": "Classic Beige (SPC)",
-        "quantity": null,
-        "href": "/gallery/classic-beige-spc/"
-      },
-      {
-        "kind": "series",
-        "title": "Hiney Beige ",
-        "quantity": null,
-        "href": "/gallery/hiney-beige/"
-      },
-      {
-        "kind": "series",
-        "title": "Black Snail",
-        "quantity": null,
-        "href": "/gallery/black-snail/"
-      },
-      {
-        "kind": "series",
         "title": "Beige Extra",
         "quantity": null,
         "href": "/gallery/beige-extra/"
-      },
-      {
-        "kind": "series",
-        "title": "Norde Beige",
-        "quantity": null,
-        "href": "/gallery/norde-beige/"
       },
       {
         "kind": "series",
@@ -84,6 +60,78 @@
         "title": "Any Key",
         "quantity": null,
         "href": "/gallery/any-key/"
+      },
+      {
+        "kind": "kit",
+        "title": "Blue Greek Addon",
+        "quantity": null,
+        "href": "/gallery/classic-arabic/#blue-greek-addon"
+      },
+      {
+        "kind": "kit",
+        "title": "40s",
+        "quantity": null,
+        "href": "/gallery/beige-add-on/#40s-8938fbc8f457"
+      },
+      {
+        "kind": "kit",
+        "title": "Beige System Mod",
+        "quantity": null,
+        "href": "/gallery/beige-extra/#beige-system-mod"
+      },
+      {
+        "kind": "kit",
+        "title": "UwU ",
+        "quantity": null,
+        "href": "/gallery/uwu-macro-add-on/#uwu"
+      },
+      {
+        "kind": "kit",
+        "title": "Base",
+        "quantity": null,
+        "href": "/gallery/any-key/#base"
+      },
+      {
+        "kind": "kit",
+        "title": "Command",
+        "quantity": null,
+        "href": "/gallery/classic-beige-gmk/#command"
+      },
+      {
+        "kind": "kit",
+        "title": "Row 5",
+        "quantity": null,
+        "href": "/gallery/classic-beige-gmk/#row-5"
+      },
+      {
+        "kind": "kit",
+        "title": "Base",
+        "quantity": null,
+        "href": "/gallery/classic-arabic/#base"
+      },
+      {
+        "kind": "kit",
+        "title": "Blue Stripe",
+        "quantity": null,
+        "href": "/gallery/blue-alert/#blue-stripe"
+      },
+      {
+        "kind": "kit",
+        "title": "Extension",
+        "quantity": null,
+        "href": "/gallery/blue-alert/#extension"
+      },
+      {
+        "kind": "kit",
+        "title": "Vintage Bottom",
+        "quantity": null,
+        "href": "/gallery/vintage-keys/#vintage-bottom-fa20097e5ac3"
+      },
+      {
+        "kind": "kit",
+        "title": "Space Bars",
+        "quantity": null,
+        "href": "/gallery/beige-add-on/#space-bars"
       }
     ],
     "switches": [
@@ -101,7 +149,7 @@
   },
   "images": [
     {
-      "alt": "Eava55 사진 1",
+      "alt": "Eava55 Photo 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -129,7 +177,7 @@
       ]
     },
     {
-      "alt": "Eava55 사진 1",
+      "alt": "Eava55 Photo 1",
       "presentation": "photo",
       "galleryVariants": [
         {

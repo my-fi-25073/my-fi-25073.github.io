@@ -23,7 +23,8 @@
         "status": null,
         "specifications": {
           "actuation_force": "35g",
-          "length": "11.75mm"
+          "length": "11.75mm",
+          "spring_type": "LP"
         }
       },
       "isStock": false,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Lofree Phatom 사진 1",
+          "alt": "Lofree Phatom Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Lofree Phatom 사진 2",
+          "alt": "Lofree Phatom Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -95,7 +96,7 @@
           ]
         },
         {
-          "alt": "Lofree Phatom 사진 3",
+          "alt": "Lofree Phatom Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -118,7 +119,7 @@
           ]
         },
         {
-          "alt": "Lofree Phatom 사진 4",
+          "alt": "Lofree Phatom Photo 4",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -157,6 +158,10 @@
             {
               "label": "Length",
               "value": "11.75mm"
+            },
+            {
+              "label": "Type",
+              "value": "LP"
             }
           ],
           "manufacturerLogo": {
@@ -237,7 +242,8 @@
         "status": "partial",
         "specifications": {
           "actuation_force": "45g ± 15g",
-          "length": "15.5mm"
+          "length": "15.5mm",
+          "spring_type": "Middle"
         }
       },
       "isStock": true,
@@ -258,7 +264,7 @@
       },
       "images": [
         {
-          "alt": "Lofree Phatom 사진 5",
+          "alt": "Lofree Phatom Photo 5",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -281,7 +287,7 @@
           ]
         },
         {
-          "alt": "Lofree Phatom 사진 6",
+          "alt": "Lofree Phatom Photo 6",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -309,7 +315,7 @@
           ]
         },
         {
-          "alt": "Lofree Phatom 사진 7",
+          "alt": "Lofree Phatom Photo 7",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -338,7 +344,7 @@
       ],
       "specificationImages": [
         {
-          "alt": "Lofree Phatom 사진 2",
+          "alt": "Lofree Phatom Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -366,7 +372,7 @@
           ]
         },
         {
-          "alt": "Lofree Phatom 사진 3",
+          "alt": "Lofree Phatom Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -395,7 +401,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Lofree Phatom 사진 1",
+      "alt": "Lofree Phatom Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -418,7 +424,7 @@
       ]
     },
     {
-      "alt": "Lofree Phatom 사진 2",
+      "alt": "Lofree Phatom Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -446,7 +452,7 @@
       ]
     },
     {
-      "alt": "Lofree Phatom 사진 3",
+      "alt": "Lofree Phatom Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -469,7 +475,7 @@
       ]
     },
     {
-      "alt": "Lofree Phatom 사진 4",
+      "alt": "Lofree Phatom Photo 4",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -25,7 +25,7 @@
           "actuation_force": "8.2g",
           "bottom_out_force": "12g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "SR YETI 사진 1",
+          "alt": "SR YETI Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -74,7 +74,7 @@
           ]
         },
         {
-          "alt": "SR YETI 사진 2",
+          "alt": "SR YETI Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -119,8 +119,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "image": {
@@ -196,7 +196,8 @@
         "status": null,
         "specifications": {
           "bottom_out_force": "44g",
-          "length": "21mm"
+          "length": "21mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -217,7 +218,7 @@
       },
       "images": [
         {
-          "alt": "SR YETI 사진 3",
+          "alt": "SR YETI Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -240,7 +241,7 @@
           ]
         },
         {
-          "alt": "SR YETI 사진 4",
+          "alt": "SR YETI Photo 4",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -284,6 +285,10 @@
             {
               "label": "Length",
               "value": "21mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -312,7 +317,7 @@
       ],
       "specificationImages": [
         {
-          "alt": "SR YETI 사진 1",
+          "alt": "SR YETI Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -346,7 +351,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "SR YETI 사진 1",
+      "alt": "SR YETI Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -374,7 +379,7 @@
       ]
     },
     {
-      "alt": "SR YETI 사진 2",
+      "alt": "SR YETI Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -397,7 +402,7 @@
       ]
     },
     {
-      "alt": "SR YETI 사진 3",
+      "alt": "SR YETI Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {

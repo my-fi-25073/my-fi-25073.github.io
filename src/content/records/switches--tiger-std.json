@@ -23,7 +23,8 @@
         "status": null,
         "specifications": {
           "bottom_out_force": "55gf",
-          "length": "24.3mm"
+          "length": "24.3mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Tiger STD 사진 1",
+          "alt": "Tiger STD Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Tiger STD 사진 2",
+          "alt": "Tiger STD Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -101,6 +102,10 @@
             {
               "label": "Length",
               "value": "24.3mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -130,7 +135,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Tiger STD 사진 1",
+      "alt": "Tiger STD Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -153,7 +158,7 @@
       ]
     },
     {
-      "alt": "Tiger STD 사진 2",
+      "alt": "Tiger STD Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

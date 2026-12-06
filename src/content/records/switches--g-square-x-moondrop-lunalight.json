@@ -22,10 +22,10 @@
         "name": "Haimu Factory Spring 60g",
         "status": null,
         "specifications": {
-          "initial_force": "40gf",
           "actuation_force": "53g",
           "bottom_out_force": "60g",
-          "length": "22mm"
+          "length": "22mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "G-Square x Moondrop Lunalight 사진 1",
+          "alt": "G-Square x Moondrop Lunalight Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "alt": "G-Square x Moondrop Lunalight 사진 2",
+          "alt": "G-Square x Moondrop Lunalight Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -87,7 +87,7 @@
           ]
         },
         {
-          "alt": "G-Square x Moondrop Lunalight 사진 3",
+          "alt": "G-Square x Moondrop Lunalight Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -120,10 +120,6 @@
           "force": "60g",
           "specifications": [
             {
-              "label": "Initial force",
-              "value": "40gf"
-            },
-            {
               "label": "Actuation",
               "value": "53g"
             },
@@ -134,6 +130,10 @@
             {
               "label": "Length",
               "value": "22mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -163,7 +163,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "G-Square x Moondrop Lunalight 사진 1",
+      "alt": "G-Square x Moondrop Lunalight Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -186,7 +186,7 @@
       ]
     },
     {
-      "alt": "G-Square x Moondrop Lunalight 사진 2",
+      "alt": "G-Square x Moondrop Lunalight Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -204,7 +204,7 @@
       ]
     },
     {
-      "alt": "G-Square x Moondrop Lunalight 사진 3",
+      "alt": "G-Square x Moondrop Lunalight Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -25,7 +25,7 @@
       ],
       "images": [
         {
-          "alt": "Nomad 이미지 1",
+          "alt": "Nomad Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -57,7 +57,7 @@
       ],
       "images": [
         {
-          "alt": "Novelties 이미지 1",
+          "alt": "Novelties Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -84,7 +84,7 @@
   ],
   "images": [
     {
-      "alt": "biip Extended 2048 Dark 이미지 1",
+      "alt": "biip Extended 2048 Dark Images 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "alt": "biip Extended 2048 Dark 이미지 2",
+      "alt": "biip Extended 2048 Dark Images 2",
       "presentation": "render",
       "galleryVariants": [
         {

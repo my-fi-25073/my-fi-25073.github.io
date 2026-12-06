@@ -23,7 +23,8 @@
         "status": "partial",
         "specifications": {
           "actuation_force": "43g ± 10g",
-          "length": "15mm"
+          "length": "15mm",
+          "spring_type": "Middle"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Haute42 Crystal 사진 1",
+          "alt": "Haute42 Crystal Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Haute42 Crystal 사진 2",
+          "alt": "Haute42 Crystal Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -97,7 +98,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Haute42 Crystal 사진 1",
+      "alt": "Haute42 Crystal Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -120,7 +121,7 @@
       ]
     },
     {
-      "alt": "Haute42 Crystal 사진 2",
+      "alt": "Haute42 Crystal Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

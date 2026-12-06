@@ -25,7 +25,7 @@
           "actuation_force": "47g",
           "bottom_out_force": "55g",
           "length": "22mm",
-          "spring_stage": "dual-stage"
+          "spring_type": "Multi-Stage"
         }
       },
       "isStock": true,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Sea Salt 사진 1",
+          "alt": "Sea Salt Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "alt": "Sea Salt 사진 2",
+          "alt": "Sea Salt Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -119,8 +119,8 @@
               "value": "22mm"
             },
             {
-              "label": "Stages",
-              "value": "dual-stage"
+              "label": "Type",
+              "value": "Multi-Stage"
             }
           ],
           "manufacturerLogo": {
@@ -150,7 +150,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Sea Salt 사진 1",
+      "alt": "Sea Salt Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -173,7 +173,7 @@
       ]
     },
     {
-      "alt": "Sea Salt 사진 2",
+      "alt": "Sea Salt Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

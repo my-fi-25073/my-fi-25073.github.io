@@ -23,7 +23,8 @@
         "status": "partial",
         "specifications": {
           "actuation_force": "50g ± 15g",
-          "length": "13.5mm"
+          "length": "13.5mm",
+          "spring_type": "Short"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "LP Red Black 사진 1",
+          "alt": "LP Red Black Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -62,7 +63,7 @@
           ]
         },
         {
-          "alt": "LP Red Black 사진 2",
+          "alt": "LP Red Black Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -87,7 +88,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "LP Red Black 사진 1",
+      "alt": "LP Red Black Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -105,7 +106,7 @@
       ]
     },
     {
-      "alt": "LP Red Black 사진 2",
+      "alt": "LP Red Black Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

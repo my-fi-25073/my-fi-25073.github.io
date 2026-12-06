@@ -23,7 +23,8 @@
         "status": null,
         "specifications": {
           "bottom_out_force": "58g",
-          "length": "18mm"
+          "length": "18mm",
+          "spring_type": "Extra Long"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Deepping 4.0 사진 1",
+          "alt": "Deepping 4.0 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Deepping 4.0 사진 2",
+          "alt": "Deepping 4.0 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -111,6 +112,10 @@
             {
               "label": "Length",
               "value": "18mm"
+            },
+            {
+              "label": "Type",
+              "value": "Extra Long"
             }
           ],
           "manufacturerLogo": {
@@ -140,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Deepping 4.0 사진 1",
+      "alt": "Deepping 4.0 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -163,7 +168,7 @@
       ]
     },
     {
-      "alt": "Deepping 4.0 사진 2",
+      "alt": "Deepping 4.0 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

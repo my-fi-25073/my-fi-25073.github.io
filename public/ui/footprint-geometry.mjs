@@ -2,7 +2,7 @@ import * as THREE from 'three';
 
 export function arcPoints(g){
   const [a,b,c]=[g.start,g.mid,g.end],d=2*(a[0]*(b[1]-c[1])+b[0]*(c[1]-a[1])+c[0]*(a[1]-b[1]));
-  if(Math.abs(d)<1e-10)throw Error('퇴화된 원호');
+  if(Math.abs(d)<1e-10)throw Error('Degenerate arc');
   const norm=p=>p[0]*p[0]+p[1]*p[1];
   const x=(norm(a)*(b[1]-c[1])+norm(b)*(c[1]-a[1])+norm(c)*(a[1]-b[1]))/d;
   const y=(norm(a)*(c[0]-b[0])+norm(b)*(a[0]-c[0])+norm(c)*(b[0]-a[0]))/d;
@@ -18,13 +18,13 @@ export function graphicPoints(g){
   if(g.type==='rect'){const [x,y]=g.start,[u,v]=g.end;return [[x,y],[u,y],[u,v],[x,v],[x,y]];}
   if(g.type==='poly'){const p=polygonPoints(g.segments);return [...p,p[0]];}
   if(g.type==='circle'){const r=Math.hypot(g.end[0]-g.center[0],g.end[1]-g.center[1]);return Array.from({length:97},(_,i)=>[g.center[0]+r*Math.cos(i*Math.PI/48),g.center[1]+r*Math.sin(i*Math.PI/48)]);}
-  throw Error('지원하지 않는 그래픽 '+g.type);
+  throw Error('Unsupported graphic '+g.type);
 }
 export function contour(shape,size,ratio=0){
   const [w,h=w]=size;
   if(shape==='circle')return Array.from({length:96},(_,i)=>[w/2*Math.cos(i*Math.PI/48),h/2*Math.sin(i*Math.PI/48)]);
   if(shape==='rect')return [[-w/2,-h/2],[w/2,-h/2],[w/2,h/2],[-w/2,h/2]];
-  if(!['oval','roundrect'].includes(shape))throw Error('지원하지 않는 패드 '+shape);
+  if(!['oval','roundrect'].includes(shape))throw Error('Unsupported pad '+shape);
   const r=shape==='oval'?Math.min(w,h)/2:Math.min(w,h)*ratio,points=[];
   for(const [x,y,start] of [[w/2-r,h/2-r,0],[-w/2+r,h/2-r,90],[-w/2+r,-h/2+r,180],[w/2-r,-h/2+r,270]])for(let j=0;j<=16;j++){const t=(start+j*90/16)*Math.PI/180;points.push([x+r*Math.cos(t),y+r*Math.sin(t)]);}
   return points;

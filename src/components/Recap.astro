@@ -24,8 +24,8 @@ const year = requestedYear ?? recapYears[0];
 if (!year) throw new Error('The public collection manifest has no Recap year.');
 const isIndex = requestedYear === undefined;
 const covers = {
-  '2024': { small: cover2024Small, large: cover2024, alt: '금색 노브와 검은 키캡이 달린 키보드' },
-  '2025': { small: cover2025Small, large: cover2025, alt: '붉은 키릴 문자 키캡을 장착한 베이지색 키보드' },
+  '2024': { small: cover2024Small, large: cover2024, alt: 'Keyboard with a gold knob and black keycaps' },
+  '2025': { small: cover2025Small, large: cover2025, alt: 'Beige keyboard with red Cyrillic legends' },
 };
 const cover = covers[year as keyof typeof covers];
 const pageCopy = collectionData.copy;
@@ -47,7 +47,7 @@ const months = Array.from({ length: 12 }, (_, index) => {
   const month = String(index + 1).padStart(2, '0');
   return {
     month,
-    label: `${index + 1}월`,
+    label: new Intl.DateTimeFormat('en', { month: 'short', timeZone: 'UTC' }).format(Date.UTC(2000, index, 1)),
     records: records.filter((record) => record.lastBuiltAt?.slice(5, 7) === month),
   };
 });
@@ -99,7 +99,7 @@ const timeline = activeMonths.map((month) => {
               <ol class="recap-dates">
                 {days.map(([date, keyboards]) => (
                   <li class="recap-date" data-archive-group>
-                    <time datetime={date}>{Number(date.slice(8, 10))}일</time>
+                    <time datetime={date}>{Number(date.slice(8, 10))}</time>
                     <div class="recap-date-builds kl-gallery-scope"><div class="kl-gallery" data-gallery-role="timeline">
                       {keyboards.map((keyboard) => {
                         const entry = entryBySlug.get(keyboard.slug);
@@ -116,7 +116,7 @@ const timeline = activeMonths.map((month) => {
 
   <section class="recap-chart" aria-labelledby="monthly-count-title">
     <div class="section-heading">
-      <h2 id="monthly-count-title">월별 빌드</h2>
+      <h2 id="monthly-count-title">Monthly builds</h2>
     </div>
     <div class="monthly-chart" aria-hidden="true">
       <div class="chart-axis">
@@ -141,8 +141,8 @@ const timeline = activeMonths.map((month) => {
       </div>
     </div>
     <table class="visually-hidden">
-      <caption class="visually-hidden">{year}년 월별 빌드 건수</caption>
-      <thead><tr><th scope="col">월</th><th scope="col">빌드</th></tr></thead>
+      <caption class="visually-hidden">Monthly build counts for {year}</caption>
+      <thead><tr><th scope="col">month</th><th scope="col">Build</th></tr></thead>
       <tbody>
         {months.map((month) => (
           <tr><th scope="row">{month.label}</th><td>{month.records.length}</td></tr>

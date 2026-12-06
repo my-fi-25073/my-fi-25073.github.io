@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Blusish White S 사진 1",
+          "alt": "Blusish White S Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "alt": "Blusish White S 사진 2",
+          "alt": "Blusish White S Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -131,7 +131,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Blusish White S 사진 1",
+      "alt": "Blusish White S Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "alt": "Blusish White S 사진 2",
+      "alt": "Blusish White S Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

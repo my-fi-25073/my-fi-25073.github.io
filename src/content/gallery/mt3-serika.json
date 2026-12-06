@@ -25,7 +25,7 @@
       ],
       "images": [
         {
-          "alt": "Katakana Forties 이미지 1",
+          "alt": "Katakana Forties Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -57,7 +57,7 @@
       ],
       "images": [
         {
-          "alt": "Latin Forties 이미지 1",
+          "alt": "Latin Forties Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -89,7 +89,7 @@
       ],
       "images": [
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -116,7 +116,7 @@
       ],
       "images": [
         {
-          "alt": "Modifiers 이미지 1",
+          "alt": "Modifiers Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -148,7 +148,7 @@
       ],
       "images": [
         {
-          "alt": "Mac 이미지 1",
+          "alt": "Mac Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -180,7 +180,7 @@
       ],
       "images": [
         {
-          "alt": "Macro Expansion 이미지 1",
+          "alt": "Macro Expansion Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -212,7 +212,7 @@
       ],
       "images": [
         {
-          "alt": "Geometry 이미지 1",
+          "alt": "Geometry Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -239,7 +239,7 @@
   ],
   "images": [
     {
-      "alt": "MT3 Serika 이미지 1",
+      "alt": "MT3 Serika Images 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -262,7 +262,7 @@
       ]
     },
     {
-      "alt": "MT3 Serika 이미지 2",
+      "alt": "MT3 Serika Images 2",
       "presentation": "render",
       "galleryVariants": [
         {

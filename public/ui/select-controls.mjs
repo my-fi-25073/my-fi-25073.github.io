@@ -86,7 +86,7 @@ export function initializeSelects(root = document) {
       trigger.dataset.validationProxyFor = id;
       trigger.setAttribute('autocomplete', 'off');
       trigger.setAttribute('aria-autocomplete', 'list');
-      trigger.placeholder = select.dataset.placeholder || Array.from(select.options).find(option => !option.value)?.textContent || '입력하여 검색';
+      trigger.placeholder = select.dataset.placeholder || Array.from(select.options).find(option => !option.value)?.textContent || 'Type to search';
     }
     trigger.setAttribute('role', 'combobox');
     trigger.setAttribute('aria-haspopup', 'listbox');
@@ -123,7 +123,7 @@ export function initializeSelects(root = document) {
     let query = '';
 
     function synchronizeValue() {
-      const label = select.selectedOptions[0]?.textContent || select.dataset.placeholder || '선택';
+      const label = select.selectedOptions[0]?.textContent || select.dataset.placeholder || 'Select';
       if (searchable) trigger.value = select.value ? label : '';
       else valueText.textContent = label;
       trigger.disabled = select.disabled;
@@ -176,7 +176,7 @@ export function initializeSelects(root = document) {
         const empty = document.createElement('div');
         empty.className = 'k-select-empty';
         empty.setAttribute('role', 'status');
-        empty.textContent = query ? '일치하는 항목이 없습니다.' : '선택할 항목이 없습니다.';
+        empty.textContent = query ? 'No matches.' : 'No options available.';
         panel.append(empty);
       }
       const current = options.findIndex(option => option.selected && !option.disabled);
@@ -297,7 +297,7 @@ export function initializeMultiSelects(root = document) {
     trigger.setAttribute('aria-expanded', 'false');
     trigger.setAttribute('aria-controls', id + '-panel');
     if (labelText) trigger.setAttribute('aria-labelledby', labelText.id);
-    else trigger.setAttribute('aria-label', select.getAttribute('aria-label') || '복수 선택');
+    else trigger.setAttribute('aria-label', select.getAttribute('aria-label') || 'Multiple selection');
     const value = document.createElement('span');
     value.className = 'k-select-value';
     const arrow = document.createElement('span');
@@ -362,7 +362,7 @@ export function initializeMultiSelects(root = document) {
       const options = new Map(Array.from(select.selectedOptions, option => [option.value, option]));
       const selected = selectedValuesInOrder(select).map(value => options.get(value));
       const formatSelection = configurations.get(select)?.formatSelection;
-      value.textContent = (formatSelection ? formatSelection(selected) : selected.map(option => option.textContent).join(', ')) || select.dataset.placeholder || '선택';
+      value.textContent = (formatSelection ? formatSelection(selected) : selected.map(option => option.textContent).join(', ')) || select.dataset.placeholder || 'Select';
       trigger.disabled = select.disabled;
       for (const attribute of ['aria-invalid', 'aria-describedby', 'aria-required']) {
         const value = attribute === 'aria-required' ? (select.required ? 'true' : null) : select.getAttribute(attribute);
@@ -423,7 +423,7 @@ export function initializeMultiSelects(root = document) {
       }
       const hint = document.createElement('p');
       hint.className = 'k-multi-hint';
-      hint.textContent = select.options.length ? '복수 선택 · Esc로 목록 닫기' : '선택할 항목이 없습니다.';
+      hint.textContent = select.options.length ? 'Multiple selection · Esc to close' : 'No options available.';
       panel.append(hint);
       panel.hidden = false;
       synchronize();

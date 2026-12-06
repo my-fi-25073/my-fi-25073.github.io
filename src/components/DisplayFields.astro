@@ -1,14 +1,18 @@
 ---
 import type { DisplayField } from '../lib/gallery-display';
 import FootprintView from './FootprintView.astro';
+import { switchExampleUrl } from '../../public/ui/switch-action/profiles.mjs';
 
 interface Props {
   fields: DisplayField[];
   variant: 'card' | 'detail' | 'kit';
   textFootprint?: boolean;
+  switchTitle?: string;
 }
 
-const { fields, variant, textFootprint = false } = Astro.props;
+const { fields, variant, textFootprint = false, switchTitle } = Astro.props;
+const types = fields.find(field => field.key === 'switchTypes')?.value;
+const example = typeof types === 'string' && switchTitle ? switchExampleUrl(types.split(' · '), switchTitle) : null;
 ---
 
 {fields.length > 0 && (
@@ -17,6 +21,7 @@ const { fields, variant, textFootprint = false } = Astro.props;
       <div class="display-field">
         <dt>{field.label}</dt>
         <dd>{field.key === 'footprintType' && variant === 'detail' && !textFootprint ? <FootprintView name={field.value} /> : field.value}</dd>
+        {field.key === 'switchTypes' && example && <dd><iframe class="k-switch-action-frame" src={example} title="Switch mechanism example" loading="lazy"></iframe></dd>}
       </div>
     ))}
   </dl>

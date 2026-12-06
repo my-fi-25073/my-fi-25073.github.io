@@ -20,24 +20,24 @@ const sources = [smallHero, mediumHero, largeHero]
 <SiteLayout description={collectionData.copy['home.description'] ?? undefined}>
   <header slot="header" class="home-shell home-header">
     <div class="k-theme-control"><a class="home-wordmark" href="/" aria-current="page">KEYLOG</a><ThemeToggle /></div>
-    <a class="home-live-link" href="https://my-fi-25073.github.io/" target="_blank" rel="noopener noreferrer">현재 배포판 <span aria-hidden="true">↗</span></a>
+    <a class="home-live-link" href="https://my-fi-25073.github.io/" target="_blank" rel="noopener noreferrer">Live site <span aria-hidden="true">↗</span></a>
   </header>
   <div class="home-shell">
     <section class="home-cover" aria-labelledby="home-title">
       <img src={mediumHero.src} srcset={sources}
         sizes="(max-width: 680px) calc(100vw - 32px), (max-width: 1480px) calc(100vw - 40px), 1440px"
         width={mediumHero.width} height={mediumHero.height}
-        alt="베이지색 키캡을 장착한 키보드들" fetchpriority="high" />
+        alt="Keyboards with beige keycaps" fetchpriority="high" />
       <h1 id="home-title" class="display-heading">Keylog</h1>
     </section>
-    <nav class="home-directory" aria-label="아카이브">
+    <nav class="home-directory" aria-label="Archive">
       {archives.map(({ href, label }) => (
         <a href={href}>
           <strong>{label}</strong><span aria-hidden="true">↗</span>
         </a>
       ))}
     </nav>
-    <nav class="home-directory home-projects" aria-label="프로젝트와 기록">
+    <nav class="home-directory home-projects" aria-label="Projects and logs">
       {projectSections.map(({href,label})=>(<a href={href}><strong>{label}</strong><span aria-hidden="true">↗</span></a>))}
     </nav>
   </div>

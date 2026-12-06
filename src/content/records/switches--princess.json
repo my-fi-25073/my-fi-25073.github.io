@@ -40,7 +40,7 @@
       },
       "images": [
         {
-          "alt": "Princess 사진 1",
+          "alt": "Princess Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -63,7 +63,7 @@
           ]
         },
         {
-          "alt": "Princess 사진 2",
+          "alt": "Princess Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -88,7 +88,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Princess 사진 1",
+      "alt": "Princess Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -111,7 +111,7 @@
       ]
     },
     {
-      "alt": "Princess 사진 2",
+      "alt": "Princess Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

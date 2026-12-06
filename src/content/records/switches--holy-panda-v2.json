@@ -43,7 +43,7 @@
       },
       "images": [
         {
-          "alt": "Holy Panda V2 사진 1",
+          "alt": "Holy Panda V2 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -66,7 +66,7 @@
           ]
         },
         {
-          "alt": "Holy Panda V2 사진 2",
+          "alt": "Holy Panda V2 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -125,7 +125,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Holy Panda V2 사진 1",
+      "alt": "Holy Panda V2 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -148,7 +148,7 @@
       ]
     },
     {
-      "alt": "Holy Panda V2 사진 2",
+      "alt": "Holy Panda V2 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

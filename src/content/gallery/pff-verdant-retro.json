@@ -26,7 +26,7 @@
       ],
       "images": [
         {
-          "alt": "Regular Base 이미지 1",
+          "alt": "Regular Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -54,7 +54,7 @@
           ]
         },
         {
-          "alt": "Regular Base 이미지 2",
+          "alt": "Regular Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -82,7 +82,7 @@
           ]
         },
         {
-          "alt": "Regular Base 이미지 3",
+          "alt": "Regular Base Images 3",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -110,7 +110,7 @@
           ]
         },
         {
-          "alt": "Regular Base 이미지 4",
+          "alt": "Regular Base Images 4",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -147,7 +147,7 @@
       ],
       "images": [
         {
-          "alt": "40s & Ortho Base 이미지 1",
+          "alt": "40s & Ortho Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -175,7 +175,7 @@
           ]
         },
         {
-          "alt": "40s & Ortho Base 이미지 2",
+          "alt": "40s & Ortho Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -203,7 +203,7 @@
           ]
         },
         {
-          "alt": "40s & Ortho Base 이미지 3",
+          "alt": "40s & Ortho Base Images 3",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -231,7 +231,7 @@
           ]
         },
         {
-          "alt": "40s & Ortho Base 이미지 4",
+          "alt": "40s & Ortho Base Images 4",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -263,7 +263,7 @@
   ],
   "images": [
     {
-      "alt": "PFF Verdant Retro 이미지 1",
+      "alt": "PFF Verdant Retro Images 1",
       "presentation": "photo",
       "galleryVariants": [
         {

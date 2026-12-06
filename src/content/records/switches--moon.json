@@ -24,7 +24,7 @@
         "specifications": {
           "bottom_out_force": "56g",
           "length": "20mm",
-          "spring_stage": "dual-stage"
+          "spring_type": "Multi-Stage"
         }
       },
       "isStock": true,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Moon 사진 1",
+          "alt": "Moon Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "alt": "Moon 사진 2",
+          "alt": "Moon Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -91,7 +91,7 @@
           ]
         },
         {
-          "alt": "Moon 사진 3",
+          "alt": "Moon Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -127,8 +127,8 @@
               "value": "20mm"
             },
             {
-              "label": "Stages",
-              "value": "dual-stage"
+              "label": "Type",
+              "value": "Multi-Stage"
             }
           ],
           "manufacturerLogo": {
@@ -158,7 +158,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Moon 사진 1",
+      "alt": "Moon Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "alt": "Moon 사진 2",
+      "alt": "Moon Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -204,7 +204,7 @@
       ]
     },
     {
-      "alt": "Moon 사진 3",
+      "alt": "Moon Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {

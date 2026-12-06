@@ -22,8 +22,9 @@
         "name": "Gateron Factory Spring 65g",
         "status": null,
         "specifications": {
-          "actuation_force": "65g ± 15g",
-          "length": "11.5mm"
+          "actuation_force": "65g",
+          "length": "11.5mm",
+          "spring_type": "LP"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "LP Blue Black 사진 1",
+          "alt": "LP Blue Black Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -62,7 +63,7 @@
           ]
         },
         {
-          "alt": "LP Blue Black 사진 2",
+          "alt": "LP Blue Black Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -91,11 +92,15 @@
           "specifications": [
             {
               "label": "Actuation",
-              "value": "65g ± 15g"
+              "value": "65g"
             },
             {
               "label": "Length",
               "value": "11.5mm"
+            },
+            {
+              "label": "Type",
+              "value": "LP"
             }
           ],
           "manufacturerLogo": {
@@ -125,7 +130,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "LP Blue Black 사진 1",
+      "alt": "LP Blue Black Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -143,7 +148,7 @@
       ]
     },
     {
-      "alt": "LP Blue Black 사진 2",
+      "alt": "LP Blue Black Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

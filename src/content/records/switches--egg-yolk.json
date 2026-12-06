@@ -18,19 +18,18 @@
     {
       "label": "Stock Light",
       "spring": {
-        "resolution": "stock_unresolved",
-        "name": "22mm KOS single-stage · Light (37g actuation)",
-        "status": "conflict"
+        "resolution": "selected",
+        "name": "Egg Yolk Light Factory Spring",
+        "status": null,
+        "specifications": {
+          "actuation_force": "37g",
+          "bottom_out_force": "45g",
+          "length": "22mm",
+          "spring_type": "Single-Stage"
+        }
       },
       "isStock": true,
       "isFactoryConfiguration": true,
-      "switchSpecifications": {
-        "actuationForce": "37g ± 2g",
-        "actuationTravel": "2mm",
-        "totalTravel": "3.6mm ± 0.2mm",
-        "springLength": "22mm",
-        "factoryLubed": true
-      },
       "housingFit": {
         "state": "none",
         "method": null,
@@ -47,10 +46,37 @@
         }
       },
       "images": [],
-      "components": [],
+      "components": [
+        {
+          "role": "spring",
+          "kind": "spring",
+          "name": "Egg Yolk Light Factory Spring",
+          "manufacturer": null,
+          "series": null,
+          "force": "45g",
+          "specifications": [
+            {
+              "label": "Actuation",
+              "value": "37g"
+            },
+            {
+              "label": "Bottom-out",
+              "value": "45g"
+            },
+            {
+              "label": "Length",
+              "value": "22mm"
+            },
+            {
+              "label": "Type",
+              "value": "Single-Stage"
+            }
+          ]
+        }
+      ],
       "coverImageIndex": null,
       "sharedCover": {
-        "alt": "Egg Yolk 사진 1",
+        "alt": "Egg Yolk Photo 1",
         "presentation": "render",
         "galleryVariants": [
           {
@@ -72,7 +98,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Egg Yolk 사진 1",
+      "alt": "Egg Yolk Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {

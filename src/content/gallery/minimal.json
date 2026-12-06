@@ -27,7 +27,7 @@
       ],
       "images": [
         {
-          "alt": "Minimal Base 이미지 1",
+          "alt": "Minimal Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -55,7 +55,7 @@
           ]
         },
         {
-          "alt": "Minimal Base 이미지 2",
+          "alt": "Minimal Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -92,7 +92,7 @@
       ],
       "images": [
         {
-          "alt": "BoW (GMK) Hiragana Kit 이미지 1",
+          "alt": "BoW (GMK) Hiragana Kit Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -124,7 +124,7 @@
       ],
       "images": [
         {
-          "alt": "Classic BoW 40s (Cannon Key) 이미지 1",
+          "alt": "Classic BoW 40s (Cannon Key) Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -156,7 +156,7 @@
       ],
       "images": [
         {
-          "alt": "40s Kit 이미지 1",
+          "alt": "40s Kit Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -193,7 +193,7 @@
       ],
       "images": [
         {
-          "alt": "Command Kit 이미지 1",
+          "alt": "Command Kit Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -230,7 +230,7 @@
       ],
       "images": [
         {
-          "alt": "Modern Japanese Desko HHKB 이미지 1",
+          "alt": "Modern Japanese Desko HHKB Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -267,7 +267,7 @@
       ],
       "images": [
         {
-          "alt": "BRG Space Bar kit 이미지 1",
+          "alt": "BRG Space Bar kit Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -299,7 +299,7 @@
       ],
       "images": [
         {
-          "alt": "JIS Space bar 이미지 1",
+          "alt": "JIS Space bar Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -331,7 +331,7 @@
   ],
   "images": [
     {
-      "alt": "Minimal 이미지 1",
+      "alt": "Minimal Images 1",
       "presentation": "render",
       "galleryVariants": [
         {

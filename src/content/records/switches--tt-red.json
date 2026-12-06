@@ -22,9 +22,8 @@
         "name": "HMX Factory Spring 45g",
         "status": null,
         "specifications": {
-          "actuation_force": "40g ± 2g",
-          "bottom_out_force": "45g ± 2g",
-          "spring_stage": "single-stage"
+          "actuation_force": "40g",
+          "bottom_out_force": "45g"
         }
       },
       "isStock": true,
@@ -45,7 +44,7 @@
       },
       "images": [
         {
-          "alt": "TT Red 사진 1",
+          "alt": "TT Red Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +67,7 @@
           ]
         },
         {
-          "alt": "TT Red 사진 2",
+          "alt": "TT Red Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -98,19 +97,15 @@
           "name": "HMX Factory Spring 45g",
           "manufacturer": "HMX",
           "series": "Factory",
-          "force": "45g ± 2g",
+          "force": "45g",
           "specifications": [
             {
               "label": "Actuation",
-              "value": "40g ± 2g"
+              "value": "40g"
             },
             {
               "label": "Bottom-out",
-              "value": "45g ± 2g"
-            },
-            {
-              "label": "Stages",
-              "value": "single-stage"
+              "value": "45g"
             }
           ],
           "manufacturerLogo": {
@@ -140,7 +135,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "TT Red 사진 1",
+      "alt": "TT Red Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -163,7 +158,7 @@
       ]
     },
     {
-      "alt": "TT Red 사진 2",
+      "alt": "TT Red Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

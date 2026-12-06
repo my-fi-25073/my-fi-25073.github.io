@@ -44,7 +44,7 @@
       },
       "images": [
         {
-          "alt": "Coral Sea 사진 1",
+          "alt": "Coral Sea Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -62,7 +62,7 @@
           ]
         },
         {
-          "alt": "Coral Sea 사진 2",
+          "alt": "Coral Sea Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -92,7 +92,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Coral Sea 사진 1",
+      "alt": "Coral Sea Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "alt": "Coral Sea 사진 2",
+      "alt": "Coral Sea Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

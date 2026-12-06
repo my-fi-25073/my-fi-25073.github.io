@@ -28,7 +28,7 @@
       ],
       "images": [
         {
-          "alt": "Base 이미지 1",
+          "alt": "Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -56,7 +56,7 @@
           ]
         },
         {
-          "alt": "Base 이미지 2",
+          "alt": "Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -93,7 +93,7 @@
       ],
       "images": [
         {
-          "alt": "Base Ortho 이미지 1",
+          "alt": "Base Ortho Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -130,7 +130,7 @@
       ],
       "images": [
         {
-          "alt": "Base 40s 이미지 1",
+          "alt": "Base 40s Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -162,7 +162,7 @@
       ],
       "images": [
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -199,7 +199,7 @@
       ],
       "images": [
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -236,7 +236,7 @@
       ],
       "images": [
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -264,7 +264,7 @@
           ]
         },
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -301,7 +301,7 @@
       ],
       "images": [
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -329,7 +329,7 @@
           ]
         },
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -366,7 +366,7 @@
       ],
       "images": [
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -394,7 +394,7 @@
           ]
         },
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -431,7 +431,7 @@
       ],
       "images": [
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -459,7 +459,7 @@
           ]
         },
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -496,7 +496,7 @@
       ],
       "images": [
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -528,7 +528,7 @@
       ],
       "images": [
         {
-          "alt": "HASRO/SAV Red Cyrilic 이미지 1",
+          "alt": "HASRO/SAV Red Cyrilic Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -551,7 +551,7 @@
           ]
         },
         {
-          "alt": "HASRO/SAV Red Cyrilic 이미지 2",
+          "alt": "HASRO/SAV Red Cyrilic Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -588,7 +588,7 @@
       ],
       "images": [
         {
-          "alt": "U9 Modifiler 이미지 1",
+          "alt": "U9 Modifiler Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -625,7 +625,7 @@
       ],
       "images": [
         {
-          "alt": "U9 Modifiler 이미지 1",
+          "alt": "U9 Modifiler Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -662,7 +662,7 @@
       ],
       "images": [
         {
-          "alt": "U9 Modifiler 이미지 1",
+          "alt": "U9 Modifiler Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -699,7 +699,7 @@
       ],
       "images": [
         {
-          "alt": "U9 Modifier 이미지 1",
+          "alt": "U9 Modifier Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -731,7 +731,7 @@
       ],
       "images": [
         {
-          "alt": "9009 Accent 이미지 1",
+          "alt": "9009 Accent Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -768,7 +768,7 @@
       ],
       "images": [
         {
-          "alt": "Cherry Accent 이미지 1",
+          "alt": "Cherry Accent Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -800,7 +800,7 @@
       ],
       "images": [
         {
-          "alt": "Old Accent 이미지 1",
+          "alt": "Old Accent Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -837,7 +837,7 @@
       ],
       "images": [
         {
-          "alt": "SpaceBar 이미지 1",
+          "alt": "SpaceBar Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -864,7 +864,7 @@
       ],
       "images": [
         {
-          "alt": "Space Bar 이미지 1",
+          "alt": "Space Bar Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -891,7 +891,7 @@
       ],
       "images": [
         {
-          "alt": "SpaceBar 이미지 1",
+          "alt": "SpaceBar Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -923,7 +923,7 @@
       ],
       "images": [
         {
-          "alt": "Novelty 이미지 1",
+          "alt": "Novelty Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -960,7 +960,7 @@
       ],
       "images": [
         {
-          "alt": "Relegendable 이미지 1",
+          "alt": "Relegendable Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -992,7 +992,7 @@
   ],
   "images": [
     {
-      "alt": "Black Snail 이미지 1",
+      "alt": "Black Snail Images 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -1020,7 +1020,7 @@
       ]
     },
     {
-      "alt": "Black Snail 이미지 2",
+      "alt": "Black Snail Images 2",
       "presentation": "render",
       "galleryVariants": [
         {

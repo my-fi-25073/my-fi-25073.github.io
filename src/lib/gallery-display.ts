@@ -100,3 +100,8 @@ export function buildSeriesFields(record: SeriesRecord, keys: readonly string[])
 export function buildKitFields(record: KitRecord, keys: readonly string[]) {
   return buildFields(record, keys, kitDefinitions);
 }
+
+export function galleryImageKey(image: { variants: { src: string }[] }) {
+  const src = image.variants[0].src;
+  return src.match(/-([a-f0-9]{12})-\d+\.(?:avif|webp)$/u)?.[1] ?? src;
+}

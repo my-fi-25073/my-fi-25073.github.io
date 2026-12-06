@@ -27,7 +27,7 @@
       ],
       "images": [
         {
-          "alt": "New Sleeves 이미지 1",
+          "alt": "New Sleeves Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -64,7 +64,7 @@
       ],
       "images": [
         {
-          "alt": "Original Sleeves 이미지 1",
+          "alt": "Original Sleeves Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -96,7 +96,7 @@
   ],
   "images": [
     {
-      "alt": "Mr. Sleeves 이미지 1",
+      "alt": "Mr. Sleeves Images 1",
       "presentation": "render",
       "galleryVariants": [
         {

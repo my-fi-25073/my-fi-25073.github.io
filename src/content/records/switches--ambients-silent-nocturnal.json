@@ -23,8 +23,9 @@
         "name": "Kailh Factory 20g",
         "status": null,
         "specifications": {
-          "actuation_force": "20g ± 5g",
-          "spring_stage": "single-stage"
+          "actuation_force": "20g",
+          "length": "10.46mm",
+          "spring_type": "LP"
         }
       },
       "isStock": false,
@@ -45,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Ambients Silent Nocturnal 사진 1",
+          "alt": "Ambients Silent Nocturnal Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -79,11 +80,15 @@
           "specifications": [
             {
               "label": "Actuation",
-              "value": "20g ± 5g"
+              "value": "20g"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Length",
+              "value": "10.46mm"
+            },
+            {
+              "label": "Type",
+              "value": "LP"
             }
           ],
           "manufacturerLogo": {
@@ -113,7 +118,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Ambients Silent Nocturnal 사진 1",
+      "alt": "Ambients Silent Nocturnal Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {

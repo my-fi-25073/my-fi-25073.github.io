@@ -43,7 +43,7 @@
       },
       "images": [
         {
-          "alt": "Ash 사진 1",
+          "alt": "Ash Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -66,7 +66,7 @@
           ]
         },
         {
-          "alt": "Ash 사진 2",
+          "alt": "Ash Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -130,7 +130,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Ash 사진 1",
+      "alt": "Ash Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "alt": "Ash 사진 2",
+      "alt": "Ash Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

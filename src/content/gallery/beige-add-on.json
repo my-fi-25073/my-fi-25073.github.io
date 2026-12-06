@@ -27,7 +27,7 @@
       ],
       "images": [
         {
-          "alt": "40s 이미지 1",
+          "alt": "40s Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -64,7 +64,7 @@
       ],
       "images": [
         {
-          "alt": "40s 이미지 1",
+          "alt": "40s Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -101,7 +101,7 @@
       ],
       "images": [
         {
-          "alt": "40s 이미지 1",
+          "alt": "40s Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -138,7 +138,7 @@
       ],
       "images": [
         {
-          "alt": "40s 이미지 1",
+          "alt": "40s Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -175,7 +175,7 @@
       ],
       "images": [
         {
-          "alt": "2002  이미지 1",
+          "alt": "2002  Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -212,7 +212,7 @@
       ],
       "images": [
         {
-          "alt": "CMYK 이미지 1",
+          "alt": "CMYK Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -245,7 +245,7 @@
       ],
       "images": [
         {
-          "alt": "Addition 이미지 1",
+          "alt": "Addition Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -283,7 +283,7 @@
       ],
       "images": [
         {
-          "alt": "Addition 이미지 1",
+          "alt": "Addition Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -315,25 +315,25 @@
       ],
       "images": [
         {
-          "alt": "Space Bars 이미지 1",
+          "alt": "Space Bars Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/beige-add-on/kit-4e805a829a574063-source-gallery-0-46f9930a6903-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/beige-add-on/kit-4e805a829a574063-gallery-0-c76ec9a9929a-gallery-6x5-23e4efa7fd49-640.webp",
               "width": 640,
               "height": 533
             }
           ],
           "variants": [
             {
-              "src": "/media/beige-add-on/kit-4e805a829a574063-source-gallery-0-46f9930a6903-640.avif",
+              "src": "/media/beige-add-on/kit-4e805a829a574063-gallery-0-c76ec9a9929a-640.avif",
               "width": 640,
-              "height": 449
+              "height": 350
             },
             {
-              "src": "/media/beige-add-on/kit-4e805a829a574063-source-gallery-0-46f9930a6903-1280.avif",
-              "width": 949,
-              "height": 666
+              "src": "/media/beige-add-on/kit-4e805a829a574063-gallery-0-c76ec9a9929a-1280.avif",
+              "width": 883,
+              "height": 483
             }
           ]
         }
@@ -348,7 +348,7 @@
       ],
       "images": [
         {
-          "alt": "R0 & R5 이미지 1",
+          "alt": "R0 & R5 Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -380,7 +380,7 @@
   ],
   "images": [
     {
-      "alt": "Beige Add On  이미지 1",
+      "alt": "Beige Add On  Images 1",
       "presentation": "photo",
       "galleryVariants": [
         {

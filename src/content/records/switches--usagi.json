@@ -22,10 +22,10 @@
         "name": "Bsun Factory Spring 43g",
         "status": null,
         "specifications": {
-          "actuation_force": "37g ± 5g",
-          "bottom_out_force": "43g ± 5g",
+          "actuation_force": "37g",
+          "bottom_out_force": "43g",
           "length": "20mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Usagi 사진 1",
+          "alt": "Usagi Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "alt": "Usagi 사진 2",
+          "alt": "Usagi Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -104,23 +104,23 @@
           "name": "Bsun Factory Spring 43g",
           "manufacturer": "Bsun",
           "series": "Factory",
-          "force": "43g ± 5g",
+          "force": "43g",
           "specifications": [
             {
               "label": "Actuation",
-              "value": "37g ± 5g"
+              "value": "37g"
             },
             {
               "label": "Bottom-out",
-              "value": "43g ± 5g"
+              "value": "43g"
             },
             {
               "label": "Length",
               "value": "20mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -150,7 +150,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Usagi 사진 1",
+      "alt": "Usagi Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -173,7 +173,7 @@
       ]
     },
     {
-      "alt": "Usagi 사진 2",
+      "alt": "Usagi Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

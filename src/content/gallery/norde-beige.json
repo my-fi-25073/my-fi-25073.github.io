@@ -28,7 +28,7 @@
       ],
       "images": [
         {
-          "alt": "Base 이미지 1",
+          "alt": "Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -56,7 +56,7 @@
           ]
         },
         {
-          "alt": "Base 이미지 2",
+          "alt": "Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -93,7 +93,7 @@
       ],
       "images": [
         {
-          "alt": "Base - Standard 이미지 1",
+          "alt": "Base - Standard Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -120,7 +120,7 @@
       ],
       "images": [
         {
-          "alt": "Base - Standard 이미지 1",
+          "alt": "Base - Standard Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -138,7 +138,7 @@
           ]
         },
         {
-          "alt": "Base - Standard 이미지 2",
+          "alt": "Base - Standard Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -160,7 +160,7 @@
   ],
   "images": [
     {
-      "alt": "Norde Beige 이미지 1",
+      "alt": "Norde Beige Images 1",
       "presentation": "photo",
       "galleryVariants": [
         {

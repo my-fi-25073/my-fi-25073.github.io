@@ -27,7 +27,7 @@
       ],
       "images": [
         {
-          "alt": "Base 이미지 1",
+          "alt": "Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -55,7 +55,7 @@
           ]
         },
         {
-          "alt": "Base 이미지 2",
+          "alt": "Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -92,7 +92,7 @@
       ],
       "images": [
         {
-          "alt": "Row 5 이미지 1",
+          "alt": "Row 5 Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -124,7 +124,7 @@
   ],
   "images": [
     {
-      "alt": "Handarbeige+ 이미지 1",
+      "alt": "Handarbeige+ Images 1",
       "presentation": "render",
       "galleryVariants": [
         {

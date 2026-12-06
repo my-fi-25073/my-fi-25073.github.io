@@ -24,7 +24,7 @@
         "specifications": {
           "actuation_force": "63g",
           "length": "20mm",
-          "spring_stage": "dual-stage"
+          "spring_type": "Multi-Stage"
         }
       },
       "isStock": true,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Summer Time V2 사진 1",
+          "alt": "Summer Time V2 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -73,7 +73,7 @@
           ]
         },
         {
-          "alt": "Summer Time V2 사진 2",
+          "alt": "Summer Time V2 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -109,8 +109,8 @@
               "value": "20mm"
             },
             {
-              "label": "Stages",
-              "value": "dual-stage"
+              "label": "Type",
+              "value": "Multi-Stage"
             }
           ],
           "manufacturerLogo": {
@@ -140,7 +140,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Summer Time V2 사진 1",
+      "alt": "Summer Time V2 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "alt": "Summer Time V2 사진 2",
+      "alt": "Summer Time V2 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

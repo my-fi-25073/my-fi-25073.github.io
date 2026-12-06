@@ -33,7 +33,7 @@ function dateField(value: string | null) {
     month: '2-digit',
     day: '2-digit',
   }).format(new Date(`${value}T00:00:00`)).replaceAll('. ', '/').replace('.', '');
-  return [{ key: 'lastBuiltAt', label: '마지막 빌드 날짜', value: formatted }];
+  return [{ key: 'lastBuiltAt', label: 'Last build date', value: formatted }];
 }
 
 const manifest = collectionData as CollectionManifest;
@@ -56,8 +56,8 @@ function keyboardLayoutFields(layouts: string[]): DisplayField[] {
     }
   }
   return [
-    ...listField('structures', '구조', structures),
-    ...listField('layouts', '배열', arrangements),
+    ...listField('structures', 'Structure', structures),
+    ...listField('layouts', 'Layout', arrangements),
   ];
 }
 
@@ -73,14 +73,14 @@ export function buildKeyboardDetailFields(record: KeyboardRecord): DisplayField[
   return [
     ...dateField(record.lastBuiltAt),
     ...keyboardLayoutFields(record.layouts),
-    ...listField('mounts', '마운트', mountNames(record.mounts)),
-    ...listField('plateMaterials', '보강판 재질', record.plates.filter((label) => plateMaterials.has(label))),
-    ...listField('plateDesigns', '보강판 형태', record.plates.filter((label) => plateDesigns.has(label))),
-    ...listField('plates', '보강판', record.plates.filter(
+    ...listField('mounts', 'Mount', mountNames(record.mounts)),
+    ...listField('plateMaterials', 'Plate material', record.plates.filter((label) => plateMaterials.has(label))),
+    ...listField('plateDesigns', 'Plate design', record.plates.filter((label) => plateDesigns.has(label))),
+    ...listField('plates', 'Plate', record.plates.filter(
       (label) => !plateMaterials.has(label) && !plateDesigns.has(label),
     )),
-    ...listField('foams', '폼', record.foams),
-    ...listField('modules', '모듈', record.modules),
-    ...listField('ergonomicFeatures', '인체공학 설계', record.ergonomicFeatures),
+    ...listField('foams', 'Foam', record.foams),
+    ...listField('modules', 'Modules', record.modules),
+    ...listField('ergonomicFeatures', 'Ergonomic design', record.ergonomicFeatures),
   ];
 }

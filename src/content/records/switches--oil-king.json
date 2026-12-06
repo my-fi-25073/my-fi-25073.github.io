@@ -23,7 +23,8 @@
         "status": null,
         "specifications": {
           "bottom_out_force": "80g",
-          "length": "19mm"
+          "length": "19mm",
+          "spring_type": "Extra Long"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Oil King 사진 1",
+          "alt": "Oil King Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Oil King 사진 2",
+          "alt": "Oil King Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -111,6 +112,10 @@
             {
               "label": "Length",
               "value": "19mm"
+            },
+            {
+              "label": "Type",
+              "value": "Extra Long"
             }
           ],
           "manufacturerLogo": {
@@ -140,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Oil King 사진 1",
+      "alt": "Oil King Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -163,7 +168,7 @@
       ]
     },
     {
-      "alt": "Oil King 사진 2",
+      "alt": "Oil King Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

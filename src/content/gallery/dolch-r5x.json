@@ -27,7 +27,7 @@
       ],
       "images": [
         {
-          "alt": "Base 이미지 1",
+          "alt": "Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -55,7 +55,7 @@
           ]
         },
         {
-          "alt": "Base 이미지 2",
+          "alt": "Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -92,7 +92,7 @@
       ],
       "images": [
         {
-          "alt": "R5X Extension  이미지 1",
+          "alt": "R5X Extension  Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -129,7 +129,7 @@
       ],
       "images": [
         {
-          "alt": "R5 Extension  이미지 1",
+          "alt": "R5 Extension  Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -161,7 +161,7 @@
       ],
       "images": [
         {
-          "alt": "Monochrome Extension 이미지 1",
+          "alt": "Monochrome Extension Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -198,7 +198,7 @@
       ],
       "images": [
         {
-          "alt": "R5X Extension  이미지 1",
+          "alt": "R5X Extension  Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -235,7 +235,7 @@
       ],
       "images": [
         {
-          "alt": "Monochrome Novelty 이미지 1",
+          "alt": "Monochrome Novelty Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -263,7 +263,7 @@
           ]
         },
         {
-          "alt": "Monochrome Novelty 이미지 1",
+          "alt": "Monochrome Novelty Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -295,7 +295,7 @@
   ],
   "images": [
     {
-      "alt": "Dolch R5X 이미지 1",
+      "alt": "Dolch R5X Images 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -323,7 +323,7 @@
       ]
     },
     {
-      "alt": "Dolch R5X 이미지 2",
+      "alt": "Dolch R5X Images 2",
       "presentation": "photo",
       "galleryVariants": [
         {

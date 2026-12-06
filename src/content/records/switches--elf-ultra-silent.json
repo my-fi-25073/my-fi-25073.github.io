@@ -41,7 +41,7 @@
       },
       "images": [
         {
-          "alt": "Elf Ultra-Silent 사진 1",
+          "alt": "Elf Ultra-Silent Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -64,7 +64,7 @@
           ]
         },
         {
-          "alt": "Elf Ultra-Silent 사진 2",
+          "alt": "Elf Ultra-Silent Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -89,7 +89,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Elf Ultra-Silent 사진 1",
+      "alt": "Elf Ultra-Silent Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -112,7 +112,7 @@
       ]
     },
     {
-      "alt": "Elf Ultra-Silent 사진 2",
+      "alt": "Elf Ultra-Silent Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

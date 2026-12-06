@@ -28,7 +28,7 @@
       ],
       "images": [
         {
-          "alt": "Regular Base 이미지 1",
+          "alt": "Regular Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -56,7 +56,7 @@
           ]
         },
         {
-          "alt": "Regular Base 이미지 2",
+          "alt": "Regular Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -93,7 +93,7 @@
       ],
       "images": [
         {
-          "alt": "Git Base 이미지 1",
+          "alt": "Git Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -130,7 +130,7 @@
       ],
       "images": [
         {
-          "alt": "Assembly Base 이미지 1",
+          "alt": "Assembly Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -167,7 +167,7 @@
       ],
       "images": [
         {
-          "alt": "40Bit Base 이미지 1",
+          "alt": "40Bit Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -195,7 +195,7 @@
           ]
         },
         {
-          "alt": "40Bit Base 이미지 2",
+          "alt": "40Bit Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -232,7 +232,7 @@
       ],
       "images": [
         {
-          "alt": "Colevrak 이미지 1",
+          "alt": "Colevrak Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -269,7 +269,7 @@
       ],
       "images": [
         {
-          "alt": "Hagoromo ANSI 이미지 1",
+          "alt": "Hagoromo ANSI Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -306,7 +306,7 @@
       ],
       "images": [
         {
-          "alt": "Vim 이미지 1",
+          "alt": "Vim Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -343,7 +343,7 @@
       ],
       "images": [
         {
-          "alt": "Vim 이미지 1",
+          "alt": "Vim Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -380,7 +380,7 @@
       ],
       "images": [
         {
-          "alt": "Alternate Function 이미지 1",
+          "alt": "Alternate Function Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -417,7 +417,7 @@
       ],
       "images": [
         {
-          "alt": "Extension 이미지 1",
+          "alt": "Extension Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -449,7 +449,7 @@
       ],
       "images": [
         {
-          "alt": "Coral Space Bars 이미지 1",
+          "alt": "Coral Space Bars Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -481,7 +481,7 @@
   ],
   "images": [
     {
-      "alt": "Oblivion 이미지 1",
+      "alt": "Oblivion Images 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -509,7 +509,7 @@
       ]
     },
     {
-      "alt": "Oblivion 이미지 2",
+      "alt": "Oblivion Images 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -537,7 +537,7 @@
       ]
     },
     {
-      "alt": "Oblivion 이미지 3",
+      "alt": "Oblivion Images 3",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -565,7 +565,7 @@
       ]
     },
     {
-      "alt": "Oblivion 이미지 4",
+      "alt": "Oblivion Images 4",
       "presentation": "render",
       "galleryVariants": [
         {

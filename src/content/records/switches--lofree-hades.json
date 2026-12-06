@@ -24,7 +24,8 @@
         "status": "partial",
         "specifications": {
           "actuation_force": "40g ± 10g",
-          "length": "15.5mm"
+          "length": "15.5mm",
+          "spring_type": "Middle"
         }
       },
       "isStock": true,
@@ -45,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Lofree Hades 사진 1",
+          "alt": "Lofree Hades Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +69,7 @@
           ]
         },
         {
-          "alt": "Lofree Hades 사진 2",
+          "alt": "Lofree Hades Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -91,7 +92,7 @@
           ]
         },
         {
-          "alt": "Lofree Hades 사진 3",
+          "alt": "Lofree Hades Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -126,7 +127,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Lofree Hades 사진 1",
+      "alt": "Lofree Hades Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -149,7 +150,7 @@
       ]
     },
     {
-      "alt": "Lofree Hades 사진 2",
+      "alt": "Lofree Hades Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -172,7 +173,7 @@
       ]
     },
     {
-      "alt": "Lofree Hades 사진 3",
+      "alt": "Lofree Hades Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {

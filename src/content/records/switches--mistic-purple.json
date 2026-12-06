@@ -24,7 +24,8 @@
         "specifications": {
           "actuation_force": "40g",
           "bottom_out_force": "50g",
-          "length": "21.9mm"
+          "length": "21.9mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -45,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Mistic Purple 사진 1",
+          "alt": "Mistic Purple Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +69,7 @@
           ]
         },
         {
-          "alt": "Mistic Purple 사진 2",
+          "alt": "Mistic Purple Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -106,6 +107,10 @@
             {
               "label": "Length",
               "value": "21.9mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -135,7 +140,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Mistic Purple 사진 1",
+      "alt": "Mistic Purple Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -158,7 +163,7 @@
       ]
     },
     {
-      "alt": "Mistic Purple 사진 2",
+      "alt": "Mistic Purple Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -197,3 +197,4 @@ img { display: block; max-width: 100%; }
 /* Hide the native rails while preserving scrolling and keyboard navigation. */
 * { scrollbar-width: none; }
 *::-webkit-scrollbar { display: none; }
+.k-switch-action-frame { display: block; width: 100%; max-width: 28rem; height: 17rem; border: var(--k-border-width) solid var(--k-rule); margin-top: var(--k-space-2); }

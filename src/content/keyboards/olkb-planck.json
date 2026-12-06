@@ -67,7 +67,7 @@
   },
   "images": [
     {
-      "alt": "OLKB Planck 사진 1",
+      "alt": "OLKB Planck Photo 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "alt": "OLKB Planck 사진 2",
+      "alt": "OLKB Planck Photo 2",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "alt": "OLKB Planck 사진 3",
+      "alt": "OLKB Planck Photo 3",
       "presentation": "photo",
       "galleryVariants": [
         {

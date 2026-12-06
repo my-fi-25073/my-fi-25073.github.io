@@ -24,7 +24,7 @@
         "specifications": {
           "bottom_out_force": "37g",
           "length": "20.0mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "MZ y3 사진 1",
+          "alt": "MZ y3 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "alt": "MZ y3 사진 2",
+          "alt": "MZ y3 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -114,8 +114,8 @@
               "value": "20.0mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -154,7 +154,7 @@
           "actuation_force": "20.4g",
           "bottom_out_force": "30g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -175,7 +175,7 @@
       },
       "images": [
         {
-          "alt": "MZ y3 사진 3",
+          "alt": "MZ y3 Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -198,7 +198,7 @@
           ]
         },
         {
-          "alt": "MZ y3 사진 4",
+          "alt": "MZ y3 Photo 4",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -248,8 +248,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -295,7 +295,8 @@
         "name": "Factory OG 45g",
         "status": "partial",
         "specifications": {
-          "length": "18mm"
+          "length": "18mm",
+          "spring_type": "Extra Long"
         }
       },
       "isStock": true,
@@ -316,7 +317,7 @@
       },
       "images": [
         {
-          "alt": "MZ y3 사진 5",
+          "alt": "MZ y3 Photo 5",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -339,7 +340,7 @@
           ]
         },
         {
-          "alt": "MZ y3 사진 6",
+          "alt": "MZ y3 Photo 6",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -369,7 +370,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "MZ y3 사진 1",
+      "alt": "MZ y3 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -392,7 +393,7 @@
       ]
     },
     {
-      "alt": "MZ y3 사진 2",
+      "alt": "MZ y3 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -420,7 +421,7 @@
       ]
     },
     {
-      "alt": "MZ y3 사진 3",
+      "alt": "MZ y3 Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -443,7 +444,7 @@
       ]
     },
     {
-      "alt": "MZ y3 사진 5",
+      "alt": "MZ y3 Photo 5",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -466,7 +467,7 @@
       ]
     },
     {
-      "alt": "MZ y3 사진 6",
+      "alt": "MZ y3 Photo 6",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -509,5 +510,35 @@
     ]
   },
   "coverImageIndex": 0,
-  "coverIsProductImage": true
+  "coverIsProductImage": true,
+  "specificationImages": [
+    {
+      "alt": "MZ y3 Photo 2",
+      "presentation": "render",
+      "galleryVariants": [
+        {
+          "src": "/media/switches/mz-y3/41cc54cf0eb64875-40b562e7b283-source-gallery-1-88dffb85dfed-gallery-4x3-5332ac4ca83a-640.webp",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/switches/mz-y3/41cc54cf0eb64875-40b562e7b283-source-gallery-1-88dffb85dfed-640.avif",
+          "width": 640,
+          "height": 588
+        },
+        {
+          "src": "/media/switches/mz-y3/41cc54cf0eb64875-40b562e7b283-source-gallery-1-88dffb85dfed-1280.avif",
+          "width": 1280,
+          "height": 1175
+        },
+        {
+          "src": "/media/switches/mz-y3/41cc54cf0eb64875-40b562e7b283-source-gallery-1-88dffb85dfed-2400.avif",
+          "width": 1322,
+          "height": 1214
+        }
+      ]
+    }
+  ]
 }

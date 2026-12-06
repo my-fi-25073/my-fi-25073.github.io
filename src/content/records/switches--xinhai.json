@@ -23,7 +23,8 @@
         "status": null,
         "specifications": {
           "bottom_out_force": "45g",
-          "length": "21.1mm"
+          "length": "21.1mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Xinhai 사진 1",
+          "alt": "Xinhai Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Xinhai 사진 2",
+          "alt": "Xinhai Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -111,6 +112,10 @@
             {
               "label": "Length",
               "value": "21.1mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -140,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Xinhai 사진 1",
+      "alt": "Xinhai Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -163,7 +168,7 @@
       ]
     },
     {
-      "alt": "Xinhai 사진 2",
+      "alt": "Xinhai Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

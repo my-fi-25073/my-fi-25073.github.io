@@ -43,7 +43,7 @@
       },
       "images": [
         {
-          "alt": "White Owl Mini 사진 1",
+          "alt": "White Owl Mini Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -71,7 +71,7 @@
           ]
         },
         {
-          "alt": "White Owl Mini 사진 2",
+          "alt": "White Owl Mini Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -101,7 +101,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "White Owl Mini 사진 1",
+      "alt": "White Owl Mini Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -129,7 +129,7 @@
       ]
     },
     {
-      "alt": "White Owl Mini 사진 2",
+      "alt": "White Owl Mini Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

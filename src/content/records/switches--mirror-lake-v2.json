@@ -22,9 +22,9 @@
         "name": "Keygeek Factory Spring 57.5g",
         "status": null,
         "specifications": {
-          "bottom_out_force": "57.5g ± 5g",
+          "bottom_out_force": "57.5g",
           "length": "22mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Mirror Lake V2 사진 1",
+          "alt": "Mirror Lake V2 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "alt": "Mirror Lake V2 사진 2",
+          "alt": "Mirror Lake V2 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -98,19 +98,19 @@
           "name": "Keygeek Factory Spring 57.5g",
           "manufacturer": "Keygeek",
           "series": "Factory",
-          "force": "57.5g ± 5g",
+          "force": "57.5g",
           "specifications": [
             {
               "label": "Bottom-out",
-              "value": "57.5g ± 5g"
+              "value": "57.5g"
             },
             {
               "label": "Length",
               "value": "22mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -140,7 +140,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Mirror Lake V2 사진 1",
+      "alt": "Mirror Lake V2 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "alt": "Mirror Lake V2 사진 2",
+      "alt": "Mirror Lake V2 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

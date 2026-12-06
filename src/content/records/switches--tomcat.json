@@ -23,7 +23,8 @@
         "status": "partial",
         "specifications": {
           "length": "20.0mm",
-          "spring_stage": "single-stage"
+          "spring_stage": "single-stage",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Tomcat 사진 1",
+          "alt": "Tomcat Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Tomcat 사진 2",
+          "alt": "Tomcat Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -102,7 +103,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Tomcat 사진 1",
+      "alt": "Tomcat Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -125,7 +126,7 @@
       ]
     },
     {
-      "alt": "Tomcat 사진 2",
+      "alt": "Tomcat Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -52,7 +52,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Blossom 사진 1",
+          "alt": "MX2A Blossom Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -75,7 +75,7 @@
           ]
         },
         {
-          "alt": "MX2A Blossom 사진 2",
+          "alt": "MX2A Blossom Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -111,7 +111,7 @@
           "actuation_force": "20.4g",
           "bottom_out_force": "30g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -132,7 +132,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Blossom 사진 3",
+          "alt": "MX2A Blossom Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -177,8 +177,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -302,7 +302,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "MX2A Blossom 사진 1",
+      "alt": "MX2A Blossom Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -325,7 +325,7 @@
       ]
     },
     {
-      "alt": "MX2A Blossom 사진 2",
+      "alt": "MX2A Blossom Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -348,7 +348,7 @@
       ]
     },
     {
-      "alt": "MX2A Blossom 사진 3",
+      "alt": "MX2A Blossom Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -52,17 +52,17 @@ function errorFor(field) {
   return error;
 }
 function validationMessage(field) {
-  if (field.required && typeof field.value === 'string' && !field.value.trim()) return '필수 항목입니다.';
+  if (field.required && typeof field.value === 'string' && !field.value.trim()) return 'Required field.';
   const valid = field.validity;
   if (valid.valid) return '';
   if (valid.customError) return field.validationMessage;
-  if (valid.valueMissing) return '필수 항목입니다.';
-  if (valid.badInput) return '숫자를 입력해 주세요.';
-  if (valid.typeMismatch) return field.type === 'url' ? '올바른 URL을 입력해 주세요.' : '입력 형식을 확인해 주세요.';
-  if (valid.rangeUnderflow) return field.min + ' 이상의 값을 입력해 주세요.';
-  if (valid.rangeOverflow) return field.max + ' 이하의 값을 입력해 주세요.';
-  if (valid.stepMismatch) return '허용된 입력 단위를 확인해 주세요.';
-  return '입력값을 확인해 주세요.';
+  if (valid.valueMissing) return 'Required field.';
+  if (valid.badInput) return 'Enter a number.';
+  if (valid.typeMismatch) return field.type === 'url' ? 'Valid URL required.' : 'Check the input format.';
+  if (valid.rangeUnderflow) return 'Enter a value of ' + field.min + ' or greater.';
+  if (valid.rangeOverflow) return 'Enter a value of ' + field.max + ' or less.';
+  if (valid.stepMismatch) return 'Check the allowed increment.';
+  return 'Check the value.';
 }
 function validate(field) {
   const message = validationMessage(field);
@@ -95,7 +95,7 @@ function initializeMenus(root) {
     panel.id ||= 'k-menu-' + ++nextId;
     panel.classList.add('k-popover', 'k-select-popup', 'k-action-menu');
     panel.setAttribute('role', 'menu');
-    panel.setAttribute('aria-label', trigger.getAttribute('aria-label') || '작업');
+    panel.setAttribute('aria-label', trigger.getAttribute('aria-label') || 'Actions');
     trigger.classList.add('k-button');
     trigger.dataset.iconOnly = '';
     trigger.dataset.variant = 'quiet';
@@ -191,12 +191,12 @@ export function initializeControls(root = document) {
       if (field.type === 'search') {
         const group = groupField(field);
         group.dataset.searchField = '';
-        const clear = iconButton('검색 지우기', '×');
+        const clear = iconButton('Clear search', '×');
         clear.classList.add('k-search-clear'); clear.dataset.searchClear = '';
         group.append(clear);
       } else if (field.type === 'number' && field.step !== 'any') {
         const group = groupField(field); group.dataset.numberField = '';
-        for (const [step, label, symbol] of [[-1,'줄이기','−'],[1,'늘리기','+']]) {
+        for (const [step, label, symbol] of [[-1,'Decrease','−'],[1,'Increase','+']]) {
           const control = iconButton(label, symbol); control.dataset.step = step; group.append(control);
         }
       } else if (field.type === 'date') {
@@ -206,8 +206,8 @@ export function initializeControls(root = document) {
         input.dataset.validationProxyFor = field.id; input.placeholder = 'YYYY-MM-DD';
         const label = field.labels?.[0];
         if (label) { label.id ||= field.id + '-label'; input.setAttribute('aria-labelledby', label.id); label.htmlFor = input.id; }
-        else input.setAttribute('aria-label', field.getAttribute('aria-label') || '날짜');
-        const trigger = iconButton('날짜 선택', '▦'); trigger.dataset.dateOpen = '';
+        else input.setAttribute('aria-label', field.getAttribute('aria-label') || 'Date');
+        const trigger = iconButton('Select date', '▦'); trigger.dataset.dateOpen = '';
         group.append(input, trigger); errorFor(field);
         input.setAttribute('aria-describedby', field.dataset.errorTarget);
       }
@@ -236,7 +236,7 @@ export function setButtonBusy(button, busy) {
   }
 }
 
-export function confirmAction({ message, confirmLabel = '확인', title = '변경 확인' }) {
+export function confirmAction({ message, confirmLabel = 'Confirm', title = 'Confirm change' }) {
   return new Promise(resolve => {
     const opener = document.activeElement;
     const dialog = element('dialog', 'k-dialog'); dialog.dataset.dialogProfile = 'confirmation';
@@ -245,7 +245,7 @@ export function confirmAction({ message, confirmLabel = '확인', title = '변�
     const description = element('p', '', message); description.id = heading.id + '-description';
     dialog.setAttribute('aria-describedby', description.id);
     const footer = element('footer', 'k-actions');
-    const cancel = element('button', 'k-button', '취소'); cancel.type = 'button'; cancel.autofocus = true;
+    const cancel = element('button', 'k-button', 'Cancel'); cancel.type = 'button'; cancel.autofocus = true;
     const confirm = element('button', 'k-button', confirmLabel); confirm.type = 'button'; confirm.dataset.variant = 'primary';
     footer.append(cancel, confirm); dialog.append(heading, description, footer); document.body.append(dialog);
     cancel.addEventListener('click', () => dialog.close('cancel'));

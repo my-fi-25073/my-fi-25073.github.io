@@ -22,9 +22,8 @@
         "name": "HMX Factory Spring 55g",
         "status": null,
         "specifications": {
-          "actuation_force": "45g ± 2g",
-          "bottom_out_force": "55g ± 2g",
-          "spring_stage": "single-stage"
+          "actuation_force": "45g",
+          "bottom_out_force": "55g"
         }
       },
       "isStock": true,
@@ -45,7 +44,7 @@
       },
       "images": [
         {
-          "alt": "Cosmic Purple 사진 1",
+          "alt": "Cosmic Purple Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -63,7 +62,7 @@
           ]
         },
         {
-          "alt": "Cosmic Purple 사진 2",
+          "alt": "Cosmic Purple Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -88,19 +87,15 @@
           "name": "HMX Factory Spring 55g",
           "manufacturer": "HMX",
           "series": "Factory",
-          "force": "55g ± 2g",
+          "force": "55g",
           "specifications": [
             {
               "label": "Actuation",
-              "value": "45g ± 2g"
+              "value": "45g"
             },
             {
               "label": "Bottom-out",
-              "value": "55g ± 2g"
-            },
-            {
-              "label": "Stages",
-              "value": "single-stage"
+              "value": "55g"
             }
           ],
           "manufacturerLogo": {
@@ -130,7 +125,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Cosmic Purple 사진 1",
+      "alt": "Cosmic Purple Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -148,7 +143,7 @@
       ]
     },
     {
-      "alt": "Cosmic Purple 사진 2",
+      "alt": "Cosmic Purple Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

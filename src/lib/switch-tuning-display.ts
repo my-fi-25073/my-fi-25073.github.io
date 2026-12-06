@@ -51,6 +51,7 @@ const springSpecLabels = {
   final_force: 'Final force',
   length: 'Length',
   spring_stage: 'Stages',
+  spring_type: 'Type',
 };
 
 function lubricationText(item: SwitchTuning['lubrication']['stem']) {
@@ -62,17 +63,6 @@ function lubricationText(item: SwitchTuning['lubrication']['stem']) {
 
 export function buildSwitchTuningFields(tuning: SwitchTuning): DisplayField[] {
   const fields: DisplayField[] = [];
-  const specs = tuning.switchSpecifications;
-  if (specs?.actuationForce) fields.push({ key: 'switchActuationForce', label: 'Actuation', value: specs.actuationForce });
-  if (specs?.actuationTravel) fields.push({ key: 'actuationTravel', label: 'Pre-travel', value: specs.actuationTravel });
-  if (specs?.totalTravel) fields.push({ key: 'totalTravel', label: 'Total travel', value: specs.totalTravel });
-  if (specs?.springLength) fields.push({ key: 'springLength', label: 'Length', value: specs.springLength });
-  if (specs?.durabilityCycles) {
-    fields.push({ key: 'durabilityCycles', label: 'Lifespan', value: `${specs.durabilityCycles.toLocaleString('en-US')} cycles` });
-  }
-  if (specs?.factoryLubed !== undefined) {
-    fields.push({ key: 'factoryLubed', label: 'Factory lubrication', value: specs.factoryLubed ? 'Factory Lube' : 'No-Lube' });
-  }
   const unresolvedSpring = tuning.spring.resolution === 'stock_unresolved';
   if (tuning.spring.resolution === 'selected' && tuning.spring.name) {
     fields.push({ key: 'spring', label: 'Spring', value: tuning.spring.name });

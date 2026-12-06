@@ -22,10 +22,10 @@
         "name": "HMX Factory Spring 53g",
         "status": null,
         "specifications": {
-          "actuation_force": "48g ± 5g",
-          "bottom_out_force": "53g ± 5g",
+          "actuation_force": "48g",
+          "bottom_out_force": "53g",
           "length": "22.0mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Vintage Citrus 사진 1",
+          "alt": "Vintage Citrus Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "alt": "Vintage Citrus 사진 2",
+          "alt": "Vintage Citrus Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -104,23 +104,23 @@
           "name": "HMX Factory Spring 53g",
           "manufacturer": "HMX",
           "series": "Factory",
-          "force": "53g ± 5g",
+          "force": "53g",
           "specifications": [
             {
               "label": "Actuation",
-              "value": "48g ± 5g"
+              "value": "48g"
             },
             {
               "label": "Bottom-out",
-              "value": "53g ± 5g"
+              "value": "53g"
             },
             {
               "label": "Length",
               "value": "22.0mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -150,7 +150,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Vintage Citrus 사진 1",
+      "alt": "Vintage Citrus Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -173,7 +173,7 @@
       ]
     },
     {
-      "alt": "Vintage Citrus 사진 2",
+      "alt": "Vintage Citrus Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

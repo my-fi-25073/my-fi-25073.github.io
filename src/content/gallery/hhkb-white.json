@@ -26,7 +26,7 @@
       ],
       "images": [
         {
-          "alt": "Blank Base 이미지 1",
+          "alt": "Blank Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -63,7 +63,7 @@
       ],
       "images": [
         {
-          "alt": "Realforce Alpha 이미지 1",
+          "alt": "Realforce Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -100,7 +100,7 @@
       ],
       "images": [
         {
-          "alt": "Stamped Mod 이미지 1",
+          "alt": "Stamped Mod Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -137,7 +137,7 @@
       ],
       "images": [
         {
-          "alt": "Accents 이미지 1",
+          "alt": "Accents Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -174,7 +174,7 @@
       ],
       "images": [
         {
-          "alt": "Realforce Extra 이미지 1",
+          "alt": "Realforce Extra Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -206,7 +206,7 @@
   ],
   "images": [
     {
-      "alt": "HHKB White 이미지 1",
+      "alt": "HHKB White Images 1",
       "preserveColor": true,
       "presentation": "icon",
       "galleryVariants": [

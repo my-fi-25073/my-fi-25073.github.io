@@ -26,7 +26,7 @@
       ],
       "images": [
         {
-          "alt": "Base 이미지 1",
+          "alt": "Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -54,7 +54,7 @@
           ]
         },
         {
-          "alt": "Base 이미지 2",
+          "alt": "Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -86,7 +86,7 @@
   ],
   "images": [
     {
-      "alt": "LAK Gold On Black 이미지 1",
+      "alt": "LAK Gold On Black Images 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "alt": "LAK Gold On Black 이미지 1",
+      "alt": "LAK Gold On Black Images 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "alt": "LAK Gold On Black 이미지 2",
+      "alt": "LAK Gold On Black Images 2",
       "presentation": "render",
       "galleryVariants": [
         {

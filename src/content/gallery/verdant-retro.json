@@ -27,7 +27,7 @@
       ],
       "images": [
         {
-          "alt": "Base 이미지 1",
+          "alt": "Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -55,7 +55,7 @@
           ]
         },
         {
-          "alt": "Base 이미지 2",
+          "alt": "Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -87,7 +87,7 @@
   ],
   "images": [
     {
-      "alt": "Verdant Retro 이미지 1",
+      "alt": "Verdant Retro Images 1",
       "presentation": "render",
       "galleryVariants": [
         {

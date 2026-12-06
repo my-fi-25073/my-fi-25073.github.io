@@ -4,6 +4,7 @@ import DisplayFields from '../../components/DisplayFields.astro';
 import ImageGallery from '../../components/ImageGallery.astro';
 import Lightbox from '../../components/Lightbox.astro';
 import UsedKeyboards from '../../components/UsedKeyboards.astro';
+import SwitchTuningSpecs from '../../components/SwitchTuningSpecs.astro';
 import FootprintView from '../../components/FootprintView.astro';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import { buildDomainFields } from '../../lib/domain-display';
@@ -36,6 +37,7 @@ const fields = family ? [
   }),
 ] : buildDomainFields(record);
 const sections = records.map((product) => ({
+  product,
   placeholderLogo: product.manufacturerLogo,
   label: family ? product.modelFamily!.variantLabel : 'Tuning Specs',
   tunings: publicSwitchTunings(product).toSorted((a, b) => (
@@ -48,25 +50,34 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
 <SiteLayout title={title}>
   <article class="detail shell">
     <header class="detail-header"><h1>{title}</h1></header>
-    {fields.length > 0 && <DisplayFields fields={fields} variant="detail" textFootprint />}
-    {sections.map(({ label, tunings, placeholderLogo }) => (family || tunings.length > 0) && (
+    {fields.length > 0 && <DisplayFields fields={fields} variant="detail" textFootprint switchTitle={title} />}
+    {!family && record.parts.length > 0 && (
+      <section aria-label="Franken components">
+        <h2>Franken</h2>
+        <dl class="product-parts">{Object.entries(partLabels).map(([role,label]) => {
+          const part = record.parts.find(p => p.role === role);
+          return part && <div><dt>{label}</dt><dd>{part.donor}</dd></div>;
+        })}</dl>
+      </section>
+    )}
+    {sections.map(({ product, label, tunings, placeholderLogo }) => tunings.length > 0 && (
       <section class="record-section switch-tunings kl-gallery-scope" aria-label={label}>
         <div class="section-heading"><h2>{label}</h2></div>
-        <ul class="kl-gallery" data-gallery-role="archive">
+        {tunings.length === 1 ? <>
+          <h3>{tunings[0].label}</h3>
+          {tunings[0].tuning.donorDescription && <p>{tunings[0].tuning.donorDescription}</p>}
+          <SwitchTuningSpecs record={product} tuning={tunings[0].tuning} title={tunings[0].label} />
+        </> : <ul class="kl-gallery" data-gallery-role="archive">
           {tunings.map(({ label, href, tuning }) => <li set:html={renderGalleryCard({
             title: label, href, kind: 'switch', image: galleryImage(switchCoverImage(tuning), 'switch'),
             metadata: [{ value: tuning.donorDescription }],
             placeholderLogo: galleryImage(placeholderLogo, 'vendor'),
           })} />)}
-        </ul>
+        </ul>}
+        {product.specificationImages?.length && <section aria-label="Stock specifications"><h3>Stock specifications</h3><ImageGallery images={product.specificationImages} label={product.title} compact /></section>}
       </section>
     ))}
     {!family && record.tunings.length === 0 && <div class="switch-photos"><ImageGallery images={record.images} label={title} compact /></div>}
-    {!family && record.parts.length > 0 && (
-      <dl class="product-parts" aria-label="Franken components">
-        {record.parts.map((part) => <div><dt>{partLabels[part.role]}</dt><dd>{part.donor}</dd></div>)}
-      </dl>
-    )}
     <UsedKeyboards kind="switch" componentHrefs={sections.flatMap(section => section.tunings.map(t => t.href))} />
     {fields.filter(field => field.key === 'footprintType').map(field => (
       <details class="k-disclosure record-section"><summary>{field.value} footprint</summary><FootprintView name={field.value} /></details>

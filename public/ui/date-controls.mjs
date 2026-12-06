@@ -26,7 +26,7 @@ function element(tag, className, text) {
   if (text !== undefined) node.textContent = text;
   return node;
 }
-const weekdayNames = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
+const weekdayNames = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
 export function initializeDates(root = document) {
   for (const group of root.querySelectorAll('[data-date-field]')) {
@@ -48,7 +48,7 @@ export function initializeDates(root = document) {
     panel.id = native.id + '-calendar';
     panel.setAttribute('role', 'dialog');
     panel.setAttribute('aria-modal', 'false');
-    panel.setAttribute('aria-label', '날짜 선택');
+    panel.setAttribute('aria-label', 'Select date');
     trigger.setAttribute('aria-haspopup', 'dialog');
     trigger.setAttribute('aria-controls', panel.id);
     trigger.setAttribute('aria-expanded', 'false');
@@ -77,14 +77,14 @@ export function initializeDates(root = document) {
       }
     }
     function commit(value) {
-      if (!value && native.required) { setError('날짜를 입력해 주세요.'); return false; }
-      if (value && !parse(value)) { setError('실제 존재하는 날짜를 YYYY-MM-DD 형식으로 입력해 주세요.'); return false; }
-      if (value && !allowed(value)) { setError('허용된 날짜 범위에서 선택해 주세요.'); return false; }
+      if (!value && native.required) { setError('Enter a date.'); return false; }
+      if (value && !parse(value)) { setError('Enter a valid date in YYYY-MM-DD format.'); return false; }
+      if (value && !allowed(value)) { setError('Date is outside the allowed range.'); return false; }
       const changed = native.value !== value;
       native.value = value;
       input.value = value;
       setError('');
-      trigger.setAttribute('aria-label', value ? '날짜 선택, ' + value : '날짜 선택');
+      trigger.setAttribute('aria-label', value ? 'Select date, ' + value : 'Select date');
       if (changed) {
         native.dispatchEvent(new Event('input', { bubbles: true }));
         native.dispatchEvent(new Event('change', { bubbles: true }));
@@ -118,16 +118,16 @@ export function initializeDates(root = document) {
       previous.dataset.iconOnly = '';
       previous.dataset.variant = 'quiet';
       previous.dataset.month = 'previous';
-      previous.setAttribute('aria-label', '이전 달');
+      previous.setAttribute('aria-label', 'Previous month');
       previous.addEventListener('click', () => moveMonth(-1, 'previous'));
-      const heading = element('strong', '', cursor.getUTCFullYear() + '년 ' + (cursor.getUTCMonth() + 1) + '월');
+      const heading = element('strong', '', cursor.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }));
       heading.setAttribute('aria-live', 'polite');
       const next = element('button', 'k-button', '›');
       next.type = 'button';
       next.dataset.iconOnly = '';
       next.dataset.variant = 'quiet';
       next.dataset.month = 'next';
-      next.setAttribute('aria-label', '다음 달');
+      next.setAttribute('aria-label', 'Next month');
       next.addEventListener('click', () => moveMonth(1, 'next'));
       header.append(previous, heading, next);
       const grid = element('div', 'k-calendar-grid');
@@ -197,12 +197,12 @@ export function initializeDates(root = document) {
         row.append(cell);
       }
       const footer = element('div', 'k-calendar-footer');
-      const clear = element('button', 'k-button', '날짜 지우기');
+      const clear = element('button', 'k-button', 'Clear date');
       clear.type = 'button';
       clear.dataset.variant = 'quiet';
       clear.disabled = native.required;
       clear.addEventListener('click', () => { if (commit('')) close(); });
-      footer.append(clear, element('small', 'k-hint', '방향키 이동 · Enter 선택 · Esc 닫기'));
+      footer.append(clear, element('small', 'k-hint', 'Arrow keys to move · Enter Select · Esc Close'));
       panel.append(header, grid, footer);
       position();
       if (focusTarget) {
@@ -232,8 +232,8 @@ export function initializeDates(root = document) {
     input.addEventListener('input', () => {
       // A pending invalid string must block submission without replacing the committed date.
       const value = input.value.trim();
-      const message = value && !parse(value) ? '실제 존재하는 날짜를 YYYY-MM-DD 형식으로 입력해 주세요.'
-        : value && !allowed(value) ? '허용된 날짜 범위에서 선택해 주세요.' : '';
+      const message = value && !parse(value) ? 'Enter a valid date in YYYY-MM-DD format.'
+        : value && !allowed(value) ? 'Date is outside the allowed range.' : '';
       native.setCustomValidity(message);
     });
     native.addEventListener('change', () => { input.value = native.value; });
@@ -274,6 +274,6 @@ export function initializeDates(root = document) {
       attributes: true, attributeFilter: ['disabled', 'readonly', 'aria-invalid'],
     });
     synchronizeAvailability();
-    trigger.setAttribute('aria-label', native.value ? '날짜 선택, ' + native.value : '날짜 선택');
+    trigger.setAttribute('aria-label', native.value ? 'Select date, ' + native.value : 'Select date');
   }
 }

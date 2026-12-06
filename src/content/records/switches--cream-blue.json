@@ -43,7 +43,7 @@
       },
       "images": [
         {
-          "alt": "Cream Blue 사진 1",
+          "alt": "Cream Blue Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -71,7 +71,7 @@
           ]
         },
         {
-          "alt": "Cream Blue 사진 2",
+          "alt": "Cream Blue Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -106,7 +106,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Cream Blue 사진 1",
+      "alt": "Cream Blue Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -134,7 +134,7 @@
       ]
     },
     {
-      "alt": "Cream Blue 사진 2",
+      "alt": "Cream Blue Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

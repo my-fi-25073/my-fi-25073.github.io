@@ -23,8 +23,8 @@
         "status": null,
         "specifications": {
           "actuation_force": "53g",
-          "tactile_force": "66.3g",
-          "bottom_out_force": "203.9g"
+          "bottom_out_force": "203.9g",
+          "spring_type": "ULP"
         }
       },
       "isStock": false,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "MX ULP Click 사진 2",
+          "alt": "MX ULP Click Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -63,7 +63,7 @@
           ]
         },
         {
-          "alt": "MX ULP Click 사진 3",
+          "alt": "MX ULP Click Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -95,12 +95,12 @@
               "value": "53g"
             },
             {
-              "label": "Tactile peak",
-              "value": "66.3g"
-            },
-            {
               "label": "Bottom-out",
               "value": "203.9g"
+            },
+            {
+              "label": "Type",
+              "value": "ULP"
             }
           ],
           "manufacturerLogo": {
@@ -130,7 +130,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "MX ULP Click 사진 1",
+      "alt": "MX ULP Click Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "alt": "MX ULP Click 사진 2",
+      "alt": "MX ULP Click Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -171,7 +171,7 @@
       ]
     },
     {
-      "alt": "MX ULP Click 사진 3",
+      "alt": "MX ULP Click Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {

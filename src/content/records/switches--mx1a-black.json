@@ -32,7 +32,7 @@
           "actuation_force": "20.4g",
           "bottom_out_force": "30g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -53,7 +53,7 @@
       },
       "images": [
         {
-          "alt": "MX1A Black 사진 1",
+          "alt": "MX1A Black Photo 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -77,24 +77,6 @@
               "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-e3b706904f56-source-gallery-0-aaf50a47cf7a-2400.avif",
               "width": 1540,
               "height": 1401
-            }
-          ]
-        },
-        {
-          "alt": "MX1A Black 사진 2",
-          "presentation": "render",
-          "galleryVariants": [
-            {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-e3b706904f56-source-gallery-1-4b5dae16bb5c-gallery-4x3-5332ac4ca83a-640.webp",
-              "width": 640,
-              "height": 480
-            }
-          ],
-          "variants": [
-            {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-e3b706904f56-source-gallery-1-4b5dae16bb5c-640.avif",
-              "width": 484,
-              "height": 489
             }
           ]
         }
@@ -121,8 +103,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -285,7 +267,7 @@
           "actuation_force": "25.5g",
           "bottom_out_force": "35g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -306,112 +288,84 @@
       },
       "images": [
         {
-          "alt": "MX1A Black 사진 3",
-          "presentation": "photo",
-          "galleryVariants": [
-            {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-3bd9c0696667-gallery-4x3-23e4efa7fd49-640.webp",
-              "width": 640,
-              "height": 480
-            }
-          ],
-          "variants": [
-            {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-3bd9c0696667-640.avif",
-              "width": 640,
-              "height": 592
-            },
-            {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-3bd9c0696667-1280.avif",
-              "width": 1280,
-              "height": 1184
-            },
-            {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-3bd9c0696667-2400.avif",
-              "width": 1634,
-              "height": 1511
-            }
-          ]
-        },
-        {
-          "alt": "MX1A Black 사진 4",
+          "alt": "MX1A Black Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-gallery-4x3-5332ac4ca83a-640.webp",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-gallery-4x3-5332ac4ca83a-640.webp",
               "width": 640,
               "height": 480
             }
           ],
           "variants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-640.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-640.avif",
               "width": 640,
               "height": 509
             },
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-1280.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-1280.avif",
               "width": 1280,
               "height": 1018
             },
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-2400.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-2400.avif",
               "width": 1395,
               "height": 1109
             }
           ]
         },
         {
-          "alt": "MX1A Black 사진 5",
+          "alt": "MX1A Black Photo 3",
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-e4de767ac9ae-gallery-4x3-23e4efa7fd49-640.webp",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-gallery-4x3-23e4efa7fd49-640.webp",
               "width": 640,
               "height": 480
             }
           ],
           "variants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-e4de767ac9ae-640.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-640.avif",
               "width": 640,
               "height": 615
             },
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-e4de767ac9ae-1280.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-1280.avif",
               "width": 1280,
               "height": 1230
             },
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-e4de767ac9ae-2400.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-2400.avif",
               "width": 1779,
               "height": 1710
             }
           ]
         },
         {
-          "alt": "MX1A Black 사진 6",
+          "alt": "MX1A Black Photo 4",
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-3-8ff77b5ccf74-gallery-4x3-23e4efa7fd49-640.webp",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-gallery-4x3-23e4efa7fd49-640.webp",
               "width": 640,
               "height": 480
             }
           ],
           "variants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-3-8ff77b5ccf74-640.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-640.avif",
               "width": 640,
               "height": 618
             },
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-3-8ff77b5ccf74-1280.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-1280.avif",
               "width": 1280,
               "height": 1237
             },
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-3-8ff77b5ccf74-2400.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-2400.avif",
               "width": 1298,
               "height": 1254
             }
@@ -440,8 +394,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -593,11 +547,10 @@
         }
       ],
       "detailImageIndexes": [
-        0,
-        2,
-        3
+        1,
+        2
       ],
-      "coverImageIndex": 2
+      "coverImageIndex": 1
     },
     {
       "label": "25g · 205 G0",
@@ -609,7 +562,7 @@
           "actuation_force": "20.4g",
           "bottom_out_force": "25g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -630,7 +583,7 @@
       },
       "images": [
         {
-          "alt": "MX1A Black 사진 7",
+          "alt": "MX1A Black Photo 5",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -675,8 +628,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -839,7 +792,7 @@
           "actuation_force": "20.4g",
           "bottom_out_force": "25g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -860,7 +813,7 @@
       },
       "images": [
         {
-          "alt": "MX1A Black 사진 8",
+          "alt": "MX1A Black Photo 6",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -905,8 +858,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -1066,8 +1019,10 @@
         "name": "TX Middle 50g",
         "status": null,
         "specifications": {
+          "actuation_force": "39g",
           "bottom_out_force": "50g",
-          "length": "15mm"
+          "length": "15mm",
+          "spring_type": "Middle"
         }
       },
       "isStock": false,
@@ -1088,7 +1043,7 @@
       },
       "images": [
         {
-          "alt": "MX1A Black 사진 9",
+          "alt": "MX1A Black Photo 7",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -1116,7 +1071,7 @@
           ]
         },
         {
-          "alt": "MX1A Black 사진 10",
+          "alt": "MX1A Black Photo 8",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1154,12 +1109,20 @@
           "force": "50g",
           "specifications": [
             {
+              "label": "Actuation",
+              "value": "39g"
+            },
+            {
               "label": "Bottom-out",
               "value": "50g"
             },
             {
               "label": "Length",
               "value": "15mm"
+            },
+            {
+              "label": "Type",
+              "value": "Middle"
             }
           ],
           "manufacturerLogo": {
@@ -1296,7 +1259,7 @@
           "actuation_force": "20.4g",
           "bottom_out_force": "25g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -1317,7 +1280,7 @@
       },
       "images": [
         {
-          "alt": "MX1A Black 사진 11",
+          "alt": "MX1A Black Photo 9",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -1345,7 +1308,7 @@
           ]
         },
         {
-          "alt": "MX1A Black 사진 12",
+          "alt": "MX1A Black Photo 10",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1395,8 +1358,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -1561,12 +1524,6 @@
       },
       "isStock": true,
       "isFactoryConfiguration": true,
-      "switchSpecifications": {
-        "actuationForce": "61.2g ± 20.4g",
-        "actuationTravel": "2mm ± 0.6mm",
-        "totalTravel": "4mm",
-        "durabilityCycles": 50000000
-      },
       "housingFit": {
         "state": "none",
         "method": null,
@@ -1584,7 +1541,7 @@
       },
       "images": [
         {
-          "alt": "MX1A Black 사진 13",
+          "alt": "MX1A Black Photo 11",
           "preserveColor": true,
           "presentation": "icon",
           "galleryVariants": [
@@ -1606,28 +1563,28 @@
       "components": [],
       "specificationImages": [
         {
-          "alt": "MX1A Black 사진 4",
+          "alt": "MX1A Black Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-gallery-4x3-5332ac4ca83a-640.webp",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-gallery-4x3-5332ac4ca83a-640.webp",
               "width": 640,
               "height": 480
             }
           ],
           "variants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-640.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-640.avif",
               "width": 640,
               "height": 509
             },
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-1280.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-1280.avif",
               "width": 1280,
               "height": 1018
             },
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-2400.avif",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-2400.avif",
               "width": 1395,
               "height": 1109
             }
@@ -1640,7 +1597,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "MX1A Black 사진 1",
+      "alt": "MX1A Black Photo 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -1668,137 +1625,91 @@
       ]
     },
     {
-      "alt": "MX1A Black 사진 2",
+      "alt": "MX1A Black Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-e3b706904f56-source-gallery-1-4b5dae16bb5c-gallery-4x3-5332ac4ca83a-640.webp",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-gallery-4x3-5332ac4ca83a-640.webp",
           "width": 640,
           "height": 480
         }
       ],
       "variants": [
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-e3b706904f56-source-gallery-1-4b5dae16bb5c-640.avif",
-          "width": 484,
-          "height": 489
-        }
-      ]
-    },
-    {
-      "alt": "MX1A Black 사진 3",
-      "presentation": "photo",
-      "galleryVariants": [
-        {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-3bd9c0696667-gallery-4x3-23e4efa7fd49-640.webp",
-          "width": 640,
-          "height": 480
-        }
-      ],
-      "variants": [
-        {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-3bd9c0696667-640.avif",
-          "width": 640,
-          "height": 592
-        },
-        {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-3bd9c0696667-1280.avif",
-          "width": 1280,
-          "height": 1184
-        },
-        {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-3bd9c0696667-2400.avif",
-          "width": 1634,
-          "height": 1511
-        }
-      ]
-    },
-    {
-      "alt": "MX1A Black 사진 4",
-      "presentation": "render",
-      "galleryVariants": [
-        {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-gallery-4x3-5332ac4ca83a-640.webp",
-          "width": 640,
-          "height": 480
-        }
-      ],
-      "variants": [
-        {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-640.avif",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-640.avif",
           "width": 640,
           "height": 509
         },
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-1280.avif",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-1280.avif",
           "width": 1280,
           "height": 1018
         },
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-ea9314929616-2400.avif",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-0-ea9314929616-2400.avif",
           "width": 1395,
           "height": 1109
         }
       ]
     },
     {
-      "alt": "MX1A Black 사진 5",
+      "alt": "MX1A Black Photo 3",
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-e4de767ac9ae-gallery-4x3-23e4efa7fd49-640.webp",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-gallery-4x3-23e4efa7fd49-640.webp",
           "width": 640,
           "height": 480
         }
       ],
       "variants": [
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-e4de767ac9ae-640.avif",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-640.avif",
           "width": 640,
           "height": 615
         },
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-e4de767ac9ae-1280.avif",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-1280.avif",
           "width": 1280,
           "height": 1230
         },
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-e4de767ac9ae-2400.avif",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-2400.avif",
           "width": 1779,
           "height": 1710
         }
       ]
     },
     {
-      "alt": "MX1A Black 사진 6",
+      "alt": "MX1A Black Photo 4",
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-3-8ff77b5ccf74-gallery-4x3-23e4efa7fd49-640.webp",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-gallery-4x3-23e4efa7fd49-640.webp",
           "width": 640,
           "height": 480
         }
       ],
       "variants": [
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-3-8ff77b5ccf74-640.avif",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-640.avif",
           "width": 640,
           "height": 618
         },
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-3-8ff77b5ccf74-1280.avif",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-1280.avif",
           "width": 1280,
           "height": 1237
         },
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-3-8ff77b5ccf74-2400.avif",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-2400.avif",
           "width": 1298,
           "height": 1254
         }
       ]
     },
     {
-      "alt": "MX1A Black 사진 7",
+      "alt": "MX1A Black Photo 5",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -1821,7 +1732,7 @@
       ]
     },
     {
-      "alt": "MX1A Black 사진 8",
+      "alt": "MX1A Black Photo 6",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -1844,7 +1755,7 @@
       ]
     },
     {
-      "alt": "MX1A Black 사진 9",
+      "alt": "MX1A Black Photo 7",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -1872,7 +1783,35 @@
       ]
     },
     {
-      "alt": "MX1A Black 사진 13",
+      "alt": "MX1A Black Photo 9",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-8f898f9416fd-source-gallery-0-3bd9c0696667-gallery-4x3-23e4efa7fd49-640.webp",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-8f898f9416fd-source-gallery-0-3bd9c0696667-640.avif",
+          "width": 640,
+          "height": 592
+        },
+        {
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-8f898f9416fd-source-gallery-0-3bd9c0696667-1280.avif",
+          "width": 1280,
+          "height": 1184
+        },
+        {
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-8f898f9416fd-source-gallery-0-3bd9c0696667-2400.avif",
+          "width": 1634,
+          "height": 1511
+        }
+      ]
+    },
+    {
+      "alt": "MX1A Black Photo 11",
       "preserveColor": true,
       "presentation": "icon",
       "galleryVariants": [
@@ -1933,6 +1872,6 @@
       }
     ]
   },
-  "coverImageIndex": 1,
+  "coverImageIndex": 8,
   "coverIsProductImage": true
 }

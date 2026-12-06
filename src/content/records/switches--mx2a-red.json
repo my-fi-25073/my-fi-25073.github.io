@@ -52,7 +52,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Red 사진 1",
+          "alt": "MX2A Red Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -70,7 +70,7 @@
           ]
         },
         {
-          "alt": "MX2A Red 사진 2",
+          "alt": "MX2A Red Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -100,7 +100,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "MX2A Red 사진 1",
+      "alt": "MX2A Red Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "alt": "MX2A Red 사진 2",
+      "alt": "MX2A Red Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -22,8 +22,8 @@
         "name": "ULP 60g",
         "status": null,
         "specifications": {
-          "actuation_force": "32g ± 10g",
-          "tactile_force": "60g ± 10g"
+          "actuation_force": "32g",
+          "spring_type": "ULP"
         }
       },
       "isStock": false,
@@ -44,7 +44,7 @@
       },
       "images": [
         {
-          "alt": "ULP Tactile 사진 1",
+          "alt": "ULP Tactile Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -78,11 +78,11 @@
           "specifications": [
             {
               "label": "Actuation",
-              "value": "32g ± 10g"
+              "value": "32g"
             },
             {
-              "label": "Tactile peak",
-              "value": "60g ± 10g"
+              "label": "Type",
+              "value": "ULP"
             }
           ],
           "manufacturerLogo": {
@@ -115,8 +115,8 @@
         "name": "ULP 35g",
         "status": null,
         "specifications": {
-          "actuation_force": "25g ± 10g",
-          "tactile_force": "35g ± 10g"
+          "actuation_force": "25g",
+          "spring_type": "ULP"
         }
       },
       "isStock": false,
@@ -137,7 +137,7 @@
       },
       "images": [
         {
-          "alt": "ULP Tactile 사진 2",
+          "alt": "ULP Tactile Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -160,7 +160,7 @@
           ]
         },
         {
-          "alt": "ULP Tactile 사진 3",
+          "alt": "ULP Tactile Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -178,7 +178,7 @@
           ]
         },
         {
-          "alt": "ULP Tactile 사진 4",
+          "alt": "ULP Tactile Photo 4",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -201,7 +201,7 @@
           ]
         },
         {
-          "alt": "ULP Tactile 사진 5",
+          "alt": "ULP Tactile Photo 5",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -235,11 +235,11 @@
           "specifications": [
             {
               "label": "Actuation",
-              "value": "25g ± 10g"
+              "value": "25g"
             },
             {
-              "label": "Tactile peak",
-              "value": "35g ± 10g"
+              "label": "Type",
+              "value": "ULP"
             }
           ],
           "manufacturerLogo": {
@@ -335,7 +335,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "ULP Tactile 사진 1",
+      "alt": "ULP Tactile Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "alt": "ULP Tactile 사진 2",
+      "alt": "ULP Tactile Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -381,7 +381,7 @@
       ]
     },
     {
-      "alt": "ULP Tactile 사진 3",
+      "alt": "ULP Tactile Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -399,7 +399,7 @@
       ]
     },
     {
-      "alt": "ULP Tactile 사진 4",
+      "alt": "ULP Tactile Photo 4",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -422,7 +422,7 @@
       ]
     },
     {
-      "alt": "ULP Tactile 사진 5",
+      "alt": "ULP Tactile Photo 5",
       "presentation": "render",
       "galleryVariants": [
         {

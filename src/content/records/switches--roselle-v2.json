@@ -22,10 +22,10 @@
         "name": "Bsun Factory Spring 62g",
         "status": null,
         "specifications": {
-          "actuation_force": "57g ± 5g",
-          "bottom_out_force": "62g ± 5g",
+          "actuation_force": "57g",
+          "bottom_out_force": "62g",
           "length": "20mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Roselle v2 사진 1",
+          "alt": "Roselle v2 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "alt": "Roselle v2 사진 2",
+          "alt": "Roselle v2 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -99,23 +99,23 @@
           "name": "Bsun Factory Spring 62g",
           "manufacturer": "Bsun",
           "series": "Factory",
-          "force": "62g ± 5g",
+          "force": "62g",
           "specifications": [
             {
               "label": "Actuation",
-              "value": "57g ± 5g"
+              "value": "57g"
             },
             {
               "label": "Bottom-out",
-              "value": "62g ± 5g"
+              "value": "62g"
             },
             {
               "label": "Length",
               "value": "20mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -145,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Roselle v2 사진 1",
+      "alt": "Roselle v2 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "alt": "Roselle v2 사진 2",
+      "alt": "Roselle v2 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

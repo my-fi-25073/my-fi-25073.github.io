@@ -25,7 +25,7 @@
           "actuation_force": "20.4g",
           "bottom_out_force": "30g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "HMX Catmint 사진 1",
+          "alt": "HMX Catmint Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -64,7 +64,7 @@
           ]
         },
         {
-          "alt": "HMX Catmint 사진 2",
+          "alt": "HMX Catmint Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -87,7 +87,7 @@
           ]
         },
         {
-          "alt": "HMX Catmint 사진 3",
+          "alt": "HMX Catmint Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -132,8 +132,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -183,7 +183,7 @@
           "actuation_force": "20.4g",
           "bottom_out_force": "25g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -204,7 +204,7 @@
       },
       "images": [
         {
-          "alt": "HMX Catmint 사진 4",
+          "alt": "HMX Catmint Photo 4",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -222,7 +222,7 @@
           ]
         },
         {
-          "alt": "HMX Catmint 사진 5",
+          "alt": "HMX Catmint Photo 5",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -245,7 +245,7 @@
           ]
         },
         {
-          "alt": "HMX Catmint 사진 6",
+          "alt": "HMX Catmint Photo 6",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -290,8 +290,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -335,7 +335,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "HMX Catmint 사진 1",
+      "alt": "HMX Catmint Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -353,7 +353,7 @@
       ]
     },
     {
-      "alt": "HMX Catmint 사진 2",
+      "alt": "HMX Catmint Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -376,7 +376,7 @@
       ]
     },
     {
-      "alt": "HMX Catmint 사진 3",
+      "alt": "HMX Catmint Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -399,7 +399,7 @@
       ]
     },
     {
-      "alt": "HMX Catmint 사진 6",
+      "alt": "HMX Catmint Photo 6",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -441,5 +441,30 @@
       }
     ]
   },
-  "coverImageIndex": 0
+  "coverImageIndex": 0,
+  "specificationImages": [
+    {
+      "alt": "HMX Catmint Photo 2",
+      "presentation": "render",
+      "galleryVariants": [
+        {
+          "src": "/media/switches/hmx-catmint/e25f8d1efdc9c2ee-40532c2c8da5-source-gallery-1-b41172db2a5c-gallery-4x3-5332ac4ca83a-640.webp",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/switches/hmx-catmint/e25f8d1efdc9c2ee-40532c2c8da5-source-gallery-1-b41172db2a5c-640.avif",
+          "width": 640,
+          "height": 690
+        },
+        {
+          "src": "/media/switches/hmx-catmint/e25f8d1efdc9c2ee-40532c2c8da5-source-gallery-1-b41172db2a5c-1280.avif",
+          "width": 712,
+          "height": 768
+        }
+      ]
+    }
+  ]
 }

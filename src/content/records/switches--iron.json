@@ -43,7 +43,7 @@
       },
       "images": [
         {
-          "alt": "Iron 사진 1",
+          "alt": "Iron Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -61,7 +61,7 @@
           ]
         },
         {
-          "alt": "Iron 사진 2",
+          "alt": "Iron Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -79,7 +79,7 @@
           ]
         },
         {
-          "alt": "Iron 사진 3",
+          "alt": "Iron Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -104,7 +104,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Iron 사진 1",
+      "alt": "Iron Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -122,7 +122,7 @@
       ]
     },
     {
-      "alt": "Iron 사진 2",
+      "alt": "Iron Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "alt": "Iron 사진 3",
+      "alt": "Iron Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {

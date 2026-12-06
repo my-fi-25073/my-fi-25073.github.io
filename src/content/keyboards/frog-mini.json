@@ -54,7 +54,7 @@
   },
   "images": [
     {
-      "alt": "Frog Mini 사진 1",
+      "alt": "Frog Mini Photo 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "alt": "Frog Mini 사진 2",
+      "alt": "Frog Mini Photo 2",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "alt": "Frog Mini 사진 3",
+      "alt": "Frog Mini Photo 3",
       "presentation": "photo",
       "galleryVariants": [
         {

@@ -23,7 +23,8 @@
         "status": "partial",
         "specifications": {
           "actuation_force": "65g ± 15g",
-          "length": "11.5mm"
+          "length": "11.5mm",
+          "spring_type": "LP"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "LP Blue White 사진 1",
+          "alt": "LP Blue White Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -62,7 +63,7 @@
           ]
         },
         {
-          "alt": "LP Blue White 사진 2",
+          "alt": "LP Blue White Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -92,7 +93,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "LP Blue White 사진 1",
+      "alt": "LP Blue White Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -110,7 +111,7 @@
       ]
     },
     {
-      "alt": "LP Blue White 사진 2",
+      "alt": "LP Blue White Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

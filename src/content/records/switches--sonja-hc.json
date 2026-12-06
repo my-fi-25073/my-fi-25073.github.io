@@ -23,9 +23,9 @@
         "status": null,
         "specifications": {
           "actuation_force": "52g",
-          "bottom_out_force": "60g ± 2g",
+          "bottom_out_force": "60g",
           "length": "18mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Extra Long"
         }
       },
       "isStock": true,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "SONJA HC 사진 1",
+          "alt": "SONJA HC Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "alt": "SONJA HC 사진 2",
+          "alt": "SONJA HC Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -99,7 +99,7 @@
           "name": "HMX Factory Spring 60g",
           "manufacturer": "HMX",
           "series": "Factory",
-          "force": "60g ± 2g",
+          "force": "60g",
           "specifications": [
             {
               "label": "Actuation",
@@ -107,15 +107,15 @@
             },
             {
               "label": "Bottom-out",
-              "value": "60g ± 2g"
+              "value": "60g"
             },
             {
               "label": "Length",
               "value": "18mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Extra Long"
             }
           ],
           "manufacturerLogo": {
@@ -145,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "SONJA HC 사진 1",
+      "alt": "SONJA HC Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "alt": "SONJA HC 사진 2",
+      "alt": "SONJA HC Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

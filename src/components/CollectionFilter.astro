@@ -85,7 +85,7 @@ const { axes, presets = {}, totalCount } = Astro.props;
         .toSorted((left, right) => compareEntries(left, right, preset));
       const members = preset.groups.length ? [
         ...preset.groups.map((label) => ({ label, entries: sorted.filter(({ layouts }) => layouts.includes(label)) })),
-        { label: '값 없음', entries: sorted.filter(({ layouts }) => !layouts.some((label) => preset.groups.includes(label))) },
+        { label: 'No value', entries: sorted.filter(({ layouts }) => !layouts.some((label) => preset.groups.includes(label))) },
       ] : [{ label: null, entries: sorted }];
       return members.filter((group) => group.entries.length).map(({ label, entries: groupEntries }) => {
         const section = template.content.firstElementChild!.cloneNode(true) as HTMLElement;

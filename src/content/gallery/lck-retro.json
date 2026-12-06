@@ -26,7 +26,7 @@
       ],
       "images": [
         {
-          "alt": "Alpha 이미지 1",
+          "alt": "Alpha Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -58,7 +58,7 @@
       ],
       "images": [
         {
-          "alt": "40s Mod 이미지 1",
+          "alt": "40s Mod Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -85,7 +85,7 @@
   ],
   "images": [
     {
-      "alt": "LCK Retro 이미지 1",
+      "alt": "LCK Retro Images 1",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -24,7 +24,7 @@
         "specifications": {
           "bottom_out_force": "52g",
           "length": "22mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Hyacinth V2 사진 1",
+          "alt": "Hyacinth V2 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "alt": "Hyacinth V2 사진 2",
+          "alt": "Hyacinth V2 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -114,8 +114,8 @@
               "value": "22mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -145,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Hyacinth V2 사진 1",
+      "alt": "Hyacinth V2 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "alt": "Hyacinth V2 사진 2",
+      "alt": "Hyacinth V2 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

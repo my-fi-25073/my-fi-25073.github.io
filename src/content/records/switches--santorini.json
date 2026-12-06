@@ -18,18 +18,16 @@
     {
       "label": "Stock",
       "spring": {
-        "resolution": "stock_unresolved",
-        "name": "45g bottom-out / 21mm",
-        "status": "partial"
+        "resolution": "selected",
+        "name": "Santorini Factory Spring",
+        "status": null,
+        "specifications": {
+          "bottom_out_force": "45g",
+          "length": "21mm"
+        }
       },
       "isStock": true,
       "isFactoryConfiguration": true,
-      "switchSpecifications": {
-        "actuationTravel": "2mm ± 0.3mm",
-        "totalTravel": "3.7mm ± 0.2mm",
-        "springLength": "21mm",
-        "factoryLubed": true
-      },
       "housingFit": {
         "state": "none",
         "method": null,
@@ -46,10 +44,29 @@
         }
       },
       "images": [],
-      "components": [],
+      "components": [
+        {
+          "role": "spring",
+          "kind": "spring",
+          "name": "Santorini Factory Spring",
+          "manufacturer": null,
+          "series": null,
+          "force": "45g",
+          "specifications": [
+            {
+              "label": "Bottom-out",
+              "value": "45g"
+            },
+            {
+              "label": "Length",
+              "value": "21mm"
+            }
+          ]
+        }
+      ],
       "coverImageIndex": null,
       "sharedCover": {
-        "alt": "Santorini 사진 1",
+        "alt": "Santorini Photo 1",
         "presentation": "render",
         "galleryVariants": [
           {
@@ -81,7 +98,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Santorini 사진 1",
+      "alt": "Santorini Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {

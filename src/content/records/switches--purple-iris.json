@@ -44,7 +44,7 @@
       },
       "images": [
         {
-          "alt": "Purple Iris 사진 1",
+          "alt": "Purple Iris Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -72,7 +72,7 @@
           ]
         },
         {
-          "alt": "Purple Iris 사진 2",
+          "alt": "Purple Iris Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -107,7 +107,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Purple Iris 사진 1",
+      "alt": "Purple Iris Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -135,7 +135,7 @@
       ]
     },
     {
-      "alt": "Purple Iris 사진 2",
+      "alt": "Purple Iris Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

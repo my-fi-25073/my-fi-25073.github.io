@@ -28,7 +28,7 @@
       ],
       "images": [
         {
-          "alt": "Base 이미지 1",
+          "alt": "Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -56,7 +56,7 @@
           ]
         },
         {
-          "alt": "Base 이미지 2",
+          "alt": "Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -84,7 +84,7 @@
           ]
         },
         {
-          "alt": "Base 이미지 3",
+          "alt": "Base Images 3",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -121,7 +121,7 @@
       ],
       "images": [
         {
-          "alt": "40s 이미지 1",
+          "alt": "40s Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -158,7 +158,7 @@
       ],
       "images": [
         {
-          "alt": "Numpad 이미지 1",
+          "alt": "Numpad Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -195,7 +195,7 @@
       ],
       "images": [
         {
-          "alt": "Ancients 이미지 1",
+          "alt": "Ancients Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -222,7 +222,7 @@
   ],
   "images": [
     {
-      "alt": "Pharaoh 이미지 1",
+      "alt": "Pharaoh Images 1",
       "presentation": "render",
       "galleryVariants": [
         {

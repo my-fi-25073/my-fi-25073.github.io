@@ -23,7 +23,8 @@
         "status": "partial",
         "specifications": {
           "length": "20.0mm",
-          "spring_stage": "single-stage"
+          "spring_stage": "single-stage",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Briny 사진 1",
+          "alt": "Briny Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Briny 사진 2",
+          "alt": "Briny Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -90,7 +91,7 @@
           ]
         },
         {
-          "alt": "Briny 사진 3",
+          "alt": "Briny Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -120,7 +121,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Briny 사진 1",
+      "alt": "Briny Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -143,7 +144,7 @@
       ]
     },
     {
-      "alt": "Briny 사진 2",
+      "alt": "Briny Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -166,7 +167,7 @@
       ]
     },
     {
-      "alt": "Briny 사진 3",
+      "alt": "Briny Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {

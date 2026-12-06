@@ -43,7 +43,7 @@
       },
       "images": [
         {
-          "alt": "LP Banana 사진 1",
+          "alt": "LP Banana Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -61,7 +61,7 @@
           ]
         },
         {
-          "alt": "LP Banana 사진 2",
+          "alt": "LP Banana Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -86,7 +86,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "LP Banana 사진 1",
+      "alt": "LP Banana Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "alt": "LP Banana 사진 2",
+      "alt": "LP Banana Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -22,9 +22,9 @@
         "name": "Keygeek Factory Spring 45g",
         "status": null,
         "specifications": {
-          "initial_force": "36g",
           "bottom_out_force": "45g",
-          "length": "22mm"
+          "length": "22mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Oat 사진 1",
+          "alt": "Oat Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "alt": "Oat 사진 2",
+          "alt": "Oat Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -106,16 +106,16 @@
           "force": "45g",
           "specifications": [
             {
-              "label": "Initial force",
-              "value": "36g"
-            },
-            {
               "label": "Bottom-out",
               "value": "45g"
             },
             {
               "label": "Length",
               "value": "22mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -145,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Oat 사진 1",
+      "alt": "Oat Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "alt": "Oat 사진 2",
+      "alt": "Oat Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

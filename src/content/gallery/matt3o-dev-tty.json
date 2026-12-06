@@ -25,7 +25,7 @@
       ],
       "images": [
         {
-          "alt": "Triumph Base 이미지 1",
+          "alt": "Triumph Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -57,7 +57,7 @@
       ],
       "images": [
         {
-          "alt": "dev/tty Ortho Base 이미지 1",
+          "alt": "dev/tty Ortho Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -89,7 +89,7 @@
       ],
       "images": [
         {
-          "alt": "Triumph Apple 이미지 1",
+          "alt": "Triumph Apple Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -121,7 +121,7 @@
       ],
       "images": [
         {
-          "alt": "Unicorn Barf 이미지 1",
+          "alt": "Unicorn Barf Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -153,7 +153,7 @@
       ],
       "images": [
         {
-          "alt": "dev/tty Lost + Found 이미지 1",
+          "alt": "dev/tty Lost + Found Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -185,7 +185,7 @@
       ],
       "images": [
         {
-          "alt": "Triumph Lost + Found 이미지 1",
+          "alt": "Triumph Lost + Found Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -217,7 +217,7 @@
       ],
       "images": [
         {
-          "alt": "Triumph Numpad 이미지 1",
+          "alt": "Triumph Numpad Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -249,7 +249,7 @@
       ],
       "images": [
         {
-          "alt": "Small Spacebars 이미지 1",
+          "alt": "Small Spacebars Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -276,7 +276,7 @@
   ],
   "images": [
     {
-      "alt": "Matt3o /dev/tty 이미지 1",
+      "alt": "Matt3o /dev/tty Images 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -299,7 +299,7 @@
       ]
     },
     {
-      "alt": "Matt3o /dev/tty 이미지 2",
+      "alt": "Matt3o /dev/tty Images 2",
       "presentation": "render",
       "galleryVariants": [
         {

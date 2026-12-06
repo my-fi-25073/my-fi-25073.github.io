@@ -24,7 +24,7 @@
         "specifications": {
           "bottom_out_force": "37g",
           "length": "22mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Phantom Linear 사진 1",
+          "alt": "Phantom Linear Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -63,7 +63,7 @@
           ]
         },
         {
-          "alt": "Phantom Linear 사진 2",
+          "alt": "Phantom Linear Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -104,8 +104,8 @@
               "value": "22mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -135,7 +135,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Phantom Linear 사진 1",
+      "alt": "Phantom Linear Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "alt": "Phantom Linear 사진 2",
+      "alt": "Phantom Linear Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -1,0 +1,15 @@
+body { background: var(--k-canvas); }
+main { display: grid; grid-template-rows: auto minmax(0,1fr); height: 100dvh; max-height: 42rem; max-width: 44rem; margin: auto; }
+header { display: flex; align-items: center; justify-content: space-between; gap: var(--k-space-2); padding: var(--k-space-2) var(--k-space-3); flex-wrap: wrap; }
+main:has(header[hidden]) { grid-template-rows: minmax(0,1fr); }
+header label { font-size: var(--k-type-caption); }
+#press { min-height: 0; cursor: pointer; outline-offset: -3px; }
+header .k-select-shell { flex: 1; min-width: min(100%,9rem); }
+#stage { min-height: 0; width: 100%; height: 100%; display: block; }
+.plastic { fill: var(--plastic); stroke: var(--k-canvas); stroke-width: .8; stroke-linejoin: round; }
+.stem-face { fill: none; stroke: white; stroke-opacity: .45; }
+.housing { stroke: var(--k-muted); opacity: .55; }
+.return-spring { stroke: var(--k-muted); opacity: .62; }
+.contact { stroke: #b48943; }
+.metal { fill: #c0c9cd; stroke: #667882; stroke-width: 1; }
+.damper { fill: #64b8a7; stroke: #366f66; stroke-width: .8; }

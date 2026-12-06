@@ -23,7 +23,8 @@
         "status": null,
         "specifications": {
           "bottom_out_force": "50g",
-          "length": "21.5mm"
+          "length": "21.5mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Neptune 사진 1",
+          "alt": "Neptune Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Neptune 사진 2",
+          "alt": "Neptune Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -101,6 +102,10 @@
             {
               "label": "Length",
               "value": "21.5mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -130,7 +135,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Neptune 사진 1",
+      "alt": "Neptune Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -153,7 +158,7 @@
       ]
     },
     {
-      "alt": "Neptune 사진 2",
+      "alt": "Neptune Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

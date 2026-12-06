@@ -25,7 +25,7 @@
       ],
       "images": [
         {
-          "alt": "Base 이미지 1",
+          "alt": "Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -57,7 +57,7 @@
       ],
       "images": [
         {
-          "alt": "Accents 이미지 1",
+          "alt": "Accents Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -89,7 +89,7 @@
       ],
       "images": [
         {
-          "alt": "Hobbyist 이미지 1",
+          "alt": "Hobbyist Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -121,7 +121,7 @@
       ],
       "images": [
         {
-          "alt": "Spacebars 이미지 1",
+          "alt": "Spacebars Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -148,7 +148,7 @@
   ],
   "images": [
     {
-      "alt": "MT3 Dusk 이미지 1",
+      "alt": "MT3 Dusk Images 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -171,7 +171,7 @@
       ]
     },
     {
-      "alt": "MT3 Dusk 이미지 2",
+      "alt": "MT3 Dusk Images 2",
       "presentation": "render",
       "galleryVariants": [
         {

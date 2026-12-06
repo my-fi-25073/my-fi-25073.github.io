@@ -24,7 +24,8 @@
         "specifications": {
           "actuation_force": "50g",
           "bottom_out_force": "63.5g",
-          "length": "15.5mm"
+          "length": "15.5mm",
+          "spring_type": "Middle"
         }
       },
       "isStock": true,
@@ -45,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Milky Yellow 사진 1",
+          "alt": "Milky Yellow Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +69,7 @@
           ]
         },
         {
-          "alt": "Milky Yellow 사진 2",
+          "alt": "Milky Yellow Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -86,7 +87,7 @@
           ]
         },
         {
-          "alt": "Milky Yellow 사진 3",
+          "alt": "Milky Yellow Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -104,7 +105,7 @@
           ]
         },
         {
-          "alt": "Milky Yellow 사진 4",
+          "alt": "Milky Yellow Photo 4",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -142,6 +143,10 @@
             {
               "label": "Length",
               "value": "15.5mm"
+            },
+            {
+              "label": "Type",
+              "value": "Middle"
             }
           ],
           "manufacturerLogo": {
@@ -171,7 +176,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Milky Yellow 사진 1",
+      "alt": "Milky Yellow Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -194,7 +199,7 @@
       ]
     },
     {
-      "alt": "Milky Yellow 사진 2",
+      "alt": "Milky Yellow Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -212,7 +217,7 @@
       ]
     },
     {
-      "alt": "Milky Yellow 사진 3",
+      "alt": "Milky Yellow Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -230,7 +235,7 @@
       ]
     },
     {
-      "alt": "Milky Yellow 사진 4",
+      "alt": "Milky Yellow Photo 4",
       "presentation": "render",
       "galleryVariants": [
         {

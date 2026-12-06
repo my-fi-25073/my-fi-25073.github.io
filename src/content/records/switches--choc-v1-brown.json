@@ -22,8 +22,9 @@
         "name": "Kailh Factory 50g",
         "status": null,
         "specifications": {
-          "actuation_force": "50g ± 10g",
-          "spring_stage": "single-stage"
+          "actuation_force": "50g",
+          "length": "10.46mm",
+          "spring_type": "LP"
         }
       },
       "isStock": false,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Choc v1 Brown 사진 1",
+          "alt": "Choc v1 Brown Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -78,11 +79,15 @@
           "specifications": [
             {
               "label": "Actuation",
-              "value": "50g ± 10g"
+              "value": "50g"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Length",
+              "value": "10.46mm"
+            },
+            {
+              "label": "Type",
+              "value": "LP"
             }
           ],
           "manufacturerLogo": {
@@ -112,7 +117,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Choc v1 Brown 사진 1",
+      "alt": "Choc v1 Brown Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {

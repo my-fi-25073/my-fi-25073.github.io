@@ -23,7 +23,8 @@
         "status": null,
         "specifications": {
           "bottom_out_force": "50g",
-          "length": "20mm"
+          "length": "20mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Macchiato 사진 1",
+          "alt": "Macchiato Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Macchiato 사진 2",
+          "alt": "Macchiato Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -111,6 +112,10 @@
             {
               "label": "Length",
               "value": "20mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -140,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Macchiato 사진 1",
+      "alt": "Macchiato Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -163,7 +168,7 @@
       ]
     },
     {
-      "alt": "Macchiato 사진 2",
+      "alt": "Macchiato Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -200,7 +200,7 @@ export function archiveDisplayGroups<T extends object>(
   const group = requiredCollectionView(manifest, viewId).view.projection.archive?.group;
   if (!group) return [{ label: null, records }];
   return recordsGroupedByField(records, group.field, group.order, group.direction)
-    .map(({ label, records }) => ({ label: label ?? '값 없음', records }));
+    .map(({ label, records }) => ({ label: label ?? 'No value', records }));
 }
 
 export function groupsForCollectionView(

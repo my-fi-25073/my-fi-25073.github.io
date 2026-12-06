@@ -22,9 +22,9 @@
         "name": "HMX Factory Spring 52g",
         "status": null,
         "specifications": {
-          "bottom_out_force": "52g ± 2g",
+          "bottom_out_force": "52g",
           "length": "21.8mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Yamatake 사진 1",
+          "alt": "Yamatake Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "alt": "Yamatake 사진 2",
+          "alt": "Yamatake Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -98,19 +98,19 @@
           "name": "HMX Factory Spring 52g",
           "manufacturer": "HMX",
           "series": "Factory",
-          "force": "52g ± 2g",
+          "force": "52g",
           "specifications": [
             {
               "label": "Bottom-out",
-              "value": "52g ± 2g"
+              "value": "52g"
             },
             {
               "label": "Length",
               "value": "21.8mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -140,7 +140,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Yamatake 사진 1",
+      "alt": "Yamatake Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "alt": "Yamatake 사진 2",
+      "alt": "Yamatake Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

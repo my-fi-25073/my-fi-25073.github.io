@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Switch mechanisms · Keylog</title><script src="/ui/theme.js"></script>
+<link rel="stylesheet" href="/ui/controls.css"><link rel="stylesheet" href="./viewer.css">
+<script type="module" src="./viewer.mjs"></script><script type="module" src="/ui/controls.mjs"></script></head>
+<body><main>
+  <header hidden><label for="mechanism">Mechanism example</label><select id="mechanism"></select></header>
+  <button id="press" data-ui="media" type="button" aria-label="Press switch" aria-pressed="false">
+  <svg id="stage" viewBox="52 6 156 124" role="img" aria-label="Switch stem cross-section">
+    <g fill="none" class="housing" stroke-width="2" stroke-linejoin="round">
+      <path d="M91 41h17m43 0h20 M91 95h17m43 0h20 M91 119h80"/>
+      <path d="M91 41v6m80-6v6m-80 48v6m80-6v6"/>
+    </g>
+    <path id="coil" class="return-spring" fill="none" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="slider" class="plastic">
+      <path d="M125 12h10v19h-10zM117 17h8v14h-8zM135 17h8v14h-8z"/>
+      <path d="M114 30h32l5 6v30l-5 5h-31l-4-5V36z"/>
+      <path class="stem-face" d="M120 34h20v31h-20z"/>
+      <path id="pole"/>
+      <path id="cam"/>
+      <path id="rails" d="M105 42h7v28h-7zm45 0h7v28h-7z"/>
+      <g id="flex-rails" fill="none" stroke="#c24c43" stroke-width="2.5" stroke-linecap="round">
+        <path id="flex-left"/><path id="flex-right"/>
+      </g>
+      <g class="damper">
+        <path id="upper-pad" d="M104 41h9v4h-9zm45 0h9v4h-9z"/>
+        <path id="lower-pad" d="M104 67h9v4h-9zm45 0h9v4h-9z"/>
+      </g>
+      <path id="tip" class="metal" d="M126.5 88h8v5l-2 2h-4l-2-2z"/>
+      <path id="lug" d="M156 48l9 4v3l-9 4z"/>
+    </g>
+    <g id="jacket" fill="#e3dfd1" stroke="#7d7c78" stroke-width="1.2" stroke-linejoin="round">
+      <path d="M110 48h42v14l-4 3h-36l-5-3v-5l-5 2-3-3 8-9z"/>
+    </g>
+    <path id="contact" class="contact" fill="none" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="click-spring" class="metal">
+      <path id="wire" d="M161 66h21v2h-21z"/><path id="leaf" d="M160 67l8-3 7 1 8 2v3l-9-2-6-1-8 2z"/>
+      <circle cx="183" cy="67" r="2.7"/>
+    </g>
+    <path id="seat" d="M123 116h15v3h-15z"/>
+  </svg></button>
+</main></body></html>

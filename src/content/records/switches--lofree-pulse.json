@@ -23,7 +23,8 @@
         "status": null,
         "specifications": {
           "actuation_force": "25g",
-          "length": "11.75mm"
+          "length": "11.75mm",
+          "spring_type": "LP"
         }
       },
       "isStock": false,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Lofree Pulse 사진 1",
+          "alt": "Lofree Pulse Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -72,7 +73,7 @@
           ]
         },
         {
-          "alt": "Lofree Pulse 사진 2",
+          "alt": "Lofree Pulse Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -111,6 +112,10 @@
             {
               "label": "Length",
               "value": "11.75mm"
+            },
+            {
+              "label": "Type",
+              "value": "LP"
             }
           ],
           "manufacturerLogo": {
@@ -180,22 +185,17 @@
       "coverImageIndex": 0
     },
     {
-      "label": "Factory Lubed",
+      "label": "Factory Stock",
       "spring": {
-        "resolution": "unknown",
-        "name": null,
-        "status": null
+        "resolution": "selected",
+        "name": "Lofree Pulse Factory Spring",
+        "status": null,
+        "specifications": {
+          "length": "15.5mm"
+        }
       },
       "isStock": true,
       "isFactoryConfiguration": true,
-      "switchSpecifications": {
-        "actuationForce": "40g ± 10g",
-        "actuationTravel": "1.6mm ± 0.3mm",
-        "totalTravel": "2.8mm ± 0.25mm",
-        "springLength": "15.5mm",
-        "durabilityCycles": 50000000,
-        "factoryLubed": true
-      },
       "housingFit": {
         "state": "none",
         "method": null,
@@ -213,7 +213,7 @@
       },
       "images": [
         {
-          "alt": "Lofree Pulse 사진 3",
+          "alt": "Lofree Pulse Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -236,14 +236,29 @@
           ]
         }
       ],
-      "components": [],
+      "components": [
+        {
+          "role": "spring",
+          "kind": "spring",
+          "name": "Lofree Pulse Factory Spring",
+          "manufacturer": null,
+          "series": null,
+          "force": null,
+          "specifications": [
+            {
+              "label": "Length",
+              "value": "15.5mm"
+            }
+          ]
+        }
+      ],
       "coverImageIndex": 0
     }
   ],
   "parts": [],
   "images": [
     {
-      "alt": "Lofree Pulse 사진 1",
+      "alt": "Lofree Pulse Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -271,7 +286,7 @@
       ]
     },
     {
-      "alt": "Lofree Pulse 사진 2",
+      "alt": "Lofree Pulse Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -294,7 +309,7 @@
       ]
     },
     {
-      "alt": "Lofree Pulse 사진 3",
+      "alt": "Lofree Pulse Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {

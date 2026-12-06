@@ -22,9 +22,9 @@
         "name": "HMX Factory Spring 46g",
         "status": null,
         "specifications": {
-          "initial_force": "40g",
           "bottom_out_force": "46g",
-          "length": "22mm"
+          "length": "22mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Milky White v2 사진 1",
+          "alt": "Milky White v2 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "alt": "Milky White v2 사진 2",
+          "alt": "Milky White v2 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -101,16 +101,16 @@
           "force": "46g",
           "specifications": [
             {
-              "label": "Initial force",
-              "value": "40g"
-            },
-            {
               "label": "Bottom-out",
               "value": "46g"
             },
             {
               "label": "Length",
               "value": "22mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -140,7 +140,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Milky White v2 사진 1",
+      "alt": "Milky White v2 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "alt": "Milky White v2 사진 2",
+      "alt": "Milky White v2 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -22,9 +22,9 @@
         "name": "Keygeek Factory Spring 37g",
         "status": null,
         "specifications": {
-          "bottom_out_force": "37g ± 5g",
+          "bottom_out_force": "37g",
           "length": "22mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Y2 사진 1",
+          "alt": "Y2 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "alt": "Y2 사진 2",
+          "alt": "Y2 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -98,19 +98,19 @@
           "name": "Keygeek Factory Spring 37g",
           "manufacturer": "Keygeek",
           "series": "Factory",
-          "force": "37g ± 5g",
+          "force": "37g",
           "specifications": [
             {
               "label": "Bottom-out",
-              "value": "37g ± 5g"
+              "value": "37g"
             },
             {
               "label": "Length",
               "value": "22mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -140,7 +140,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Y2 사진 1",
+      "alt": "Y2 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "alt": "Y2 사진 2",
+      "alt": "Y2 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

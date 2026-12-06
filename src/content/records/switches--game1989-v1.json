@@ -22,9 +22,10 @@
         "name": "HMX Factory Spring 53g",
         "status": null,
         "specifications": {
-          "actuation_force": "45g ± 5g",
-          "bottom_out_force": "53g ± 5g",
-          "length": "22mm"
+          "actuation_force": "45g",
+          "bottom_out_force": "53g",
+          "length": "22mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -45,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Game1989 v1 사진 1",
+          "alt": "Game1989 v1 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +69,7 @@
           ]
         },
         {
-          "alt": "Game1989 v1 사진 2",
+          "alt": "Game1989 v1 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -86,7 +87,7 @@
           ]
         },
         {
-          "alt": "Game1989 v1 사진 3",
+          "alt": "Game1989 v1 Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -116,19 +117,23 @@
           "name": "HMX Factory Spring 53g",
           "manufacturer": "HMX",
           "series": "Factory",
-          "force": "53g ± 5g",
+          "force": "53g",
           "specifications": [
             {
               "label": "Actuation",
-              "value": "45g ± 5g"
+              "value": "45g"
             },
             {
               "label": "Bottom-out",
-              "value": "53g ± 5g"
+              "value": "53g"
             },
             {
               "label": "Length",
               "value": "22mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -158,7 +163,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Game1989 v1 사진 1",
+      "alt": "Game1989 v1 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -181,7 +186,7 @@
       ]
     },
     {
-      "alt": "Game1989 v1 사진 2",
+      "alt": "Game1989 v1 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -199,7 +204,7 @@
       ]
     },
     {
-      "alt": "Game1989 v1 사진 3",
+      "alt": "Game1989 v1 Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {

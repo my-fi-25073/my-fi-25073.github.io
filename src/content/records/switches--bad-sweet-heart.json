@@ -23,7 +23,8 @@
         "status": "partial",
         "specifications": {
           "length": "22mm",
-          "spring_stage": "single-stage"
+          "spring_stage": "single-stage",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Bad Sweet Heart 사진 1",
+          "alt": "Bad Sweet Heart Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Bad Sweet Heart 사진 2",
+          "alt": "Bad Sweet Heart Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -97,7 +98,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Bad Sweet Heart 사진 1",
+      "alt": "Bad Sweet Heart Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -120,7 +121,7 @@
       ]
     },
     {
-      "alt": "Bad Sweet Heart 사진 2",
+      "alt": "Bad Sweet Heart Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

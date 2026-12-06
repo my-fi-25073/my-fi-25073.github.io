@@ -25,7 +25,7 @@ function outlines(meshes,axis,plane){
   }
   const visited=new Set(),rings=[];
   for(const start of links.keys()){if(visited.has(start))continue;let prev=null,current=start;const ring=[];
-    do{if(visited.has(current))throw Error('솔더마스크 절단: 교차 원본 경계');visited.add(current);ring.push(points.get(current));const next=links.get(current).find(k=>k!==prev);prev=current;current=next;}while(current!==start);
+    do{if(visited.has(current))throw Error('Solder mask cutout: Cross-source boundary');visited.add(current);ring.push(points.get(current));const next=links.get(current).find(k=>k!==prev);prev=current;current=next;}while(current!==start);
     if(ring.length>=3)rings.push(ring);
   }
   rings.sort((a,b)=>Math.abs(area(b))-Math.abs(area(a)));
@@ -43,7 +43,7 @@ export function openSoldermaskHoles(root,substrateMaterials,maskMaterials,axis){
   root.traverse(o=>{if(o.isMesh&&surfaceMaterials.has(o.material))surfaceMeshes.push(o);});
   const bounds=new THREE.Box3();for(const mesh of solids)bounds.union(new THREE.Box3().setFromObject(mesh));
   const top=outlines(solids,axis,bounds.max.getComponent(axis)),bottom=outlines(solids,axis,bounds.min.getComponent(axis));
-  if(!top.polygons.length||!bottom.polygons.length)throw Error('솔더마스크 절단: 기판 표면 경계 없음');
+  if(!top.polygons.length||!bottom.polygons.length)throw Error('Solder mask cutout: No board surface boundary');
   const holes=top.holes.length&&bottom.holes.length?clipping.intersection(top.holes,bottom.holes):[];
   const result={throughHoles:holes.length,sides:[]};if(!holes.length)return result;
   const low=bounds.min.getComponent(axis),high=bounds.max.getComponent(axis),depth=high-low;
@@ -57,7 +57,7 @@ export function openSoldermaskHoles(root,substrateMaterials,maskMaterials,axis){
   }
   const axes=[0,1,2].filter(a=>a!==axis),inverse=root.matrixWorld.clone().invert();
   for(const {material,plane,meshes}of groups.values()){
-    if(material.map||material.alphaMap)throw Error('솔더마스크 절단: 텍스처가 있는 원본은 지원하지 않습니다.');
+    if(material.map||material.alphaMap)throw Error('Solder mask cutout: Textured sources are unsupported.');
     const source=outlines(meshes,axis,plane).polygons,opened=clipping.difference(source,holes);
     const removed=clipping.intersection(source,holes).reduce((sum,poly)=>sum+Math.abs(area(poly[0]))-poly.slice(1).reduce((s,r)=>s+Math.abs(area(r)),0),0);
     const positions=[],indices=[];for(const polygon of opened){const rings=polygon.map(r=>r.slice(0,-1).map(p=>new THREE.Vector2(...p))),triangles=THREE.ShapeUtils.triangulateShape(rings[0],rings.slice(1)),vertices=rings.flat(),offset=positions.length/3;

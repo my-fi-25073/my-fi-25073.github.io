@@ -23,7 +23,8 @@
         "name": "Factory OG 43g",
         "status": "partial",
         "specifications": {
-          "length": "21mm"
+          "length": "21mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -44,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Light Sakura 사진 1",
+          "alt": "Light Sakura Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +68,7 @@
           ]
         },
         {
-          "alt": "Light Sakura 사진 2",
+          "alt": "Light Sakura Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -97,7 +98,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Light Sakura 사진 1",
+      "alt": "Light Sakura Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -120,7 +121,7 @@
       ]
     },
     {
-      "alt": "Light Sakura 사진 2",
+      "alt": "Light Sakura Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

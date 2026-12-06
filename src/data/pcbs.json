@@ -136,7 +136,7 @@
           "preserveColor": true,
           "variants": [
             {
-              "src": "/media/pcbs/20980b400f9a86f14fb743104986190497ae47bc5e54f1b7cb0f6671d78eb099.webp",
+              "src": "/media/pcbs/7024160c3f8280eed5f1433a74cb1eb5f73c5391d67c6c16c5a737898adc02c4.webp",
               "width": 1200,
               "height": 534
             }
@@ -155,8 +155,12 @@
         ],
         "bytes": 9671352,
         "colors": {
-          "frontMask": "#171717",
-          "backMask": "#171717"
+          "frontSilk": "#FFFFFF",
+          "backSilk": "#FFFFFF",
+          "copper": "#C0C0C0",
+          "substrate": "#ADB393",
+          "frontMask": "#292D32",
+          "backMask": "#292D32"
         }
       }
     },

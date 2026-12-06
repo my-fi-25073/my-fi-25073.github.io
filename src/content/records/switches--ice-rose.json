@@ -44,7 +44,7 @@
       },
       "images": [
         {
-          "alt": "Ice Rose 사진 1",
+          "alt": "Ice Rose Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +67,7 @@
           ]
         },
         {
-          "alt": "Ice Rose 사진 2",
+          "alt": "Ice Rose Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -135,7 +135,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Ice Rose 사진 1",
+      "alt": "Ice Rose Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -158,7 +158,7 @@
       ]
     },
     {
-      "alt": "Ice Rose 사진 2",
+      "alt": "Ice Rose Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

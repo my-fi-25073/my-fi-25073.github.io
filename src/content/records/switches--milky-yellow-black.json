@@ -43,7 +43,7 @@
       },
       "images": [
         {
-          "alt": "Milky Yellow Black 사진 1",
+          "alt": "Milky Yellow Black Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -66,7 +66,7 @@
           ]
         },
         {
-          "alt": "Milky Yellow Black 사진 2",
+          "alt": "Milky Yellow Black Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -101,7 +101,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Milky Yellow Black 사진 1",
+      "alt": "Milky Yellow Black Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -124,7 +124,7 @@
       ]
     },
     {
-      "alt": "Milky Yellow Black 사진 2",
+      "alt": "Milky Yellow Black Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

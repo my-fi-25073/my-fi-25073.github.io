@@ -22,10 +22,10 @@
         "name": "Gateron Factory Spring 50g",
         "status": null,
         "specifications": {
-          "actuation_force": "55g ± 15g",
-          "bottom_out_force": "50g ± 5g",
+          "actuation_force": "55g",
+          "bottom_out_force": "50g",
           "length": "16.5mm",
-          "spring_stage": "dual-stage"
+          "spring_type": "Multi-Stage"
         }
       },
       "isStock": true,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "LP NuPhy Wisteria 사진 1",
+          "alt": "LP NuPhy Wisteria Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "alt": "LP NuPhy Wisteria 사진 2",
+          "alt": "LP NuPhy Wisteria Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -99,23 +99,23 @@
           "name": "Gateron Factory Spring 50g",
           "manufacturer": "Gateron",
           "series": "Factory",
-          "force": "50g ± 5g",
+          "force": "50g",
           "specifications": [
             {
               "label": "Actuation",
-              "value": "55g ± 15g"
+              "value": "55g"
             },
             {
               "label": "Bottom-out",
-              "value": "50g ± 5g"
+              "value": "50g"
             },
             {
               "label": "Length",
               "value": "16.5mm"
             },
             {
-              "label": "Stages",
-              "value": "dual-stage"
+              "label": "Type",
+              "value": "Multi-Stage"
             }
           ],
           "manufacturerLogo": {
@@ -145,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "LP NuPhy Wisteria 사진 1",
+      "alt": "LP NuPhy Wisteria Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "alt": "LP NuPhy Wisteria 사진 2",
+      "alt": "LP NuPhy Wisteria Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

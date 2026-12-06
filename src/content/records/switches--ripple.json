@@ -44,7 +44,7 @@
       },
       "images": [
         {
-          "alt": "Ripple 사진 1",
+          "alt": "Ripple Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -72,7 +72,7 @@
           ]
         },
         {
-          "alt": "Ripple 사진 2",
+          "alt": "Ripple Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -135,7 +135,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Ripple 사진 1",
+      "alt": "Ripple Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "alt": "Ripple 사진 2",
+      "alt": "Ripple Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

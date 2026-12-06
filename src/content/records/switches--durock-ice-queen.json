@@ -22,8 +22,10 @@
         "name": "TB 22mm 23g",
         "status": null,
         "specifications": {
+          "actuation_force": "20g",
           "bottom_out_force": "23g",
-          "length": "22mm"
+          "length": "22mm",
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": false,
@@ -44,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Durock Ice Queen 사진 1",
+          "alt": "Durock Ice Queen Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +69,7 @@
           ]
         },
         {
-          "alt": "Durock Ice Queen 사진 2",
+          "alt": "Durock Ice Queen Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -100,12 +102,20 @@
           "force": "23g",
           "specifications": [
             {
+              "label": "Actuation",
+              "value": "20g"
+            },
+            {
               "label": "Bottom-out",
               "value": "23g"
             },
             {
               "label": "Length",
               "value": "22mm"
+            },
+            {
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ]
         }
@@ -124,7 +134,8 @@
         "specifications": {
           "actuation_force": "42g",
           "bottom_out_force": "63.5g",
-          "length": "21mm"
+          "length": "21mm",
+          "spring_type": "Complex"
         }
       },
       "isStock": true,
@@ -145,7 +156,7 @@
       },
       "images": [
         {
-          "alt": "Durock Ice Queen 사진 3",
+          "alt": "Durock Ice Queen Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -168,7 +179,7 @@
           ]
         },
         {
-          "alt": "Durock Ice Queen 사진 4",
+          "alt": "Durock Ice Queen Photo 4",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -191,7 +202,7 @@
           ]
         },
         {
-          "alt": "Durock Ice Queen 사진 5",
+          "alt": "Durock Ice Queen Photo 5",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -234,6 +245,10 @@
             {
               "label": "Length",
               "value": "21mm"
+            },
+            {
+              "label": "Type",
+              "value": "Complex"
             }
           ],
           "manufacturerLogo": {
@@ -263,7 +278,7 @@
       ],
       "specificationImages": [
         {
-          "alt": "Durock Ice Queen 사진 1",
+          "alt": "Durock Ice Queen Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -292,7 +307,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Durock Ice Queen 사진 1",
+      "alt": "Durock Ice Queen Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -315,7 +330,7 @@
       ]
     },
     {
-      "alt": "Durock Ice Queen 사진 2",
+      "alt": "Durock Ice Queen Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -338,7 +353,7 @@
       ]
     },
     {
-      "alt": "Durock Ice Queen 사진 3",
+      "alt": "Durock Ice Queen Photo 3",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -361,7 +376,7 @@
       ]
     },
     {
-      "alt": "Durock Ice Queen 사진 4",
+      "alt": "Durock Ice Queen Photo 4",
       "presentation": "render",
       "galleryVariants": [
         {

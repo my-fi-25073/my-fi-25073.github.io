@@ -24,7 +24,7 @@
         "specifications": {
           "bottom_out_force": "62g",
           "length": "19.4mm",
-          "spring_stage": "dual-stage"
+          "spring_type": "Multi-Stage"
         }
       },
       "isStock": true,
@@ -45,7 +45,7 @@
       },
       "images": [
         {
-          "alt": "Neon 사진 1",
+          "alt": "Neon Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "alt": "Neon 사진 2",
+          "alt": "Neon Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -114,8 +114,8 @@
               "value": "19.4mm"
             },
             {
-              "label": "Stages",
-              "value": "dual-stage"
+              "label": "Type",
+              "value": "Multi-Stage"
             }
           ],
           "manufacturerLogo": {
@@ -145,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Neon 사진 1",
+      "alt": "Neon Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "alt": "Neon 사진 2",
+      "alt": "Neon Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

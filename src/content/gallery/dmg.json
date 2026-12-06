@@ -27,7 +27,7 @@
       ],
       "images": [
         {
-          "alt": "Latin Base 이미지 1",
+          "alt": "Latin Base Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -55,7 +55,7 @@
           ]
         },
         {
-          "alt": "Latin Base 이미지 2",
+          "alt": "Latin Base Images 2",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -92,7 +92,7 @@
       ],
       "images": [
         {
-          "alt": "Obscure 이미지 1",
+          "alt": "Obscure Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -129,7 +129,7 @@
       ],
       "images": [
         {
-          "alt": "Command 이미지 1",
+          "alt": "Command Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -166,7 +166,7 @@
       ],
       "images": [
         {
-          "alt": "Addition 이미지 1",
+          "alt": "Addition Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -203,7 +203,7 @@
       ],
       "images": [
         {
-          "alt": "Aesthetic 이미지 1",
+          "alt": "Aesthetic Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -240,7 +240,7 @@
       ],
       "images": [
         {
-          "alt": "Novelty 이미지 1",
+          "alt": "Novelty Images 1",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -272,7 +272,7 @@
   ],
   "images": [
     {
-      "alt": "DMG 이미지 1",
+      "alt": "DMG Images 1",
       "presentation": "render",
       "galleryVariants": [
         {

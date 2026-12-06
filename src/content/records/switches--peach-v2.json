@@ -25,7 +25,7 @@
         "specifications": {
           "bottom_out_force": "50g",
           "length": "20mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Peach V2 사진 1",
+          "alt": "Peach V2 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "alt": "Peach V2 사진 2",
+          "alt": "Peach V2 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -115,8 +115,8 @@
               "value": "20mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -146,7 +146,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Peach V2 사진 1",
+      "alt": "Peach V2 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -169,7 +169,7 @@
       ]
     },
     {
-      "alt": "Peach V2 사진 2",
+      "alt": "Peach V2 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

@@ -48,7 +48,7 @@
   },
   "images": [
     {
-      "alt": "Masonry 사진 1",
+      "alt": "Masonry Photo 1",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "alt": "Masonry 사진 2",
+      "alt": "Masonry Photo 2",
       "presentation": "photo",
       "galleryVariants": [
         {

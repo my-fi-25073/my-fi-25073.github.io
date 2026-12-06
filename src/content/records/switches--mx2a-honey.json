@@ -53,7 +53,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Honey 사진 1",
+          "alt": "MX2A Honey Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -76,7 +76,7 @@
           ]
         },
         {
-          "alt": "MX2A Honey 사진 2",
+          "alt": "MX2A Honey Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -111,7 +111,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "MX2A Honey 사진 1",
+      "alt": "MX2A Honey Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -134,7 +134,7 @@
       ]
     },
     {
-      "alt": "MX2A Honey 사진 2",
+      "alt": "MX2A Honey Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {

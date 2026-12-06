@@ -32,7 +32,7 @@
           "actuation_force": "20.4g",
           "bottom_out_force": "25g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -53,7 +53,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 1",
+          "alt": "MX2A Black Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -81,7 +81,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 2",
+          "alt": "MX2A Black Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -126,8 +126,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -290,9 +290,10 @@
         "name": "Sprit Supreme 63.5g",
         "status": null,
         "specifications": {
+          "actuation_force": "41g",
           "bottom_out_force": "63.5g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -313,7 +314,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 3",
+          "alt": "MX2A Black Photo 3",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -341,7 +342,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 4",
+          "alt": "MX2A Black Photo 4",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -364,7 +365,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 5",
+          "alt": "MX2A Black Photo 5",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -387,7 +388,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 6",
+          "alt": "MX2A Black Photo 6",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -425,6 +426,10 @@
           "force": "63.5g",
           "specifications": [
             {
+              "label": "Actuation",
+              "value": "41g"
+            },
+            {
               "label": "Bottom-out",
               "value": "63.5g"
             },
@@ -433,8 +438,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -568,7 +573,7 @@
         "specifications": {
           "bottom_out_force": "60g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -589,7 +594,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 7",
+          "alt": "MX2A Black Photo 7",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -617,7 +622,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 8",
+          "alt": "MX2A Black Photo 8",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -640,7 +645,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 9",
+          "alt": "MX2A Black Photo 9",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -663,7 +668,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 10",
+          "alt": "MX2A Black Photo 10",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -709,8 +714,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -878,7 +883,7 @@
           "actuation_force": "25.5g",
           "bottom_out_force": "35g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -899,7 +904,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 11",
+          "alt": "MX2A Black Photo 11",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -922,7 +927,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 12",
+          "alt": "MX2A Black Photo 12",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -945,7 +950,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 13",
+          "alt": "MX2A Black Photo 13",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -968,7 +973,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 14",
+          "alt": "MX2A Black Photo 14",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1018,8 +1023,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -1195,7 +1200,7 @@
         "specifications": {
           "bottom_out_force": "50g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -1216,7 +1221,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 15",
+          "alt": "MX2A Black Photo 15",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -1244,7 +1249,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 16",
+          "alt": "MX2A Black Photo 16",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1267,7 +1272,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 17",
+          "alt": "MX2A Black Photo 17",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1290,7 +1295,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 18",
+          "alt": "MX2A Black Photo 18",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1336,8 +1341,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -1504,7 +1509,7 @@
         "specifications": {
           "bottom_out_force": "55g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -1525,7 +1530,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 19",
+          "alt": "MX2A Black Photo 19",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1548,7 +1553,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 20",
+          "alt": "MX2A Black Photo 20",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1571,7 +1576,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 21",
+          "alt": "MX2A Black Photo 21",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1594,7 +1599,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 22",
+          "alt": "MX2A Black Photo 22",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1640,8 +1645,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -1809,7 +1814,7 @@
           "actuation_force": "20.4g",
           "bottom_out_force": "25g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -1830,7 +1835,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 23",
+          "alt": "MX2A Black Photo 23",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1858,7 +1863,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 24",
+          "alt": "MX2A Black Photo 24",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1903,8 +1908,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -2070,7 +2075,7 @@
           "actuation_force": "25.5g",
           "bottom_out_force": "35g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -2091,7 +2096,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 25",
+          "alt": "MX2A Black Photo 25",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2114,7 +2119,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 26",
+          "alt": "MX2A Black Photo 26",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2137,7 +2142,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 27",
+          "alt": "MX2A Black Photo 27",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2160,7 +2165,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 28",
+          "alt": "MX2A Black Photo 28",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2210,8 +2215,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -2407,7 +2412,7 @@
           "actuation_force": "25.5g",
           "bottom_out_force": "35g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -2428,7 +2433,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 29",
+          "alt": "MX2A Black Photo 29",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -2456,7 +2461,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 30",
+          "alt": "MX2A Black Photo 30",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2479,7 +2484,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 31",
+          "alt": "MX2A Black Photo 31",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2502,7 +2507,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 32",
+          "alt": "MX2A Black Photo 32",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2552,8 +2557,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -2718,9 +2723,10 @@
         "name": "Sprit Slow Extreme 3 63.5g",
         "status": null,
         "specifications": {
+          "actuation_force": "51g",
           "bottom_out_force": "63.5g",
           "length": "19mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Extra Long"
         }
       },
       "isStock": false,
@@ -2741,7 +2747,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 33",
+          "alt": "MX2A Black Photo 33",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2764,7 +2770,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 34",
+          "alt": "MX2A Black Photo 34",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2787,7 +2793,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 35",
+          "alt": "MX2A Black Photo 35",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2810,7 +2816,7 @@
           ]
         },
         {
-          "alt": "MX2A Black 사진 36",
+          "alt": "MX2A Black Photo 36",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2848,6 +2854,10 @@
           "force": "63.5g",
           "specifications": [
             {
+              "label": "Actuation",
+              "value": "51g"
+            },
+            {
               "label": "Bottom-out",
               "value": "63.5g"
             },
@@ -2856,8 +2866,8 @@
               "value": "19mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Extra Long"
             }
           ],
           "manufacturerLogo": {
@@ -3052,13 +3062,6 @@
       },
       "isStock": true,
       "isFactoryConfiguration": true,
-      "switchSpecifications": {
-        "actuationForce": "61.2g",
-        "actuationTravel": "2mm",
-        "totalTravel": "4mm",
-        "durabilityCycles": 100000000,
-        "factoryLubed": false
-      },
       "housingFit": {
         "state": "none",
         "method": null,
@@ -3076,7 +3079,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 37",
+          "alt": "MX2A Black Photo 37",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -3111,9 +3114,6 @@
       },
       "isStock": true,
       "isFactoryConfiguration": true,
-      "switchSpecifications": {
-        "factoryLubed": true
-      },
       "housingFit": {
         "state": "none",
         "method": null,
@@ -3131,7 +3131,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 38",
+          "alt": "MX2A Black Photo 38",
           "preserveColor": true,
           "presentation": "icon",
           "galleryVariants": [
@@ -3173,7 +3173,7 @@
           "actuation_force": "15.3g",
           "bottom_out_force": "20g",
           "length": "13.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -3194,7 +3194,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 39",
+          "alt": "MX2A Black Photo 39",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -3239,8 +3239,8 @@
               "value": "13.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "image": {
@@ -3431,7 +3431,7 @@
         "specifications": {
           "bottom_out_force": "55g",
           "length": "15.6mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Middle"
         }
       },
       "isStock": false,
@@ -3452,7 +3452,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 40",
+          "alt": "MX2A Black Photo 40",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -3493,8 +3493,8 @@
               "value": "15.6mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Middle"
             }
           ],
           "manufacturerLogo": {
@@ -3684,7 +3684,7 @@
         "specifications": {
           "bottom_out_force": "55g",
           "length": "17.75mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Long"
         }
       },
       "isStock": false,
@@ -3705,7 +3705,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black 사진 41",
+          "alt": "MX2A Black Photo 41",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -3746,8 +3746,8 @@
               "value": "17.75mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Long"
             }
           ],
           "manufacturerLogo": {
@@ -3932,7 +3932,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "MX2A Black 사진 1",
+      "alt": "MX2A Black Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -3960,7 +3960,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 2",
+      "alt": "MX2A Black Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -3983,7 +3983,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 3",
+      "alt": "MX2A Black Photo 3",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -4011,7 +4011,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 4",
+      "alt": "MX2A Black Photo 4",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4034,7 +4034,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 5",
+      "alt": "MX2A Black Photo 5",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4057,7 +4057,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 7",
+      "alt": "MX2A Black Photo 7",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -4085,7 +4085,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 11",
+      "alt": "MX2A Black Photo 11",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4108,7 +4108,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 15",
+      "alt": "MX2A Black Photo 15",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -4136,7 +4136,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 19",
+      "alt": "MX2A Black Photo 19",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4159,7 +4159,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 24",
+      "alt": "MX2A Black Photo 24",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4182,7 +4182,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 25",
+      "alt": "MX2A Black Photo 25",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4205,7 +4205,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 29",
+      "alt": "MX2A Black Photo 29",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -4233,7 +4233,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 33",
+      "alt": "MX2A Black Photo 33",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4256,7 +4256,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 38",
+      "alt": "MX2A Black Photo 38",
       "preserveColor": true,
       "presentation": "icon",
       "galleryVariants": [
@@ -4285,7 +4285,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 39",
+      "alt": "MX2A Black Photo 39",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4308,7 +4308,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 40",
+      "alt": "MX2A Black Photo 40",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4331,7 +4331,7 @@
       ]
     },
     {
-      "alt": "MX2A Black 사진 41",
+      "alt": "MX2A Black Photo 41",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4397,5 +4397,35 @@
     ]
   },
   "coverImageIndex": 4,
-  "coverIsProductImage": true
+  "coverIsProductImage": true,
+  "specificationImages": [
+    {
+      "alt": "MX2A Black Photo 1",
+      "presentation": "render",
+      "galleryVariants": [
+        {
+          "src": "/media/switches/mx2a-black/0874480dd67f533b-9c988a45e7b3-source-gallery-0-5dfcda0b9df0-gallery-4x3-5332ac4ca83a-640.webp",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/switches/mx2a-black/0874480dd67f533b-9c988a45e7b3-source-gallery-0-5dfcda0b9df0-640.avif",
+          "width": 640,
+          "height": 529
+        },
+        {
+          "src": "/media/switches/mx2a-black/0874480dd67f533b-9c988a45e7b3-source-gallery-0-5dfcda0b9df0-1280.avif",
+          "width": 1280,
+          "height": 1057
+        },
+        {
+          "src": "/media/switches/mx2a-black/0874480dd67f533b-9c988a45e7b3-source-gallery-0-5dfcda0b9df0-2400.avif",
+          "width": 1327,
+          "height": 1096
+        }
+      ]
+    }
+  ]
 }

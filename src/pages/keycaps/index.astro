@@ -17,7 +17,7 @@ import {
 const manifest = collectionData as CollectionManifest;
 const pageCopy = manifest.copy;
 const title = navigationLabel(manifest, '/keycaps/');
-const entries = (await getCollection('gallery', ({ data }) => !data.hideFromArchive)).map((entry) => entry.data);
+const entries = (await getCollection('gallery')).map((entry) => entry.data);
 const titleCounts = new Map<string, number>();
 for (const entry of entries) {
   titleCounts.set(entry.title, (titleCounts.get(entry.title) ?? 0) + 1);

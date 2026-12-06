@@ -22,8 +22,10 @@
         "name": "Geon 14mm 45g",
         "status": null,
         "specifications": {
+          "actuation_force": "34g",
           "bottom_out_force": "45g",
-          "length": "14mm"
+          "length": "14mm",
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -44,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "Bsun Geon Raw Zero 사진 1",
+          "alt": "Bsun Geon Raw Zero Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -67,7 +69,7 @@
           ]
         },
         {
-          "alt": "Bsun Geon Raw Zero 사진 2",
+          "alt": "Bsun Geon Raw Zero Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -105,12 +107,20 @@
           "force": "45g",
           "specifications": [
             {
+              "label": "Actuation",
+              "value": "34g"
+            },
+            {
               "label": "Bottom-out",
               "value": "45g"
             },
             {
               "label": "Length",
               "value": "14mm"
+            },
+            {
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -179,8 +189,10 @@
         "name": "SW Classic 50g",
         "status": null,
         "specifications": {
+          "actuation_force": "39g",
           "bottom_out_force": "50g",
-          "length": "14.5mm"
+          "length": "14.5mm",
+          "spring_type": "Short"
         }
       },
       "isStock": false,
@@ -201,7 +213,7 @@
       },
       "images": [
         {
-          "alt": "Bsun Geon Raw Zero 사진 3",
+          "alt": "Bsun Geon Raw Zero Photo 3",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -224,7 +236,7 @@
           ]
         },
         {
-          "alt": "Bsun Geon Raw Zero 사진 4",
+          "alt": "Bsun Geon Raw Zero Photo 4",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -262,12 +274,20 @@
           "force": "50g",
           "specifications": [
             {
+              "label": "Actuation",
+              "value": "39g"
+            },
+            {
               "label": "Bottom-out",
               "value": "50g"
             },
             {
               "label": "Length",
               "value": "14.5mm"
+            },
+            {
+              "label": "Type",
+              "value": "Short"
             }
           ],
           "manufacturerLogo": {
@@ -333,7 +353,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "Bsun Geon Raw Zero 사진 1",
+      "alt": "Bsun Geon Raw Zero Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -356,7 +376,7 @@
       ]
     },
     {
-      "alt": "Bsun Geon Raw Zero 사진 2",
+      "alt": "Bsun Geon Raw Zero Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -403,5 +423,35 @@
       }
     ]
   },
-  "coverImageIndex": 0
+  "coverImageIndex": 0,
+  "specificationImages": [
+    {
+      "alt": "Bsun Geon Raw Zero Photo 2",
+      "presentation": "render",
+      "galleryVariants": [
+        {
+          "src": "/media/switches/bsun-geon-raw-zero/cd9ef56eb96145c0-57d796055649-source-gallery-1-74685f2c32a7-gallery-4x3-5332ac4ca83a-640.webp",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/switches/bsun-geon-raw-zero/cd9ef56eb96145c0-57d796055649-source-gallery-1-74685f2c32a7-640.avif",
+          "width": 640,
+          "height": 530
+        },
+        {
+          "src": "/media/switches/bsun-geon-raw-zero/cd9ef56eb96145c0-57d796055649-source-gallery-1-74685f2c32a7-1280.avif",
+          "width": 1280,
+          "height": 1061
+        },
+        {
+          "src": "/media/switches/bsun-geon-raw-zero/cd9ef56eb96145c0-57d796055649-source-gallery-1-74685f2c32a7-2400.avif",
+          "width": 1354,
+          "height": 1122
+        }
+      ]
+    }
+  ]
 }

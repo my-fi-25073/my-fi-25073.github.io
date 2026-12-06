@@ -22,10 +22,10 @@
         "name": "Keygeek Factory Spring 55g",
         "status": null,
         "specifications": {
-          "actuation_force": "45g ± 5g",
-          "bottom_out_force": "55g ± 5g",
+          "actuation_force": "45g",
+          "bottom_out_force": "55g",
           "length": "21mm",
-          "spring_stage": "single-stage"
+          "spring_type": "Ultra Long"
         }
       },
       "isStock": true,
@@ -46,7 +46,7 @@
       },
       "images": [
         {
-          "alt": "B1 사진 1",
+          "alt": "B1 Photo 1",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "alt": "B1 사진 2",
+          "alt": "B1 Photo 2",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -99,23 +99,23 @@
           "name": "Keygeek Factory Spring 55g",
           "manufacturer": "Keygeek",
           "series": "Factory",
-          "force": "55g ± 5g",
+          "force": "55g",
           "specifications": [
             {
               "label": "Actuation",
-              "value": "45g ± 5g"
+              "value": "45g"
             },
             {
               "label": "Bottom-out",
-              "value": "55g ± 5g"
+              "value": "55g"
             },
             {
               "label": "Length",
               "value": "21mm"
             },
             {
-              "label": "Stages",
-              "value": "single-stage"
+              "label": "Type",
+              "value": "Ultra Long"
             }
           ],
           "manufacturerLogo": {
@@ -145,7 +145,7 @@
   "parts": [],
   "images": [
     {
-      "alt": "B1 사진 1",
+      "alt": "B1 Photo 1",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "alt": "B1 사진 2",
+      "alt": "B1 Photo 2",
       "presentation": "render",
       "galleryVariants": [
         {
