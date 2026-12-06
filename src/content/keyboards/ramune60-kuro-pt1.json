@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "kind": "keyboard",
+  "slug": "ramune60-kuro-pt1",
+  "title": "Ramune60 Kuro PT1",
+  "category": "keyboards",
+  "status": "빌드 완료",
+  "lastBuiltAt": "2026-12-02",
+  "modules": [],
+  "plates": [],
+  "ergonomicFeatures": [],
+  "layouts": [
+    "모노블럭",
+    "로우스태거",
+    "60%",
+    "WKL"
+  ],
+  "mounts": [
+    "포론",
+    "가스켓 마운트"
+  ],
+  "foams": [],
+  "build": {
+    "label": "현재 빌드",
+    "state": "draft",
+    "startedAt": null,
+    "completedAt": null,
+    "keycaps": [
+      {
+        "kind": "kit",
+        "title": "40Bit Base",
+        "quantity": null,
+        "href": "/gallery/oblivion/#40bit-base"
+      },
+      {
+        "kind": "kit",
+        "title": "Assembly Base",
+        "quantity": null,
+        "href": "/gallery/oblivion/#assembly-base"
+      },
+      {
+        "kind": "kit",
+        "title": "Git Base",
+        "quantity": null,
+        "href": "/gallery/oblivion/#git-base"
+      },
+      {
+        "kind": "kit",
+        "title": "Regular Base",
+        "quantity": null,
+        "href": "/gallery/oblivion/#regular-base"
+      },
+      {
+        "kind": "kit",
+        "title": "Hagoromo ANSI",
+        "quantity": null,
+        "href": "/gallery/oblivion/#hagoromo-ansi"
+      },
+      {
+        "kind": "kit",
+        "title": "Coral Space Bars",
+        "quantity": null,
+        "href": "/gallery/oblivion/#coral-space-bars"
+      },
+      {
+        "kind": "kit",
+        "title": "Vim",
+        "quantity": null,
+        "href": "/gallery/oblivion/#vim-b0fa6353ece3"
+      }
+    ],
+    "switches": [
+      {
+        "title": "Stock",
+        "href": "/switches/santorini/tunings/1/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "alt": "Ramune60 Kuro PT1 사진 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/ramune60-kuro-pt1/de242d709eca6a03-gallery-0-dff5e3855f41-gallery-16x9-23e4efa7fd49-640.webp",
+          "width": 640,
+          "height": 360
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/ramune60-kuro-pt1/de242d709eca6a03-gallery-0-dff5e3855f41-640.avif",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/media/keyboards/ramune60-kuro-pt1/de242d709eca6a03-gallery-0-dff5e3855f41-1280.avif",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/media/keyboards/ramune60-kuro-pt1/de242d709eca6a03-gallery-0-dff5e3855f41-2400.avif",
+          "width": 2400,
+          "height": 1800
+        }
+      ]
+    }
+  ]
+}

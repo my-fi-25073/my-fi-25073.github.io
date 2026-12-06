@@ -342,6 +342,13 @@ export function initializeMultiSelects(root = document) {
       copyTokens(trigger, panel);
       panel.replaceChildren();
       for (const option of select.options) {
+        const group = option.parentElement;
+        if (group?.tagName === 'OPTGROUP' && group.firstElementChild === option) {
+          const heading = document.createElement('div');
+          heading.className = 'k-multi-group-label';
+          heading.textContent = group.label;
+          panel.append(heading);
+        }
         const row = document.createElement('label');
         row.className = 'k-option k-check k-multi-option';
         const checkbox = document.createElement('input');
@@ -375,6 +382,7 @@ export function initializeMultiSelects(root = document) {
       if (first) first.focus({ preventScroll: true });
     }
     trigger.addEventListener('click', () => opened ? close() : open());
+    controllers.set(select, { trigger, open, close, synchronize });
     trigger.addEventListener('keydown', event => {
       if (event.key === 'ArrowDown') { event.preventDefault(); open(); }
       else if (event.key === 'Tab' && opened) close(false);

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "kind": "keyboard",
+  "slug": "castor-v3-stainless-steel",
+  "title": "Castor v3 Stainless Steel",
+  "category": "keyboards",
+  "status": "빌드 완료",
+  "lastBuiltAt": "2026-11-25",
+  "modules": [],
+  "plates": [],
+  "ergonomicFeatures": [],
+  "layouts": [
+    "트루 스플릿",
+    "칼럼스태거",
+    "3x6"
+  ],
+  "mounts": [
+    "N/A"
+  ],
+  "foams": [],
+  "build": {
+    "label": "현재 빌드",
+    "state": "draft",
+    "startedAt": null,
+    "completedAt": null,
+    "keycaps": [
+      {
+        "kind": "kit",
+        "title": "Base - Custom",
+        "quantity": null,
+        "href": "/gallery/klp-askiidata/#base-custom"
+      }
+    ],
+    "switches": [
+      {
+        "title": "Four Seasons Winter",
+        "href": "/switches/four-seasons-winter/tunings/024a3d03c10b/"
+      }
+    ],
+    "pcbs": [
+      {
+        "title": "Castor LP v3",
+        "href": "/pcbs/castor-lp-v3/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "alt": "Castor v3 Stainless Steel 사진 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/castor-v3-stainless-steel/63f4e5fa4cfd3a8f-gallery-0-46c720107cb8-gallery-16x9-23e4efa7fd49-640.webp",
+          "width": 640,
+          "height": 360
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/castor-v3-stainless-steel/63f4e5fa4cfd3a8f-gallery-0-46c720107cb8-640.avif",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/media/keyboards/castor-v3-stainless-steel/63f4e5fa4cfd3a8f-gallery-0-46c720107cb8-1280.avif",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/media/keyboards/castor-v3-stainless-steel/63f4e5fa4cfd3a8f-gallery-0-46c720107cb8-2400.avif",
+          "width": 2400,
+          "height": 1800
+        }
+      ]
+    }
+  ]
+}

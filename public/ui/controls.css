@@ -87,6 +87,7 @@ img { display: block; max-width: 100%; }
 .k-combobox-shell:has([aria-expanded="true"]) > .k-select-arrow { transform: translateY(2px) rotate(225deg); }
 .k-combobox-input[aria-expanded="true"] { border-color: var(--k-ink); }
 .k-multi-hint { margin: var(--k-space-2) var(--k-space-3); color: var(--k-muted); font-size: var(--k-type-caption); }
+.k-multi-group-label { padding: var(--k-space-2) var(--k-space-3); color: var(--k-muted); font-size: var(--k-type-caption); font-weight: var(--k-weight-strong); }
 .k-calendar { width: var(--k-calendar-width); padding: var(--k-space-2); }
 .k-calendar-heading { display: flex; align-items: center; justify-content: space-between; gap: var(--k-space-2); font-size: var(--k-type-control); }
 .k-calendar-row { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); }

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "kind": "keyboard",
+  "slug": "castor-v3-copper",
+  "title": "Castor v3 Copper",
+  "category": "keyboards",
+  "status": "빌드 완료",
+  "lastBuiltAt": "2026-11-25",
+  "modules": [],
+  "plates": [],
+  "ergonomicFeatures": [],
+  "layouts": [
+    "트루 스플릿",
+    "칼럼스태거",
+    "3x6"
+  ],
+  "mounts": [
+    "N/A"
+  ],
+  "foams": [],
+  "build": {
+    "label": "현재 빌드",
+    "state": "draft",
+    "startedAt": null,
+    "completedAt": null,
+    "keycaps": [
+      {
+        "kind": "kit",
+        "title": "Base - Custom",
+        "quantity": null,
+        "href": "/gallery/klp-justsystem/#base-custom"
+      }
+    ],
+    "switches": [
+      {
+        "title": "Black Cloud",
+        "href": "/switches/black-cloud/tunings/2e49d736131c/"
+      }
+    ],
+    "pcbs": [
+      {
+        "title": "Castor LP v3",
+        "href": "/pcbs/castor-lp-v3/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "alt": "Castor v3 Copper 사진 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/castor-v3-copper/8716afa0f56966c8-gallery-0-de3e6a8a8e0e-gallery-16x9-23e4efa7fd49-640.webp",
+          "width": 640,
+          "height": 360
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/castor-v3-copper/8716afa0f56966c8-gallery-0-de3e6a8a8e0e-640.avif",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/media/keyboards/castor-v3-copper/8716afa0f56966c8-gallery-0-de3e6a8a8e0e-1280.avif",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/media/keyboards/castor-v3-copper/8716afa0f56966c8-gallery-0-de3e6a8a8e0e-2400.avif",
+          "width": 2400,
+          "height": 1800
+        }
+      ]
+    }
+  ]
+}
