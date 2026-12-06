@@ -1,13 +1,8 @@
 import * as THREE from 'three';
-import { applyBoardLighting, boardPaint, boardMetalFinish } from '../board-rendering.mjs';
+import { applyBoardLighting, boardPaint, boardMetalFinish, boardRenderer } from '../board-rendering.mjs';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {TrackballControls} from 'three/addons/controls/TrackballControls.js';
 import {mergeGeometries,deinterleaveAttribute} from 'three/addons/utils/BufferGeometryUtils.js';
-import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
-import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
-import {GTAOPass} from 'three/addons/postprocessing/GTAOPass.js';
-import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
-import {SMAAPass} from 'three/addons/postprocessing/SMAAPass.js';
 import {openSoldermaskHoles} from './soldermask-holes.mjs';
 const $=s=>document.querySelector(s),host=$('#viewport');
 const params=new URLSearchParams(location.search),embedded=params.has('embed'),poster=params.has('poster'),editable=params.get('edit')==='1'||(!embedded&&!poster&&['127.0.0.1','localhost'].includes(location.hostname));
@@ -17,11 +12,7 @@ try{
   const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setClearColor(0,0);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.NoToneMapping;host.prepend(renderer.domElement);
   const scene=new THREE.Scene(),camera=new THREE.OrthographicCamera(-1,1,1,-1,.00001,1000);
   const envMap = applyBoardLighting(renderer, scene);
-  const composer=new EffectComposer(renderer);
-  const samples=Math.min(4,renderer.capabilities.maxSamples);composer.renderTarget1.samples=samples;composer.renderTarget2.samples=samples;
-  composer.addPass(new RenderPass(scene,camera));
-  const ao=new GTAOPass(scene,camera,1,1);ao.updateGtaoMaterial({radius:.0025,thickness:.0003,distanceExponent:1,distanceFallOff:1,scale:1,samples:16,screenSpaceRadius:false});ao.updatePdMaterial({radius:2});ao.blendIntensity=.7;composer.addPass(ao);const output=new OutputPass();composer.addPass(output);
-  const antialias=new SMAAPass();composer.addPass(antialias);
+  const composer = boardRenderer(renderer, scene, camera, 1);
   const modelRoot=new THREE.Group();scene.add(modelRoot);let controls,span=1,normal=1,diagonal=1,generation=0,currentModel=null,currentView='top';
   const colorRoles=[['leftMask','Left board'],['rightMask','Right board'],['frontMask','Front mask'],['backMask','Back mask'],['frontSilk','Front silkscreen'],['backSilk','Back silkscreen'],['copper','Copper and pads'],['substrate','Board edge']];
   const colorInputs=new Map();let colorTargets=new Map(),originalColors=new Map(),colorFile='',savedColors={};
@@ -95,7 +86,7 @@ try{
   window.addEventListener('pointerup',e=>{if(!pointers.has(e.pointerId))return;controls.update();pointers.delete(e.pointerId);});
   window.addEventListener('pointercancel',cancel,true);renderer.domElement.addEventListener('lostpointercapture',()=>{if(pointers.size)cancel();});window.addEventListener('blur',cancel);document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel();});
   let oldW=0,oldH=0,oldRatio=0;
-  function resize(){const w=host.clientWidth,h=host.clientHeight,ratio=Math.min(devicePixelRatio*1.5,3);if(!w||!h)return false;if(w!==oldW||h!==oldH||ratio!==oldRatio){oldW=w;oldH=h;oldRatio=ratio;renderer.setDrawingBufferSize(w,h,ratio);composer.setPixelRatio(ratio);composer.setSize(w,h);camera.left=-span*w/h;camera.right=span*w/h;camera.top=span;camera.bottom=-span;camera.updateProjectionMatrix();controls.handleResize();}return true;}
+  function resize(){const w=host.clientWidth,h=host.clientHeight,ratio=Math.min(devicePixelRatio*1.5,3);if(!w||!h)return false;if(w!==oldW||h!==oldH||ratio!==oldRatio){oldW=w;oldH=h;oldRatio=ratio;renderer.setDrawingBufferSize(w,h,ratio);composer.resize(w,h,ratio);camera.left=-span*w/h;camera.right=span*w/h;camera.top=span;camera.bottom=-span;camera.updateProjectionMatrix();controls.handleResize();}return true;}
   function preset(mode='top'){
     cancel();currentView=mode;camera.zoom=1;camera.up.set(...(normal===2?[0,0,1]:[0,1,0]));
     {camera.position.set(0,0,0);camera.position.setComponent(normal,(mode==='bottom'?-1:1)*diagonal*2);camera.up.set(...(normal===2?[0,1,0]:normal===1?[0,0,-1]:[0,1,0]));}
@@ -255,7 +246,7 @@ try{
       currentModel=mergeStaticModel(gltf.scene);currentModel.position.sub(center);modelRoot.add(currentModel);diagonal=size.length();
       if(assembly){const pivot=new THREE.Group();pivot.userData.pcbPart='B';pivot.position.copy(assembly.basePivot);const meshes=currentModel.children.filter(mesh=>mesh.userData.pcbPart==='B');for(const mesh of meshes){currentModel.remove(mesh);mesh.position.sub(assembly.basePivot);pivot.add(mesh);}currentModel.add(pivot);assembly.pivot=pivot;applyPlacement();}
       const aspect=host.clientWidth/host.clientHeight;span=Math.max(size.x/Math.max(aspect,.2),size.y,size.z)*.65; if(normal===1)span=Math.max(size.x/Math.max(aspect,.2),size.z)*.65;if(normal===2)span=Math.max(size.x/Math.max(aspect,.2),size.y)*.65;
-      let meshes=0,triangles=0;currentModel.traverse(o=>{if(o.isMesh){meshes++;triangles+=(o.geometry.index?o.geometry.index.count:o.geometry.attributes.position.count)/3;}});preset();$('#status').textContent=assembly?'RC-21XX · Upper function row / Lower key cluster':'GLB Loaded · PCB Physical view';$('#model-info').textContent=`Meshes ${meshes} · Triangles ${Math.round(triangles).toLocaleString('ko-KR')}`;$('#model-info').dataset.solidMaterials=String(correctedTotal);const loadedUrl=new URL(location.href);loadedUrl.searchParams.set('model',file);history.replaceState(null,'',loadedUrl);
+      let meshes=0,triangles=0;currentModel.traverse(o=>{if(o.isMesh){meshes++;triangles+=(o.geometry.index?o.geometry.index.count:o.geometry.attributes.position.count)/3;}});preset();$('#status').textContent=assembly ? item.name + ' assembly' : 'PCB loaded';$('#model-info').textContent=`Meshes ${meshes} · Triangles ${Math.round(triangles).toLocaleString('ko-KR')}`;$('#model-info').dataset.solidMaterials=String(correctedTotal);const loadedUrl=new URL(location.href);loadedUrl.searchParams.set('model',file);history.replaceState(null,'',loadedUrl);
     }catch(error){if(id!==generation)return;$('#status').textContent='Could not display model';$('#error').hidden=false;$('#error').textContent=error.message;throw error;}
   }
   select.onchange=()=>void load(select.value);await load(select.value);
@@ -272,5 +263,5 @@ try{
     host.parentElement.after(download);
   }
   renderer.setAnimationLoop(()=>{if(!resize())return;controls.update();camera.updateMatrixWorld();composer.render();document.documentElement.dataset.pcbReady=String(Boolean(currentModel));$('#controls-state').textContent=JSON.stringify({model:select.value,position:camera.position.toArray(),up:camera.up.toArray(),activePointers:pointers.size,normal,loaded:!!currentModel});});
-  window.addEventListener('pagehide',()=>{renderer.setAnimationLoop(null);controls.dispose();if(currentModel)disposeModel(currentModel);ao.dispose();output.dispose();antialias.dispose();composer.dispose();envMap.dispose();renderer.dispose();},{once:true});
+  window.addEventListener('pagehide',()=>{renderer.setAnimationLoop(null);controls.dispose();if(currentModel)disposeModel(currentModel);composer.dispose();envMap.dispose();renderer.dispose();},{once:true});
 }catch(error){$('#error').hidden=false;$('#error').textContent=error.message;$('#status').textContent='3D Could not start viewer';throw error;}

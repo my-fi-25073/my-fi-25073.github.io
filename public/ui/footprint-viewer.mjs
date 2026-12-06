@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { applyBoardLighting, boardPaint, boardMetalFinish } from './board-rendering.mjs';
+import { applyBoardLighting, boardPaint, boardMetalFinish, boardRenderer } from './board-rendering.mjs';
 import {TrackballControls} from 'three/addons/controls/TrackballControls.js';
 import {graphicPoints,polygonPoints,worldContour,path,expandLayers,wallGeometry} from './footprint-geometry.mjs';
 const $=s=>document.querySelector(s);
@@ -17,6 +17,7 @@ try{
   const activePointers=new Set();function cancelDrag(){if(!activePointers.size)return;const ids=[...activePointers];activePointers.clear();connect(controls.target.clone());for(const id of ids)if(renderer.domElement.hasPointerCapture(id))renderer.domElement.releasePointerCapture(id);}
   renderer.domElement.addEventListener('pointerdown',e=>activePointers.add(e.pointerId),true);window.addEventListener('pointerup',e=>{if(activePointers.has(e.pointerId))cancelDrag();},true);window.addEventListener('pointercancel',cancelDrag,true);renderer.domElement.addEventListener('lostpointercapture',cancelDrag);window.addEventListener('blur',cancelDrag);document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelDrag();});window.addEventListener('pointermove',e=>{if(e.pointerType!=='touch'&&e.buttons===0)cancelDrag();},true);
   const envMap = applyBoardLighting(renderer, scene);
+  const composer = boardRenderer(renderer, scene, camera, 1000);
   const thickness=1.6,groups=new Map(),floating=[],picks=[],padLabels=[],refs=[],zoneGroups=[];
   const color=n=>n.endsWith('.Cu')?0xc0c0c0:n.endsWith('.Paste')?0x999da1:n.endsWith('.Mask')?0x292d32:n.endsWith('.SilkS')?0xffffff:({'F.Fab':0xc4cbd3,'B.Fab':0xc4cbd3,'F.CrtYd':0xcc8ed9,'B.CrtYd':0xcc8ed9,'Dwgs.User':0x90b6e0,'Cmts.User':0x85b9e9,'Eco1.User':0xa8d4c9,'Eco2.User':0xd6bf8f,'User.4':0x939aa5,'Edge.Cuts':0xf0ca7b}[n]??0xb9c3d1);
   const isPhysical=n=>/^[FB]\.(Cu|Mask|Paste|SilkS)$/.test(n),back=n=>n.startsWith('B.'),zFor=(n,offset)=>back(n)?-thickness-offset:offset;
@@ -73,6 +74,6 @@ try{
   $('#reset').onclick=()=>{ viewMode.value=defaultView; viewMode.dispatchEvent(new Event('change',{bubbles:true})); };
   view(defaultView);
   $('#status').textContent=`Preview board ${(bounds*2).toFixed(2)} × ${(bounds*2).toFixed(2)} × 1.6 mm`;
-  renderer.setAnimationLoop(()=>{if(!resize())return;controls.update();camera.updateMatrixWorld();const unit=(camera.top-camera.bottom)/(camera.zoom*viewportHeight);floating.forEach(({object,aspect,height})=>object.scale.set(unit*height*aspect*(compact?.65:1),unit*height*(compact?.65:1),1));renderer.render(scene,camera);$('#camera-state').textContent=JSON.stringify({name:data.name,counts,activePointers:activePointers.size,position:camera.position.toArray(),layers:Object.fromEntries([...groups].map(([k,v])=>[k,v.visible]))});});
-  window.addEventListener('pagehide',()=>{renderer.setAnimationLoop(null);controls.dispose();envMap.dispose();renderer.dispose();},{once:true});
+  renderer.setAnimationLoop(()=>{if(!resize())return;controls.update();camera.updateMatrixWorld();const unit=(camera.top-camera.bottom)/(camera.zoom*viewportHeight);floating.forEach(({object,aspect,height})=>object.scale.set(unit*height*aspect*(compact?.65:1),unit*height*(compact?.65:1),1));composer.render();$('#camera-state').textContent=JSON.stringify({name:data.name,counts,activePointers:activePointers.size,position:camera.position.toArray(),layers:Object.fromEntries([...groups].map(([k,v])=>[k,v.visible]))});});
+  window.addEventListener('pagehide',()=>{renderer.setAnimationLoop(null);controls.dispose();composer.dispose();envMap.dispose();renderer.dispose();},{once:true});
 }catch(error){$('#error').hidden=false;$('#error').style.display='block';$('#error').textContent=error.message;$('#status').textContent='Display error — Original geometry could not be displayed.';throw error;}

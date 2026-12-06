@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "releaseId": "6a0b77c06be854434f6a27fccd1a5190d41cc6bea1a0a72696221485ad68f376",
+  "releaseId": "22456ec0ac6accab1203339a9207c2b90cb1a7a0ce1bda4b97aa98623696b162",
   "files": [
     {
       "path": "content/collections.json",
@@ -1520,7 +1520,7 @@
     {
       "path": "content/records/switches--lofree-pulse.json",
       "bytes": 10566,
-      "sha256": "1a2c22fc4fd16793a2f6d836551a312560d15470916acb2ac88b172026025ee5"
+      "sha256": "ae974cbb44578f604cb1bde4e938935f03e2712b6f6c68e4930272d3b406f994"
     },
     {
       "path": "content/records/switches--lofree-surfer.json",
