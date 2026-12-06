@@ -17,7 +17,6 @@ const { images, label, compact = false, kind = 'switch' } = Astro.props;
       const eager = !compact && index === 0;
       const media = {
         ...item,
-        galleryVariants: item.presentation === 'icon' ? item.galleryVariants : undefined,
         sizes: eager ? '(min-width: 1320px) 1240px, 94vw' : 'auto, 300px',
         eager,
       };

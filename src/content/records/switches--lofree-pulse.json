@@ -191,6 +191,7 @@
         "name": "Lofree Pulse Factory Spring",
         "status": null,
         "specifications": {
+          "actuation_force": "40g",
           "length": "15.5mm"
         }
       },
@@ -245,6 +246,10 @@
           "series": null,
           "force": null,
           "specifications": [
+            {
+              "label": "Actuation",
+              "value": "40g"
+            },
             {
               "label": "Length",
               "value": "15.5mm"

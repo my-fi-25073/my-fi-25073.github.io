@@ -13,6 +13,14 @@
           "width": 1224,
           "height": 641
         }
+      ],
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/photolog/6392b6f5a9405520296c295d043cb8a48eeb7177714992430a33640f0d8b1855.webp",
+          "width": 640,
+          "height": 360
+        }
       ]
     },
     {

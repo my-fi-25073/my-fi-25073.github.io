@@ -18,9 +18,12 @@
     {
       "label": "Stock",
       "spring": {
-        "resolution": "unknown",
-        "name": null,
-        "status": null
+        "resolution": "selected",
+        "name": "Haute42 Shadow Matcha Factory Spring",
+        "status": null,
+        "specifications": {
+          "actuation_force": "35g"
+        }
       },
       "isStock": true,
       "isFactoryConfiguration": true,
@@ -40,7 +43,22 @@
         }
       },
       "images": [],
-      "components": [],
+      "components": [
+        {
+          "role": "spring",
+          "kind": "spring",
+          "name": "Haute42 Shadow Matcha Factory Spring",
+          "manufacturer": null,
+          "series": null,
+          "force": null,
+          "specifications": [
+            {
+              "label": "Actuation",
+              "value": "35g"
+            }
+          ]
+        }
+      ],
       "coverImageIndex": null,
       "sharedCover": {
         "alt": "Haute42 Shadow Matcha Photo 1",

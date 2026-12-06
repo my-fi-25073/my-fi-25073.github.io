@@ -57,7 +57,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-e3b706904f56-source-gallery-0-aaf50a47cf7a-gallery-4x3-23e4efa7fd49-640.webp",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-e3b706904f56-source-gallery-0-aaf50a47cf7a-gallery-4x3-4a91bf04def1-640.webp",
               "width": 640,
               "height": 480
             }
@@ -320,7 +320,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-gallery-4x3-23e4efa7fd49-640.webp",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-gallery-4x3-4a91bf04def1-640.webp",
               "width": 640,
               "height": 480
             }
@@ -348,7 +348,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-gallery-4x3-23e4efa7fd49-640.webp",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-gallery-4x3-4a91bf04def1-640.webp",
               "width": 640,
               "height": 480
             }
@@ -1047,7 +1047,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-5ee2992632a5-source-gallery-0-035cd47cabc7-gallery-4x3-23e4efa7fd49-640.webp",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-5ee2992632a5-source-gallery-0-035cd47cabc7-gallery-4x3-4a91bf04def1-640.webp",
               "width": 640,
               "height": 480
             }
@@ -1284,7 +1284,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-8f898f9416fd-source-gallery-0-3bd9c0696667-gallery-4x3-23e4efa7fd49-640.webp",
+              "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-8f898f9416fd-source-gallery-0-3bd9c0696667-gallery-4x3-4a91bf04def1-640.webp",
               "width": 640,
               "height": 480
             }
@@ -1518,9 +1518,12 @@
     {
       "label": "Factory Stock",
       "spring": {
-        "resolution": "unknown",
-        "name": null,
-        "status": null
+        "resolution": "selected",
+        "name": "MX1A Black Factory Spring",
+        "status": null,
+        "specifications": {
+          "actuation_force": "61.2g"
+        }
       },
       "isStock": true,
       "isFactoryConfiguration": true,
@@ -1560,7 +1563,22 @@
           ]
         }
       ],
-      "components": [],
+      "components": [
+        {
+          "role": "spring",
+          "kind": "spring",
+          "name": "MX1A Black Factory Spring",
+          "manufacturer": null,
+          "series": null,
+          "force": null,
+          "specifications": [
+            {
+              "label": "Actuation",
+              "value": "61.2g"
+            }
+          ]
+        }
+      ],
       "specificationImages": [
         {
           "alt": "MX1A Black Photo 2",
@@ -1601,7 +1619,7 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-e3b706904f56-source-gallery-0-aaf50a47cf7a-gallery-4x3-23e4efa7fd49-640.webp",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-e3b706904f56-source-gallery-0-aaf50a47cf7a-gallery-4x3-4a91bf04def1-640.webp",
           "width": 640,
           "height": 480
         }
@@ -1657,7 +1675,7 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-gallery-4x3-23e4efa7fd49-640.webp",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-1-e4de767ac9ae-gallery-4x3-4a91bf04def1-640.webp",
           "width": 640,
           "height": 480
         }
@@ -1685,7 +1703,7 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-gallery-4x3-23e4efa7fd49-640.webp",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-0567cbce0dc2-source-gallery-2-8ff77b5ccf74-gallery-4x3-4a91bf04def1-640.webp",
           "width": 640,
           "height": 480
         }
@@ -1759,7 +1777,7 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-5ee2992632a5-source-gallery-0-035cd47cabc7-gallery-4x3-23e4efa7fd49-640.webp",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-5ee2992632a5-source-gallery-0-035cd47cabc7-gallery-4x3-4a91bf04def1-640.webp",
           "width": 640,
           "height": 480
         }
@@ -1787,7 +1805,7 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-8f898f9416fd-source-gallery-0-3bd9c0696667-gallery-4x3-23e4efa7fd49-640.webp",
+          "src": "/media/switches/mx1a-black/4eacaa9cdb19df9a-8f898f9416fd-source-gallery-0-3bd9c0696667-gallery-4x3-4a91bf04def1-640.webp",
           "width": 640,
           "height": 480
         }

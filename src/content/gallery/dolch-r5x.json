@@ -31,7 +31,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/dolch-r5x/kit-99ade964ca008123-source-gallery-0-4be8f726fc98-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/dolch-r5x/kit-99ade964ca008123-source-gallery-0-4be8f726fc98-gallery-6x5-4a91bf04def1-640.webp",
               "width": 640,
               "height": 533
             }
@@ -59,7 +59,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/dolch-r5x/kit-99ade964ca008123-source-gallery-1-db81bac10e9a-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/dolch-r5x/kit-99ade964ca008123-source-gallery-1-db81bac10e9a-gallery-6x5-4a91bf04def1-640.webp",
               "width": 640,
               "height": 533
             }
@@ -96,7 +96,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/dolch-r5x/kit-03a1deab85563307-source-gallery-0-e3f1ee4f4cab-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/dolch-r5x/kit-03a1deab85563307-source-gallery-0-e3f1ee4f4cab-gallery-6x5-4a91bf04def1-640.webp",
               "width": 640,
               "height": 533
             }
@@ -133,7 +133,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/dolch-r5x/kit-e8a31db777ce2b24-source-gallery-0-4116202a2a66-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/dolch-r5x/kit-e8a31db777ce2b24-source-gallery-0-4116202a2a66-gallery-6x5-4a91bf04def1-640.webp",
               "width": 640,
               "height": 533
             }
@@ -165,7 +165,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/dolch-r5x/kit-8ecba6c95c1d657c-gallery-0-5ca75c810b94-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/dolch-r5x/kit-8ecba6c95c1d657c-gallery-0-5ca75c810b94-gallery-6x5-4a91bf04def1-640.webp",
               "width": 640,
               "height": 533
             }
@@ -202,7 +202,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/dolch-r5x/kit-7ec535a165a472f0-source-gallery-0-b19314d36bbf-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/dolch-r5x/kit-7ec535a165a472f0-source-gallery-0-b19314d36bbf-gallery-6x5-4a91bf04def1-640.webp",
               "width": 640,
               "height": 533
             }
@@ -239,7 +239,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/dolch-r5x/kit-b8dae44a9c4d8689-gallery-0-393706524c6a-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/dolch-r5x/kit-b8dae44a9c4d8689-gallery-0-393706524c6a-gallery-6x5-4a91bf04def1-640.webp",
               "width": 640,
               "height": 533
             }
@@ -267,7 +267,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/dolch-r5x/kit-b8dae44a9c4d8689-source-gallery-0-7cf4c2acba38-gallery-6x5-23e4efa7fd49-640.webp",
+              "src": "/media/dolch-r5x/kit-b8dae44a9c4d8689-source-gallery-0-7cf4c2acba38-gallery-6x5-4a91bf04def1-640.webp",
               "width": 640,
               "height": 533
             }
@@ -296,57 +296,29 @@
   "images": [
     {
       "alt": "Dolch R5X Images 1",
-      "presentation": "photo",
+      "presentation": "render",
       "galleryVariants": [
         {
-          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-gallery-0-393706524c6a-gallery-6x5-23e4efa7fd49-640.webp",
+          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-source-gallery-0-cdb5c89989b7-gallery-6x5-5332ac4ca83a-640.webp",
           "width": 640,
           "height": 533
         }
       ],
       "variants": [
         {
-          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-gallery-0-393706524c6a-640.avif",
+          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-source-gallery-0-cdb5c89989b7-640.avif",
           "width": 640,
-          "height": 480
+          "height": 577
         },
         {
-          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-gallery-0-393706524c6a-1280.avif",
+          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-source-gallery-0-cdb5c89989b7-1280.avif",
           "width": 1280,
-          "height": 960
+          "height": 1155
         },
         {
-          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-gallery-0-393706524c6a-2400.avif",
-          "width": 2400,
-          "height": 1800
-        }
-      ]
-    },
-    {
-      "alt": "Dolch R5X Images 2",
-      "presentation": "photo",
-      "galleryVariants": [
-        {
-          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-gallery-1-5ca75c810b94-gallery-6x5-23e4efa7fd49-640.webp",
-          "width": 640,
-          "height": 533
-        }
-      ],
-      "variants": [
-        {
-          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-gallery-1-5ca75c810b94-640.avif",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-gallery-1-5ca75c810b94-1280.avif",
-          "width": 1280,
-          "height": 960
-        },
-        {
-          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-gallery-1-5ca75c810b94-2400.avif",
-          "width": 2400,
-          "height": 1800
+          "src": "/media/dolch-r5x/series-e9b043baa19a29fe-source-gallery-0-cdb5c89989b7-2400.avif",
+          "width": 1470,
+          "height": 1326
         }
       ]
     }

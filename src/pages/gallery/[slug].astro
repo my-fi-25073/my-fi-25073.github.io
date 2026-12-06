@@ -7,7 +7,7 @@ import ImageGallery from '../../components/ImageGallery.astro';
 import KitGallery from '../../components/KitGallery.astro';
 import UsedKeyboards from '../../components/UsedKeyboards.astro';
 import SiteLayout from '../../layouts/SiteLayout.astro';
-import { buildSeriesFields, galleryDisplay, galleryImageKey } from '../../lib/gallery-display';
+import { buildSeriesFields, galleryDisplay } from '../../lib/gallery-display';
 
 export async function getStaticPaths() {
   const galleries = await getCollection('gallery');
@@ -23,10 +23,7 @@ interface Props {
 
 const { entry } = Astro.props;
 const gallery = entry.data;
-const kitCovers = new Set(gallery.kits.flatMap(kit => kit.images[0] ? [galleryImageKey(kit.images[0])] : []));
-const seriesImages = gallery.kits.length > 1
-  ? gallery.images.filter(image => !kitCovers.has(galleryImageKey(image)))
-  : gallery.images;
+const seriesImages = gallery.images;
 const seriesHref = `/gallery/${gallery.slug}/`;
 const detailFields = buildSeriesFields(gallery, galleryDisplay.seriesDetail);
 ---

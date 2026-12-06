@@ -51,9 +51,6 @@
   border-color: transparent;
 }
 .kl-media > img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.kl-media[data-media-kind="photo"] > img { object-fit: cover; }
-.kl-media[data-gallery-profile="keycap"][data-media-kind="photo"] > img,
-.kl-media[data-gallery-profile="keyboard"][data-media-kind="photo"]:not([data-preframed]) > img { object-fit: contain; }
 .kl-media[data-media-kind="icon"] > img {
   width: var(--k-icon-occupancy-x); height: var(--k-icon-occupancy-y); object-fit: contain; filter: var(--k-silhouette, brightness(0));
 }

@@ -318,7 +318,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-4d18cd56a811-source-gallery-0-3cbcd247b54c-gallery-4x3-23e4efa7fd49-640.webp",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-4d18cd56a811-source-gallery-0-3cbcd247b54c-gallery-4x3-4a91bf04def1-640.webp",
               "width": 640,
               "height": 480
             }
@@ -598,7 +598,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-0-04dfaaad9e02-gallery-4x3-23e4efa7fd49-640.webp",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-0-04dfaaad9e02-gallery-4x3-4a91bf04def1-640.webp",
               "width": 640,
               "height": 480
             }
@@ -1225,7 +1225,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-79eeea3e9207-source-gallery-0-24fe57dee319-gallery-4x3-23e4efa7fd49-640.webp",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-79eeea3e9207-source-gallery-0-24fe57dee319-gallery-4x3-4a91bf04def1-640.webp",
               "width": 640,
               "height": 480
             }
@@ -2437,7 +2437,7 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-947f13a6b435-source-gallery-0-0a728faf9b3a-gallery-4x3-23e4efa7fd49-640.webp",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-947f13a6b435-source-gallery-0-0a728faf9b3a-gallery-4x3-4a91bf04def1-640.webp",
               "width": 640,
               "height": 480
             }
@@ -3056,9 +3056,12 @@
     {
       "label": "Factory Unlubed Stock",
       "spring": {
-        "resolution": "unknown",
-        "name": null,
-        "status": null
+        "resolution": "selected",
+        "name": "MX2A Black Unlubed Factory Spring",
+        "status": null,
+        "specifications": {
+          "actuation_force": "61.2g"
+        }
       },
       "isStock": true,
       "isFactoryConfiguration": true,
@@ -3102,7 +3105,22 @@
           ]
         }
       ],
-      "components": [],
+      "components": [
+        {
+          "role": "spring",
+          "kind": "spring",
+          "name": "MX2A Black Unlubed Factory Spring",
+          "manufacturer": null,
+          "series": null,
+          "force": null,
+          "specifications": [
+            {
+              "label": "Actuation",
+              "value": "61.2g"
+            }
+          ]
+        }
+      ],
       "coverImageIndex": 0
     },
     {
@@ -3987,7 +4005,7 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx2a-black/0874480dd67f533b-4d18cd56a811-source-gallery-0-3cbcd247b54c-gallery-4x3-23e4efa7fd49-640.webp",
+          "src": "/media/switches/mx2a-black/0874480dd67f533b-4d18cd56a811-source-gallery-0-3cbcd247b54c-gallery-4x3-4a91bf04def1-640.webp",
           "width": 640,
           "height": 480
         }
@@ -4061,7 +4079,7 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-0-04dfaaad9e02-gallery-4x3-23e4efa7fd49-640.webp",
+          "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-0-04dfaaad9e02-gallery-4x3-4a91bf04def1-640.webp",
           "width": 640,
           "height": 480
         }
@@ -4112,7 +4130,7 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx2a-black/0874480dd67f533b-79eeea3e9207-source-gallery-0-24fe57dee319-gallery-4x3-23e4efa7fd49-640.webp",
+          "src": "/media/switches/mx2a-black/0874480dd67f533b-79eeea3e9207-source-gallery-0-24fe57dee319-gallery-4x3-4a91bf04def1-640.webp",
           "width": 640,
           "height": 480
         }
@@ -4209,7 +4227,7 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/switches/mx2a-black/0874480dd67f533b-947f13a6b435-source-gallery-0-0a728faf9b3a-gallery-4x3-23e4efa7fd49-640.webp",
+          "src": "/media/switches/mx2a-black/0874480dd67f533b-947f13a6b435-source-gallery-0-0a728faf9b3a-gallery-4x3-4a91bf04def1-640.webp",
           "width": 640,
           "height": 480
         }

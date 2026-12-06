@@ -34,6 +34,7 @@ const allGroups = recordsGroupedByField(allRecords, 'profile', profileGroup.orde
   return { ...group, label: group.label ?? 'Unspecified' };
 });
 const keycapViews = [
+  { id: 'all', label: 'All', count: allRecords.length, groups: allGroups },
   ...keycapArchiveViews(manifest).map(({ view, query, id, label }) => {
     const groupRule = query.group;
     if (query.entityKind !== 'keycap_series' || (groupRule && (
@@ -43,9 +44,12 @@ const keycapViews = [
     }
     const records = recordsForCollectionView(entries, manifest, view.id);
     const groupField = groupRule?.field;
-    const groups = groupField
+    let groups = groupField
       ? recordsGroupedByField(records, groupField, groupRule?.order ?? [], groupRule?.direction)
       : [{ label: null, records }];
+    if (groupField === 'colors[]') {
+      groups = [{ label: null, records: [...new Set(groups.flatMap(group => group.records))] }];
+    }
     return {
       id,
       label,
@@ -54,12 +58,6 @@ const keycapViews = [
       groups,
     };
   }),
-  {
-    id: 'all',
-    label: 'All',
-    count: allRecords.length,
-    groups: allGroups,
-  },
 ];
 ---
 

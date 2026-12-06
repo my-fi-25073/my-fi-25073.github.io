@@ -112,22 +112,15 @@ function iconMarkup(kind) {
  */
 export function galleryImage(image, kind = 'switch') {
   if (!image) return null;
-  const profile = galleryProfile(kind);
-  const original = image.variants?.[0] ?? image;
-  const wideKeyboard = profile === 'keyboard' && original.width && original.height
-    && original.width * 9 > original.height * 16;
-  const fullPhoto = (image.presentation ?? image.mode ?? (kind === 'keyboard' ? 'photo' : null)) === 'photo'
-    && (profile === 'keycap' || wideKeyboard);
-  const candidates = fullPhoto ? image.variants : image.galleryVariants;
-  const variants = (candidates ?? image.variants ?? image.galleryVariants ?? []).toSorted((a, b) => a.width - b.width);
+  const variants = (image.galleryVariants ?? image.variants ?? []).toSorted((a, b) => a.width - b.width);
   const first = variants[0];
   let src = image.galleryUrl ?? image.frameUrl ?? first?.src ?? image.url ?? image.thumbnailUrl ?? image.src;
-  if (fullPhoto) src = first?.src ?? (wideKeyboard ? image.galleryUrl : null) ?? image.thumbnailUrl ?? image.url ?? image.src ?? src;
   if (src?.startsWith('/media/')) {
     const url = new URL(src, 'http://keylog.local');
     if (url.searchParams.get('frame') === 'gallery') {
-      if (fullPhoto) url.searchParams.delete('frame');
-      else url.searchParams.set('aspect', galleryAspectRatio(kind));
+      url.searchParams.set('frame', 'gallery');
+      if (!url.searchParams.has('w')) url.searchParams.set('w', '720');
+      url.searchParams.set('aspect', galleryAspectRatio(kind));
       src = url.pathname + url.search + url.hash;
     }
   }
@@ -140,7 +133,7 @@ export function galleryImage(image, kind = 'switch') {
     alt: image.alt ?? '',
     presentation: image.presentation ?? image.mode ?? (kind === 'vendor' ? 'icon' : kind === 'keyboard' ? 'photo' : 'render'),
     eager: image.eager === true,
-    framed: !fullPhoto && (image.framed === true || Boolean(image.galleryUrl || image.galleryVariants?.length)),
+    framed: image.framed === true || Boolean(image.galleryUrl || image.galleryVariants?.length || src?.includes('frame=gallery')),
     preserveColor: image.preserveColor === true,
     brandLabel: image.brandLabel,
     springLabel: image.springLabel,
