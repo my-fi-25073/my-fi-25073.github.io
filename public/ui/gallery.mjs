@@ -2,7 +2,7 @@ import { galleryProfile, galleryAspectRatio } from './gallery-profiles.mjs';
 export { galleryAspectRatio } from './gallery-profiles.mjs';
 /**
  * @typedef {{src:string,width:number,height:number}} ImageVariant
- * @typedef {{src?:string,url?:string,thumbnailUrl?:string,galleryUrl?:string,frameUrl?:string,srcset?:string,sizes?:string,width?:number,height?:number,alt?:string,presentation?:'icon'|'photo'|'render',mode?:'icon'|'photo'|'render',eager?:boolean,framed?:boolean,fillFrame?:boolean,seriesBackground?:string,preserveColor?:boolean,brandLabel?:string,springLabel?:{series:string,force:string},variants?:ImageVariant[],galleryVariants?:ImageVariant[]}} GalleryImage
+ * @typedef {{src?:string,url?:string,thumbnailUrl?:string,galleryUrl?:string,frameUrl?:string,srcset?:string,sizes?:string,width?:number,height?:number,alt?:string,presentation?:'icon'|'photo'|'render',mode?:'icon'|'photo'|'render',eager?:boolean,framed?:boolean,fillFrame?:boolean,extendArtwork?:boolean,preserveColor?:boolean,brandLabel?:string,springLabel?:{series:string,force:string},variants?:ImageVariant[],galleryVariants?:ImageVariant[]}} GalleryImage
  * @typedef {{title:string,href?:string,image?:GalleryImage|null,placeholderLogo?:GalleryImage|null,kind?:string,metadata?:Array<{label?:string,value:unknown}>,attributes?:Record<string,unknown>,headingLevel?:number,previewImage?:GalleryImage|null,actions?:Array<{id:string,label:string}>,linkAttributes?:Record<string,unknown>}} GalleryCard
  */
 const icons = {
@@ -140,22 +140,22 @@ export function galleryImage(image, kind = 'switch') {
   };
 }
 
-// Backgrounds sampled from the original artwork for these reviewed series covers.
-const seriesArtworkBackgrounds = new Map([
-  ['48b65f00a22b', '#f6f6f6'], // Signature Plastics
-  ['58e96f5eaffc', '#f5f5f5'],
-  ['e24346e0b48a', '#f5f5f5'],
-  ['30c949fe9393', '#ffffff'], // KBDfans
-  ['e073080fad33', '#ffffff'], // PFU
-  ['aec04dc6ca7b', '#ffffff'], // Kailh
-  ['522c8e25edfa', '#ffffff'], // Chosfox
-  ['35b95939862c', '#ffffff'], // KLP diagram
-  ['fa65c9d06fe2', '#ffffff'], // CLP diagram
-  ['87cca4665ad1', '#f9c461'], // Cherry Vintage
-  ['cb41e66d0952', '#456656'], // PFF Verdant Retro
-  ['73dd0fbeb7b3', '#e7e5da'], // LCK Retro
-  ['5e31feedfdc7', '#ab1f33'], // NuPhy Coast
-  ['8ce065b18235', '#c1bdb7'], // MBK Engage
+// Keep these reviewed series covers whole and extend their edges into the frame.
+const wholeSeriesArtwork = new Set([
+  '48b65f00a22b', // Signature Plastics
+  '58e96f5eaffc',
+  'e24346e0b48a',
+  '30c949fe9393', // KBDfans
+  'e073080fad33', // PFU
+  'aec04dc6ca7b', // Kailh
+  '522c8e25edfa', // Chosfox
+  '35b95939862c', // KLP diagram
+  'fa65c9d06fe2', // CLP diagram
+  '87cca4665ad1', // Cherry Vintage
+  'cb41e66d0952', // PFF Verdant Retro
+  '73dd0fbeb7b3', // LCK Retro
+  '5e31feedfdc7', // NuPhy Coast
+  '8ce065b18235', // MBK Engage
 ]);
 
 /** Apply the series-list crop to the primary photo only. */
@@ -165,8 +165,7 @@ export function keycapSeriesCover(image, manufacturer, sleeveStatus) {
   }
   const original = galleryImage({ ...image, galleryUrl: undefined, frameUrl: undefined, galleryVariants: undefined }, 'keycap');
   const digest = original.src?.match(/(?:\/media\/|-)([a-f0-9]{12})(?:[a-f0-9]{52}\?|-[0-9]+\.)/u)?.[1];
-  const seriesBackground = seriesArtworkBackgrounds.get(digest);
-  if (seriesBackground) return { ...original, seriesBackground };
+  if (wholeSeriesArtwork.has(digest)) return { ...original, extendArtwork: true };
   return { ...original, fillFrame: true };
 }
 
@@ -195,9 +194,10 @@ export function renderGalleryMedia(image, kind = 'switch', placeholderLogo = nul
   const value = galleryImage(image, kind);
   const src = safeUrl(value?.src);
   const mode = src && ['icon', 'photo', 'render'].includes(value.presentation) ? value.presentation : 'icon';
-  const fit = image?.seriesBackground && /^#[0-9a-f]{6}$/iu.test(image.seriesBackground)
-    ? ` data-fit="artwork" style="background-color:${image.seriesBackground}"`
+  const fit = image?.extendArtwork
+    ? ' data-fit="artwork"'
     : image?.fillFrame ? ' data-fit="cover"' : '';
+  const edgeCanvas = image?.extendArtwork ? '<canvas class="kl-artwork-edges" width="600" height="500" aria-hidden="true"></canvas>' : '';
   const imageHtml = src ? `<img${fit} src="${escapeHtml(src)}"${value.srcset ? ` srcset="${escapeHtml(value.srcset)}" sizes="${escapeHtml(value.sizes)}"` : ''}${value.width ? ` width="${Number(value.width)}"` : ''}${value.height ? ` height="${Number(value.height)}"` : ''} alt="${escapeHtml(value.alt)}" loading="${value.eager ? 'eager' : 'lazy'}" decoding="async">` : '';
   const logo = !src && iconKind(kind) !== 'switch' && placeholderLogo
     ? galleryImage({ ...placeholderLogo, galleryUrl: undefined, galleryVariants: undefined }, 'vendor') : null;
@@ -208,7 +208,7 @@ export function renderGalleryMedia(image, kind = 'switch', placeholderLogo = nul
   const label = src && value.springLabel
     ? `<div class="kl-spring-label"><span class="kl-spring-series">${escapeHtml(value.springLabel.series).replace(/ (\d+)$/u, '\u00a0$1')}</span><strong class="kl-spring-force">${forceLabel}</strong></div>`
     : src && value.brandLabel ? `<span class="kl-brand-label">${escapeHtml(value.brandLabel)}</span>` : '';
-  return `<div class="kl-media" data-gallery-profile="${galleryProfile(kind)}" data-gallery-kind="${iconKind(kind)}" data-gallery-aspect="${aspect}" data-media-kind="${mode}"${value?.framed ? ' data-preframed="true"' : ''}${value?.preserveColor ? ' data-preserve-color="true"' : ''}${value?.springLabel ? ' data-spring-label="true"' : ''}${label ? ' data-brand-label="true"' : ''}${src ? '' : ' data-placeholder="true"'} data-placeholder-kind="${iconKind(kind)}">${imageHtml}${src ? label : iconMarkup(kind) + logoHtml}</div>`;
+  return `<div class="kl-media" data-gallery-profile="${galleryProfile(kind)}" data-gallery-kind="${iconKind(kind)}" data-gallery-aspect="${aspect}" data-media-kind="${mode}"${value?.framed ? ' data-preframed="true"' : ''}${value?.preserveColor ? ' data-preserve-color="true"' : ''}${value?.springLabel ? ' data-spring-label="true"' : ''}${label ? ' data-brand-label="true"' : ''}${src ? '' : ' data-placeholder="true"'} data-placeholder-kind="${iconKind(kind)}">${edgeCanvas}${imageHtml}${src ? label : iconMarkup(kind) + logoHtml}</div>`;
 }
 
 /** One card structure for Astro output and the editable Studio gallery.
@@ -238,6 +238,25 @@ export function bindGalleryInteractions(root) {
   const scopes = () => root.querySelectorAll('.kl-gallery').forEach((list) => list.parentElement.classList.add('kl-gallery-scope'));
   scopes();
   new MutationObserver(scopes).observe(root, { childList: true, subtree: true });
+  function extendArtwork(image) {
+    if (!(image instanceof HTMLImageElement) || image.dataset.fit !== 'artwork') return;
+    const canvas = image.previousElementSibling;
+    if (!(canvas instanceof HTMLCanvasElement) || !image.naturalWidth) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    const w = image.naturalWidth, h = image.naturalHeight;
+    const cw = canvas.width, ch = canvas.height;
+    // Draw the outermost row or column behind the contained photo; it covers the middle.
+    if (w * ch >= h * cw) {
+      ctx.drawImage(image, 0, 0, w, 1, 0, 0, cw, ch / 2);
+      ctx.drawImage(image, 0, h - 1, w, 1, 0, ch / 2, cw, ch / 2);
+    } else {
+      ctx.drawImage(image, 0, 0, 1, h, 0, 0, cw / 2, ch);
+      ctx.drawImage(image, w - 1, 0, 1, h, cw / 2, 0, cw / 2, ch);
+    }
+  }
+  root.addEventListener('load', event => extendArtwork(event.target), true);
+  root.querySelectorAll('img[data-fit="artwork"]').forEach(extendArtwork);
   const cardFrom = (target) => target instanceof Element ? target.closest('.kl-card') : null;
   function loadPreview(card) {
     const template = card.querySelector('template[data-gallery-preview]');
