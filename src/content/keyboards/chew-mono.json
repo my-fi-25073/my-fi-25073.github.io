@@ -52,26 +52,16 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/chew-mono/5b19fb5f50e2761d-source-gallery-0-4259b984b0ec-gallery-16x9-4a91bf04def1-640.webp",
-          "width": 640,
-          "height": 360
+          "src": "/media/keyboards/chew-mono/5b19fb5f50e2761d-source-gallery-0-4259b984b0ec-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/chew-mono/5b19fb5f50e2761d-source-gallery-0-4259b984b0ec-640.avif",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/keyboards/chew-mono/5b19fb5f50e2761d-source-gallery-0-4259b984b0ec-1280.avif",
-          "width": 1280,
-          "height": 960
-        },
-        {
-          "src": "/media/keyboards/chew-mono/5b19fb5f50e2761d-source-gallery-0-4259b984b0ec-2400.avif",
-          "width": 2400,
-          "height": 1800
+          "src": "/media/keyboards/chew-mono/5b19fb5f50e2761d-source-gallery-0-4259b984b0ec-6x5-extended-v3-native.webp",
+          "width": 4032,
+          "height": 3360
         }
       ]
     }

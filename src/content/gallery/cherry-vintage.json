@@ -125,29 +125,19 @@
   "images": [
     {
       "alt": "Cherry Vintage Images 1",
-      "presentation": "render",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/cherry-vintage/series-0e16d9704ac6102d-source-gallery-0-87cca4665ad1-gallery-6x5-5332ac4ca83a-640.webp",
-          "width": 640,
-          "height": 533
+          "src": "/media/cherry-vintage/series-0e16d9704ac6102d-source-gallery-0-87cca4665ad1-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/cherry-vintage/series-0e16d9704ac6102d-source-gallery-0-87cca4665ad1-640.avif",
-          "width": 640,
-          "height": 357
-        },
-        {
-          "src": "/media/cherry-vintage/series-0e16d9704ac6102d-source-gallery-0-87cca4665ad1-1280.avif",
-          "width": 1280,
-          "height": 715
-        },
-        {
-          "src": "/media/cherry-vintage/series-0e16d9704ac6102d-source-gallery-0-87cca4665ad1-2400.avif",
+          "src": "/media/cherry-vintage/series-0e16d9704ac6102d-source-gallery-0-87cca4665ad1-6x5-extended-v3-native.webp",
           "width": 1734,
-          "height": 968
+          "height": 1445
         }
       ]
     }

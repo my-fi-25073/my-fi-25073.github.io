@@ -55,26 +55,16 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/castor-handerbeit/e5c163df8c6aad56-source-gallery-0-d649b8802a6d-gallery-16x9-4a91bf04def1-640.webp",
-          "width": 640,
-          "height": 360
+          "src": "/media/keyboards/castor-handerbeit/e5c163df8c6aad56-source-gallery-0-d649b8802a6d-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/castor-handerbeit/e5c163df8c6aad56-source-gallery-0-d649b8802a6d-640.avif",
-          "width": 640,
-          "height": 349
-        },
-        {
-          "src": "/media/keyboards/castor-handerbeit/e5c163df8c6aad56-source-gallery-0-d649b8802a6d-1280.avif",
-          "width": 1280,
-          "height": 697
-        },
-        {
-          "src": "/media/keyboards/castor-handerbeit/e5c163df8c6aad56-source-gallery-0-d649b8802a6d-2400.avif",
-          "width": 1388,
-          "height": 756
+          "src": "/media/keyboards/castor-handerbeit/e5c163df8c6aad56-source-gallery-0-d649b8802a6d-6x5-extended-v3-native.webp",
+          "width": 1392,
+          "height": 1160
         }
       ]
     }

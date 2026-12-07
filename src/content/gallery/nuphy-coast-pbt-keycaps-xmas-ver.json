@@ -99,24 +99,19 @@
   "images": [
     {
       "alt": "NuPhy COAST PBT Keycaps (Xmas Ver.) Images 1",
-      "presentation": "render",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/nuphy-coast-pbt-keycaps-xmas-ver/series-b24bbe9ab3461893-gallery-0-5e31feedfdc7-gallery-6x5-5332ac4ca83a-640.webp",
-          "width": 640,
-          "height": 533
+          "src": "/media/nuphy-coast-pbt-keycaps-xmas-ver/series-b24bbe9ab3461893-gallery-0-5e31feedfdc7-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/nuphy-coast-pbt-keycaps-xmas-ver/series-b24bbe9ab3461893-gallery-0-5e31feedfdc7-640.avif",
-          "width": 640,
-          "height": 376
-        },
-        {
-          "src": "/media/nuphy-coast-pbt-keycaps-xmas-ver/series-b24bbe9ab3461893-gallery-0-5e31feedfdc7-1280.avif",
-          "width": 669,
-          "height": 393
+          "src": "/media/nuphy-coast-pbt-keycaps-xmas-ver/series-b24bbe9ab3461893-gallery-0-5e31feedfdc7-6x5-extended-v3-native.webp",
+          "width": 672,
+          "height": 560
         }
       ]
     }

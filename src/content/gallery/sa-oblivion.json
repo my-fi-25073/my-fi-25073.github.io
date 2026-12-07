@@ -243,29 +243,19 @@
   "images": [
     {
       "alt": "SA Oblivion Images 1",
-      "presentation": "render",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/sa-oblivion/series-8387e146e2cbcc67-source-gallery-0-48b65f00a22b-gallery-6x5-5332ac4ca83a-640.webp",
-          "width": 640,
-          "height": 533
+          "src": "/media/sa-oblivion/series-8387e146e2cbcc67-source-gallery-0-48b65f00a22b-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/sa-oblivion/series-8387e146e2cbcc67-source-gallery-0-48b65f00a22b-640.avif",
-          "width": 640,
-          "height": 388
-        },
-        {
-          "src": "/media/sa-oblivion/series-8387e146e2cbcc67-source-gallery-0-48b65f00a22b-1280.avif",
-          "width": 1280,
-          "height": 776
-        },
-        {
-          "src": "/media/sa-oblivion/series-8387e146e2cbcc67-source-gallery-0-48b65f00a22b-2400.avif",
-          "width": 2048,
-          "height": 1242
+          "src": "/media/sa-oblivion/series-8387e146e2cbcc67-source-gallery-0-48b65f00a22b-6x5-extended-v3-native.webp",
+          "width": 2052,
+          "height": 1710
         }
       ]
     }

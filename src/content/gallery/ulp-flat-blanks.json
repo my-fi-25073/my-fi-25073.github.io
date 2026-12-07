@@ -58,20 +58,19 @@
   "images": [
     {
       "alt": "ULP Flat Blanks Images 1",
-      "preserveColor": true,
-      "presentation": "icon",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/ulp-flat-blanks/series-50036603c97045b7-source-gallery-0-aec04dc6ca7b-gallery-6x5-024499697cc7-640.webp",
-          "width": 640,
-          "height": 533
+          "src": "/media/ulp-flat-blanks/series-50036603c97045b7-source-gallery-0-aec04dc6ca7b-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/ulp-flat-blanks/series-50036603c97045b7-source-gallery-0-aec04dc6ca7b-640.avif",
-          "width": 512,
-          "height": 327
+          "src": "/media/ulp-flat-blanks/series-50036603c97045b7-source-gallery-0-aec04dc6ca7b-6x5-extended-v3-native.webp",
+          "width": 516,
+          "height": 430
         }
       ]
     },

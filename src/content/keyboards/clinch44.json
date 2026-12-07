@@ -57,26 +57,16 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/clinch44/505381a552779960-gallery-0-1aeac1e84b69-gallery-16x9-4a91bf04def1-640.webp",
-          "width": 640,
-          "height": 360
+          "src": "/media/keyboards/clinch44/505381a552779960-gallery-0-1aeac1e84b69-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/clinch44/505381a552779960-gallery-0-1aeac1e84b69-640.avif",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/keyboards/clinch44/505381a552779960-gallery-0-1aeac1e84b69-1280.avif",
-          "width": 1280,
-          "height": 960
-        },
-        {
-          "src": "/media/keyboards/clinch44/505381a552779960-gallery-0-1aeac1e84b69-2400.avif",
-          "width": 2400,
-          "height": 1800
+          "src": "/media/keyboards/clinch44/505381a552779960-gallery-0-1aeac1e84b69-6x5-extended-v3-native.webp",
+          "width": 3978,
+          "height": 3315
         }
       ]
     }

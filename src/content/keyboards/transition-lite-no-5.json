@@ -80,26 +80,16 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/transition-lite-no-5/d52ecd6ff8033c8c-source-gallery-0-b5c31bc4d20c-gallery-16x9-4a91bf04def1-640.webp",
-          "width": 640,
-          "height": 360
+          "src": "/media/keyboards/transition-lite-no-5/d52ecd6ff8033c8c-source-gallery-0-b5c31bc4d20c-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/transition-lite-no-5/d52ecd6ff8033c8c-source-gallery-0-b5c31bc4d20c-640.avif",
-          "width": 640,
-          "height": 457
-        },
-        {
-          "src": "/media/keyboards/transition-lite-no-5/d52ecd6ff8033c8c-source-gallery-0-b5c31bc4d20c-1280.avif",
-          "width": 1280,
-          "height": 915
-        },
-        {
-          "src": "/media/keyboards/transition-lite-no-5/d52ecd6ff8033c8c-source-gallery-0-b5c31bc4d20c-2400.avif",
-          "width": 2400,
-          "height": 1716
+          "src": "/media/keyboards/transition-lite-no-5/d52ecd6ff8033c8c-source-gallery-0-b5c31bc4d20c-6x5-extended-v3-native.webp",
+          "width": 3450,
+          "height": 2875
         }
       ]
     }

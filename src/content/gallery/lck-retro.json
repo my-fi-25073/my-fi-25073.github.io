@@ -86,24 +86,19 @@
   "images": [
     {
       "alt": "LCK Retro Images 1",
-      "presentation": "render",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/lck-retro/series-78e38c3c8893455d-source-gallery-0-73dd0fbeb7b3-gallery-6x5-5332ac4ca83a-640.webp",
-          "width": 640,
-          "height": 533
+          "src": "/media/lck-retro/series-78e38c3c8893455d-source-gallery-0-73dd0fbeb7b3-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/lck-retro/series-78e38c3c8893455d-source-gallery-0-73dd0fbeb7b3-640.avif",
-          "width": 640,
-          "height": 379
-        },
-        {
-          "src": "/media/lck-retro/series-78e38c3c8893455d-source-gallery-0-73dd0fbeb7b3-1280.avif",
-          "width": 994,
-          "height": 588
+          "src": "/media/lck-retro/series-78e38c3c8893455d-source-gallery-0-73dd0fbeb7b3-6x5-extended-v3-native.webp",
+          "width": 996,
+          "height": 830
         }
       ]
     }

@@ -267,26 +267,16 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/pff-verdant-retro/series-c476224456e83435-gallery-0-cb41e66d0952-gallery-6x5-0cd72109a97f-640.webp",
-          "width": 640,
-          "height": 533
+          "src": "/media/pff-verdant-retro/series-c476224456e83435-gallery-0-cb41e66d0952-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/pff-verdant-retro/series-c476224456e83435-gallery-0-cb41e66d0952-640.avif",
-          "width": 640,
-          "height": 853
-        },
-        {
-          "src": "/media/pff-verdant-retro/series-c476224456e83435-gallery-0-cb41e66d0952-1280.avif",
-          "width": 1280,
-          "height": 1707
-        },
-        {
-          "src": "/media/pff-verdant-retro/series-c476224456e83435-gallery-0-cb41e66d0952-2400.avif",
-          "width": 2400,
-          "height": 3200
+          "src": "/media/pff-verdant-retro/series-c476224456e83435-gallery-0-cb41e66d0952-6x5-extended-v3-native.webp",
+          "width": 4842,
+          "height": 4035
         }
       ]
     }

@@ -55,9 +55,6 @@
   width: var(--k-icon-occupancy-x); height: var(--k-icon-occupancy-y); object-fit: contain; filter: var(--k-silhouette, brightness(0));
 }
 .kl-media[data-media-kind="icon"][data-preframed="true"] > img { width: 100%; height: 100%; }
-.kl-artwork-edges, .kl-media > img[data-fit="artwork"] { grid-area: 1 / 1; }
-.kl-artwork-edges { width: 100%; height: 100%; pointer-events: none; }
-.kl-media > img[data-fit="artwork"] { width: 100%; height: 100%; object-fit: contain; filter: none; }
 .kl-media > img[data-fit="cover"] { width: 100%; height: 100%; object-fit: cover; }
 .kl-media[data-preserve-color="true"] > img { filter: none; }
 .kl-media[data-placeholder="true"] { display: flex; flex-direction: column; justify-content: center; gap: 3%; background: var(--k-surface); }

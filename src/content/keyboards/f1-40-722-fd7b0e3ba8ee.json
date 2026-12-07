@@ -67,26 +67,16 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/f1-40-722-fd7b0e3ba8ee/fd7b0e3ba8eed3b7-source-gallery-0-b905d15a0a15-gallery-16x9-4a91bf04def1-640.webp",
-          "width": 640,
-          "height": 360
+          "src": "/media/keyboards/f1-40-722-fd7b0e3ba8ee/fd7b0e3ba8eed3b7-source-gallery-0-b905d15a0a15-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/f1-40-722-fd7b0e3ba8ee/fd7b0e3ba8eed3b7-source-gallery-0-b905d15a0a15-640.avif",
-          "width": 640,
-          "height": 385
-        },
-        {
-          "src": "/media/keyboards/f1-40-722-fd7b0e3ba8ee/fd7b0e3ba8eed3b7-source-gallery-0-b905d15a0a15-1280.avif",
-          "width": 1280,
-          "height": 771
-        },
-        {
-          "src": "/media/keyboards/f1-40-722-fd7b0e3ba8ee/fd7b0e3ba8eed3b7-source-gallery-0-b905d15a0a15-2400.avif",
-          "width": 2400,
-          "height": 1445
+          "src": "/media/keyboards/f1-40-722-fd7b0e3ba8ee/fd7b0e3ba8eed3b7-source-gallery-0-b905d15a0a15-6x5-extended-v3-native.webp",
+          "width": 3864,
+          "height": 3220
         }
       ]
     }

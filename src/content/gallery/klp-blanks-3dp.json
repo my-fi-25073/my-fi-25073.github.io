@@ -149,29 +149,19 @@
   "images": [
     {
       "alt": "KLP Blanks 3DP Images 1",
-      "presentation": "render",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/klp-blanks-3dp/series-e8124e942c75412a-source-gallery-0-35b95939862c-gallery-6x5-5332ac4ca83a-640.webp",
-          "width": 640,
-          "height": 533
+          "src": "/media/klp-blanks-3dp/series-e8124e942c75412a-source-gallery-0-35b95939862c-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/klp-blanks-3dp/series-e8124e942c75412a-source-gallery-0-35b95939862c-640.avif",
-          "width": 640,
-          "height": 437
-        },
-        {
-          "src": "/media/klp-blanks-3dp/series-e8124e942c75412a-source-gallery-0-35b95939862c-1280.avif",
-          "width": 1280,
-          "height": 875
-        },
-        {
-          "src": "/media/klp-blanks-3dp/series-e8124e942c75412a-source-gallery-0-35b95939862c-2400.avif",
-          "width": 1636,
-          "height": 1118
+          "src": "/media/klp-blanks-3dp/series-e8124e942c75412a-source-gallery-0-35b95939862c-6x5-extended-v3-native.webp",
+          "width": 1638,
+          "height": 1365
         }
       ]
     }

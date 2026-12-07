@@ -67,26 +67,16 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-0-c6d80c78f32f-gallery-16x9-4a91bf04def1-640.webp",
-          "width": 640,
-          "height": 360
+          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-0-c6d80c78f32f-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-0-c6d80c78f32f-640.avif",
-          "width": 640,
-          "height": 371
-        },
-        {
-          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-0-c6d80c78f32f-1280.avif",
-          "width": 1280,
-          "height": 742
-        },
-        {
-          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-0-c6d80c78f32f-2400.avif",
-          "width": 1316,
-          "height": 763
+          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-0-c6d80c78f32f-6x5-extended-v3-native.webp",
+          "width": 1320,
+          "height": 1100
         }
       ]
     },
@@ -95,26 +85,16 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-1-0a740c068c87-gallery-16x9-4a91bf04def1-640.webp",
-          "width": 640,
-          "height": 360
+          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-1-0a740c068c87-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-1-0a740c068c87-640.avif",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-1-0a740c068c87-1280.avif",
-          "width": 1280,
-          "height": 960
-        },
-        {
-          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-1-0a740c068c87-2400.avif",
-          "width": 2048,
-          "height": 1536
+          "src": "/media/keyboards/brick40/0b46eb7dbc1226f8-source-gallery-1-0a740c068c87-6x5-extended-v3-native.webp",
+          "width": 2052,
+          "height": 1710
         }
       ]
     }

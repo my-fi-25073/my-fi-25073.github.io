@@ -10,7 +10,7 @@ interface Props {
 }
 const { gallery, groups = [], headingLevel = 2, showProfile = false } = Astro.props;
 const cover = gallery.images[0];
-const assetDigest = (path: string) => /-([a-f0-9]{12})-\d+\.(?:avif|webp)$/u.exec(path)?.[1];
+const assetDigest = (path: string) => /-([a-f0-9]{12})-(?:\d+|6x5-extended-v\d+-(?:native|card))\.(?:avif|webp)$/u.exec(path)?.[1];
 const coverDigest = cover && assetDigest(cover.variants[0].src);
 const kitPhoto = gallery.kits.map((kit) => {
   const photos = kit.images.filter(({ variants }) => variants.length

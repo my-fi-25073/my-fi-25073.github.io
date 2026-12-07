@@ -1,7 +1,8 @@
 // Canonical frame and density profiles, shared by rendering and image processing.
-export const galleryProfiles = Object.freeze({ keycap: '6:5', keyboard: '16:9', product: '4:3' });
+export const galleryProfiles = Object.freeze({ keycap: '6:5', keyboard: '6:5', article: '16:9', product: '4:3' });
 export function galleryProfile(kind = 'switch') {
   if (kind.startsWith('keycap') || kind === 'kit') return 'keycap';
+  if (kind === 'article') return 'article';
   return kind === 'keyboard' ? 'keyboard' : 'product';
 }
 export function galleryAspectRatio(kind = 'switch') { return galleryProfiles[galleryProfile(kind)]; }

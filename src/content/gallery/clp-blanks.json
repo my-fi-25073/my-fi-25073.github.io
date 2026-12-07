@@ -150,29 +150,19 @@
   "images": [
     {
       "alt": "CLP Blanks Images 1",
-      "presentation": "render",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/clp-blanks/series-da51bbac7c00d41c-source-gallery-0-fa65c9d06fe2-gallery-6x5-5332ac4ca83a-640.webp",
-          "width": 640,
-          "height": 533
+          "src": "/media/clp-blanks/series-da51bbac7c00d41c-source-gallery-0-fa65c9d06fe2-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/clp-blanks/series-da51bbac7c00d41c-source-gallery-0-fa65c9d06fe2-640.avif",
-          "width": 640,
-          "height": 418
-        },
-        {
-          "src": "/media/clp-blanks/series-da51bbac7c00d41c-source-gallery-0-fa65c9d06fe2-1280.avif",
-          "width": 1280,
-          "height": 835
-        },
-        {
-          "src": "/media/clp-blanks/series-da51bbac7c00d41c-source-gallery-0-fa65c9d06fe2-2400.avif",
-          "width": 1658,
-          "height": 1082
+          "src": "/media/clp-blanks/series-da51bbac7c00d41c-source-gallery-0-fa65c9d06fe2-6x5-extended-v3-native.webp",
+          "width": 1662,
+          "height": 1385
         }
       ]
     }

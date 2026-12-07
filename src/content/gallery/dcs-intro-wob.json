@@ -114,29 +114,19 @@
   "images": [
     {
       "alt": "DCS Intro WoB Images 1",
-      "presentation": "render",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/dcs-intro-wob/series-4ccf163a2fede74c-source-gallery-0-58e96f5eaffc-gallery-6x5-5332ac4ca83a-640.webp",
-          "width": 640,
-          "height": 533
+          "src": "/media/dcs-intro-wob/series-4ccf163a2fede74c-source-gallery-0-58e96f5eaffc-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/dcs-intro-wob/series-4ccf163a2fede74c-source-gallery-0-58e96f5eaffc-640.avif",
-          "width": 640,
-          "height": 388
-        },
-        {
-          "src": "/media/dcs-intro-wob/series-4ccf163a2fede74c-source-gallery-0-58e96f5eaffc-1280.avif",
-          "width": 1280,
-          "height": 776
-        },
-        {
-          "src": "/media/dcs-intro-wob/series-4ccf163a2fede74c-source-gallery-0-58e96f5eaffc-2400.avif",
-          "width": 2048,
-          "height": 1242
+          "src": "/media/dcs-intro-wob/series-4ccf163a2fede74c-source-gallery-0-58e96f5eaffc-6x5-extended-v3-native.webp",
+          "width": 2052,
+          "height": 1710
         }
       ]
     }

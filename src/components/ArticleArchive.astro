@@ -36,9 +36,9 @@ const years = [...Map.groupBy(posts, ({ date }) => date.slice(0, 4))]
             {posts.map((post) => <Fragment set:html={renderGalleryCard({
               title: post.title,
               href: `/${section}/${post.id}/`,
-              kind: 'keyboard',
+              kind: 'article',
               headingLevel: 2,
-              image: galleryImage(post.cover, 'keyboard'),
+              image: galleryImage(post.cover, 'article'),
               metadata: [{ value: post.date }],
               attributes: {
                 'data-archive-card': true,

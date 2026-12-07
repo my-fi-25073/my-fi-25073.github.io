@@ -428,30 +428,19 @@
   "images": [
     {
       "alt": "KBDFans HHKB Keysets Images 1",
-      "preserveColor": true,
-      "presentation": "icon",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/kbdfans-hhkb-keysets/series-28dc4eb11789675d-source-gallery-0-30c949fe9393-gallery-6x5-a303c41129ae-640.webp",
-          "width": 640,
-          "height": 533
+          "src": "/media/kbdfans-hhkb-keysets/series-28dc4eb11789675d-source-gallery-0-30c949fe9393-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/kbdfans-hhkb-keysets/series-28dc4eb11789675d-source-gallery-0-30c949fe9393-640.avif",
-          "width": 640,
-          "height": 335
-        },
-        {
-          "src": "/media/kbdfans-hhkb-keysets/series-28dc4eb11789675d-source-gallery-0-30c949fe9393-1280.avif",
-          "width": 1280,
-          "height": 670
-        },
-        {
-          "src": "/media/kbdfans-hhkb-keysets/series-28dc4eb11789675d-source-gallery-0-30c949fe9393-2400.avif",
-          "width": 2048,
-          "height": 1072
+          "src": "/media/kbdfans-hhkb-keysets/series-28dc4eb11789675d-source-gallery-0-30c949fe9393-6x5-extended-v3-native.webp",
+          "width": 2052,
+          "height": 1710
         }
       ]
     },

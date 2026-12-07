@@ -86,29 +86,19 @@
   "images": [
     {
       "alt": "MBK Engage light Images 1",
-      "presentation": "render",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/mbk-engage-light/series-40266fecb2f025bc-source-gallery-0-8ce065b18235-gallery-6x5-5332ac4ca83a-640.webp",
-          "width": 640,
-          "height": 533
+          "src": "/media/mbk-engage-light/series-40266fecb2f025bc-source-gallery-0-8ce065b18235-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/mbk-engage-light/series-40266fecb2f025bc-source-gallery-0-8ce065b18235-640.avif",
-          "width": 640,
-          "height": 431
-        },
-        {
-          "src": "/media/mbk-engage-light/series-40266fecb2f025bc-source-gallery-0-8ce065b18235-1280.avif",
-          "width": 1280,
-          "height": 862
-        },
-        {
-          "src": "/media/mbk-engage-light/series-40266fecb2f025bc-source-gallery-0-8ce065b18235-2400.avif",
-          "width": 1600,
-          "height": 1078
+          "src": "/media/mbk-engage-light/series-40266fecb2f025bc-source-gallery-0-8ce065b18235-6x5-extended-v3-native.webp",
+          "width": 1602,
+          "height": 1335
         }
       ]
     }
