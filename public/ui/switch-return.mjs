@@ -24,10 +24,9 @@ if (main) {
     if (!saved || saved.list !== location.pathname || (!saved.restore && !event.persisted &&
         performance.getEntriesByType('navigation')[0]?.type !== 'back_forward')) return;
     const target = [...main.querySelectorAll('a[href]')].find(a => a.pathname === saved.detail);
-    requestAnimationFrame(() => {
-      const pane = scroller();
-      pane.scrollTop = target ? pane.scrollTop + target.getBoundingClientRect().top - saved.offset : saved.scroll;
-    });
+    const pane = scroller();
+    const top = target ? pane.scrollTop + target.getBoundingClientRect().top - saved.offset : saved.scroll;
+    pane.scrollTo({ top, behavior: 'instant' });
     sessionStorage.removeItem(key);
   }
   window.addEventListener('pageshow', restore);
