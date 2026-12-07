@@ -92,3 +92,5 @@
   [data-gallery-role] { --k-gallery-columns: minmax(0, 1fr); }
 }
 .k-tuning-component > :is(h2,h3) { margin: 0 0 var(--k-space-3); font-size: var(--k-type-control); line-height: var(--k-line-body); font-weight: var(--k-weight-strong); }
+
+.kl-media > img.kl-tuning-inset { position: absolute; top: 5%; left: 4%; width: 34%; height: auto; aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: 28% 87%; border: 2px solid var(--k-panel); pointer-events: none; }

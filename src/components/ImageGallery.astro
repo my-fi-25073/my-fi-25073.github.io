@@ -14,6 +14,7 @@ const { images, label, compact = false, kind = 'switch' } = Astro.props;
   <div class:list={['image-gallery', 'kl-gallery', { 'is-compact': compact }]} data-gallery-role="media" role="group" aria-label={label} data-image-gallery>
     {images.map((item, index) => {
       const full = item.variants.toSorted((a, b) => b.width - a.width)[0];
+      const sourceDigest = full.src.match(/-([a-f0-9]{12})-\d+\.(?:webp|avif)$/u)?.[1];
       const eager = !compact && index === 0;
       const media = {
         ...item,
@@ -21,7 +22,7 @@ const { images, label, compact = false, kind = 'switch' } = Astro.props;
         eager,
       };
       return (
-        <figure class:list={{ 'is-featured': index === 0 }}>
+        <figure data-layout-key={sourceDigest && 'photo-' + sourceDigest} class:list={{ 'is-featured': index === 0 }}>
           <button class="image-gallery-button" data-ui="media" type="button" data-lightbox-open
             data-full={full.src} data-alt={item.alt} data-caption={item.caption ?? ''}
             aria-label={`${label} — image ${index + 1}`}

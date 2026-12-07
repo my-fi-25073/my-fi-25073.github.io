@@ -4,5 +4,6 @@ interface Props { name: string; }
 const { name } = Astro.props;
 const file = footprintBindings[name as keyof typeof footprintBindings];
 ---
-{file ? <iframe class="k-footprint-frame" title={`${name} Footprint 3D`} src={`/footprints/view.html?footprint=${encodeURIComponent(file)}`} loading="lazy"></iframe> : <span>{name}</span>}
+<span>{name}</span>
+{file && <iframe class="k-footprint-frame" title={`${name} Footprint 3D`} src={`/footprints/view.html?footprint=${encodeURIComponent(file)}`} loading="lazy"></iframe>}
 <link rel="stylesheet" href="/ui/footprint.css" />

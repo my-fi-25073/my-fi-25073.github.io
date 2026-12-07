@@ -131,7 +131,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -174,7 +174,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -207,7 +207,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -258,7 +258,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -443,7 +443,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -486,7 +486,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -537,7 +537,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -626,70 +626,24 @@
           "presentation": "render",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-1-adffe50b8b7d-gallery-4x3-5332ac4ca83a-640.webp",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-1-5dfcda0b9df0-gallery-4x3-5332ac4ca83a-640.webp",
               "width": 640,
               "height": 480
             }
           ],
           "variants": [
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-1-adffe50b8b7d-640.avif",
-              "width": 640,
-              "height": 595
-            },
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-1-adffe50b8b7d-1280.avif",
-              "width": 1029,
-              "height": 957
-            }
-          ]
-        },
-        {
-          "alt": "MX2A Black Photo 9",
-          "presentation": "render",
-          "galleryVariants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-2-902cc34f827d-gallery-4x3-5332ac4ca83a-640.webp",
-              "width": 640,
-              "height": 480
-            }
-          ],
-          "variants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-2-902cc34f827d-640.avif",
-              "width": 640,
-              "height": 491
-            },
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-2-902cc34f827d-1280.avif",
-              "width": 1159,
-              "height": 889
-            }
-          ]
-        },
-        {
-          "alt": "MX2A Black Photo 10",
-          "presentation": "render",
-          "galleryVariants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-3-5dfcda0b9df0-gallery-4x3-5332ac4ca83a-640.webp",
-              "width": 640,
-              "height": 480
-            }
-          ],
-          "variants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-3-5dfcda0b9df0-640.avif",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-1-5dfcda0b9df0-640.avif",
               "width": 640,
               "height": 529
             },
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-3-5dfcda0b9df0-1280.avif",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-1-5dfcda0b9df0-1280.avif",
               "width": 1280,
               "height": 1057
             },
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-3-5dfcda0b9df0-2400.avif",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-84a694228e1b-source-gallery-1-5dfcda0b9df0-2400.avif",
               "width": 1327,
               "height": 1096
             }
@@ -719,7 +673,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -762,7 +716,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -795,7 +749,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -846,7 +800,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -867,9 +821,7 @@
         }
       ],
       "detailImageIndexes": [
-        0,
-        1,
-        2
+        0
       ],
       "coverImageIndex": 0
     },
@@ -904,7 +856,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 11",
+          "alt": "MX2A Black Photo 9",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -927,74 +879,28 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 12",
+          "alt": "MX2A Black Photo 10",
           "presentation": "render",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-1-adffe50b8b7d-gallery-4x3-5332ac4ca83a-640.webp",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-1-5dfcda0b9df0-gallery-4x3-5332ac4ca83a-640.webp",
               "width": 640,
               "height": 480
             }
           ],
           "variants": [
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-1-adffe50b8b7d-640.avif",
-              "width": 640,
-              "height": 595
-            },
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-1-adffe50b8b7d-1280.avif",
-              "width": 1029,
-              "height": 957
-            }
-          ]
-        },
-        {
-          "alt": "MX2A Black Photo 13",
-          "presentation": "render",
-          "galleryVariants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-2-902cc34f827d-gallery-4x3-5332ac4ca83a-640.webp",
-              "width": 640,
-              "height": 480
-            }
-          ],
-          "variants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-2-902cc34f827d-640.avif",
-              "width": 640,
-              "height": 491
-            },
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-2-902cc34f827d-1280.avif",
-              "width": 1159,
-              "height": 889
-            }
-          ]
-        },
-        {
-          "alt": "MX2A Black Photo 14",
-          "presentation": "render",
-          "galleryVariants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-3-5dfcda0b9df0-gallery-4x3-5332ac4ca83a-640.webp",
-              "width": 640,
-              "height": 480
-            }
-          ],
-          "variants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-3-5dfcda0b9df0-640.avif",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-1-5dfcda0b9df0-640.avif",
               "width": 640,
               "height": 529
             },
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-3-5dfcda0b9df0-1280.avif",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-1-5dfcda0b9df0-1280.avif",
               "width": 1280,
               "height": 1057
             },
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-3-5dfcda0b9df0-2400.avif",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-a7ddd58541d6-source-gallery-1-5dfcda0b9df0-2400.avif",
               "width": 1327,
               "height": 1096
             }
@@ -1028,7 +934,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1099,7 +1005,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "KKL ZM15",
+            "alt": "KKLabs logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1132,7 +1038,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1185,9 +1091,7 @@
         }
       ],
       "detailImageIndexes": [
-        0,
-        1,
-        2
+        0
       ],
       "coverImageIndex": 0
     },
@@ -1221,7 +1125,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 15",
+          "alt": "MX2A Black Photo 11",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -1249,7 +1153,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 16",
+          "alt": "MX2A Black Photo 12",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1272,7 +1176,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 17",
+          "alt": "MX2A Black Photo 13",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1295,7 +1199,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 18",
+          "alt": "MX2A Black Photo 14",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1346,7 +1250,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1389,7 +1293,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Kelowna AF206",
+            "alt": "Kelowna logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1422,7 +1326,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1473,7 +1377,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1530,7 +1434,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 19",
+          "alt": "MX2A Black Photo 15",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1553,74 +1457,28 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 20",
+          "alt": "MX2A Black Photo 16",
           "presentation": "render",
           "galleryVariants": [
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-1-adffe50b8b7d-gallery-4x3-5332ac4ca83a-640.webp",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-1-5dfcda0b9df0-gallery-4x3-5332ac4ca83a-640.webp",
               "width": 640,
               "height": 480
             }
           ],
           "variants": [
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-1-adffe50b8b7d-640.avif",
-              "width": 640,
-              "height": 595
-            },
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-1-adffe50b8b7d-1280.avif",
-              "width": 1029,
-              "height": 957
-            }
-          ]
-        },
-        {
-          "alt": "MX2A Black Photo 21",
-          "presentation": "render",
-          "galleryVariants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-2-902cc34f827d-gallery-4x3-5332ac4ca83a-640.webp",
-              "width": 640,
-              "height": 480
-            }
-          ],
-          "variants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-2-902cc34f827d-640.avif",
-              "width": 640,
-              "height": 491
-            },
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-2-902cc34f827d-1280.avif",
-              "width": 1159,
-              "height": 889
-            }
-          ]
-        },
-        {
-          "alt": "MX2A Black Photo 22",
-          "presentation": "render",
-          "galleryVariants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-3-5dfcda0b9df0-gallery-4x3-5332ac4ca83a-640.webp",
-              "width": 640,
-              "height": 480
-            }
-          ],
-          "variants": [
-            {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-3-5dfcda0b9df0-640.avif",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-1-5dfcda0b9df0-640.avif",
               "width": 640,
               "height": 529
             },
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-3-5dfcda0b9df0-1280.avif",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-1-5dfcda0b9df0-1280.avif",
               "width": 1280,
               "height": 1057
             },
             {
-              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-3-5dfcda0b9df0-2400.avif",
+              "src": "/media/switches/mx2a-black/0874480dd67f533b-cb137eb3feb2-source-gallery-1-5dfcda0b9df0-2400.avif",
               "width": 1327,
               "height": 1096
             }
@@ -1650,7 +1508,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1693,7 +1551,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "DRI-KOTE DL-116Y",
+            "alt": "DUBA CHEM logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1726,7 +1584,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1777,7 +1635,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1798,9 +1656,7 @@
         }
       ],
       "detailImageIndexes": [
-        0,
-        1,
-        2
+        0
       ],
       "coverImageIndex": 0
     },
@@ -1835,7 +1691,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 23",
+          "alt": "MX2A Black Photo 17",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1863,7 +1719,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 24",
+          "alt": "MX2A Black Photo 18",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -1913,7 +1769,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1956,7 +1812,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -1989,7 +1845,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2040,7 +1896,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2096,7 +1952,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 25",
+          "alt": "MX2A Black Photo 19",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2119,7 +1975,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 26",
+          "alt": "MX2A Black Photo 20",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2142,7 +1998,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 27",
+          "alt": "MX2A Black Photo 21",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2165,7 +2021,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 28",
+          "alt": "MX2A Black Photo 22",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2220,7 +2076,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2291,7 +2147,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "KKL ZM15",
+            "alt": "KKLabs logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2324,7 +2180,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2375,7 +2231,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2433,7 +2289,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 29",
+          "alt": "MX2A Black Photo 23",
           "presentation": "photo",
           "galleryVariants": [
             {
@@ -2461,7 +2317,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 30",
+          "alt": "MX2A Black Photo 24",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2484,7 +2340,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 31",
+          "alt": "MX2A Black Photo 25",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2507,7 +2363,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 32",
+          "alt": "MX2A Black Photo 26",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2562,7 +2418,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2605,7 +2461,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Kelowna AF206",
+            "alt": "Kelowna logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2638,7 +2494,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2689,7 +2545,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2747,7 +2603,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 33",
+          "alt": "MX2A Black Photo 27",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2770,7 +2626,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 34",
+          "alt": "MX2A Black Photo 28",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2793,7 +2649,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 35",
+          "alt": "MX2A Black Photo 29",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2816,7 +2672,7 @@
           ]
         },
         {
-          "alt": "MX2A Black Photo 36",
+          "alt": "MX2A Black Photo 30",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -2871,7 +2727,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2942,7 +2798,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "KKL ZM15",
+            "alt": "KKLabs logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -2975,7 +2831,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3026,7 +2882,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3082,7 +2938,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 37",
+          "alt": "MX2A Black Photo 31",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -3149,7 +3005,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 38",
+          "alt": "MX2A Black Photo 32",
           "preserveColor": true,
           "presentation": "icon",
           "galleryVariants": [
@@ -3212,7 +3068,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 39",
+          "alt": "MX2A Black Photo 33",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -3262,7 +3118,7 @@
             }
           ],
           "image": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit Supreme 40g",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3291,7 +3147,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3334,7 +3190,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3367,7 +3223,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3418,7 +3274,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3470,7 +3326,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 40",
+          "alt": "MX2A Black Photo 34",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -3516,7 +3372,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3587,7 +3443,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "KKL ZM15",
+            "alt": "KKLabs logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3620,7 +3476,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3671,7 +3527,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3723,7 +3579,7 @@
       },
       "images": [
         {
-          "alt": "MX2A Black Photo 41",
+          "alt": "MX2A Black Photo 35",
           "presentation": "render",
           "galleryVariants": [
             {
@@ -3769,7 +3625,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Sprit Supreme 12g",
+            "alt": "Sprit logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3840,7 +3696,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "KKL ZM15",
+            "alt": "KKLabs logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3873,7 +3729,7 @@
             }
           ],
           "manufacturerLogo": {
-            "alt": "Krytox GPL 105",
+            "alt": "Krytox logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -3924,7 +3780,7 @@
             ]
           },
           "manufacturerLogo": {
-            "alt": "TX PET Film 0.150mm",
+            "alt": "TX logo",
             "preserveColor": true,
             "presentation": "icon",
             "galleryVariants": [
@@ -4103,7 +3959,7 @@
       ]
     },
     {
-      "alt": "MX2A Black Photo 11",
+      "alt": "MX2A Black Photo 9",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4126,7 +3982,7 @@
       ]
     },
     {
-      "alt": "MX2A Black Photo 15",
+      "alt": "MX2A Black Photo 11",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -4154,7 +4010,7 @@
       ]
     },
     {
-      "alt": "MX2A Black Photo 19",
+      "alt": "MX2A Black Photo 15",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4177,7 +4033,7 @@
       ]
     },
     {
-      "alt": "MX2A Black Photo 24",
+      "alt": "MX2A Black Photo 18",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4200,7 +4056,7 @@
       ]
     },
     {
-      "alt": "MX2A Black Photo 25",
+      "alt": "MX2A Black Photo 19",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4223,7 +4079,7 @@
       ]
     },
     {
-      "alt": "MX2A Black Photo 29",
+      "alt": "MX2A Black Photo 23",
       "presentation": "photo",
       "galleryVariants": [
         {
@@ -4251,7 +4107,7 @@
       ]
     },
     {
-      "alt": "MX2A Black Photo 33",
+      "alt": "MX2A Black Photo 27",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4274,7 +4130,7 @@
       ]
     },
     {
-      "alt": "MX2A Black Photo 38",
+      "alt": "MX2A Black Photo 32",
       "preserveColor": true,
       "presentation": "icon",
       "galleryVariants": [
@@ -4303,7 +4159,7 @@
       ]
     },
     {
-      "alt": "MX2A Black Photo 39",
+      "alt": "MX2A Black Photo 33",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4326,7 +4182,7 @@
       ]
     },
     {
-      "alt": "MX2A Black Photo 40",
+      "alt": "MX2A Black Photo 34",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4349,7 +4205,7 @@
       ]
     },
     {
-      "alt": "MX2A Black Photo 41",
+      "alt": "MX2A Black Photo 35",
       "presentation": "render",
       "galleryVariants": [
         {
@@ -4415,35 +4271,5 @@
     ]
   },
   "coverImageIndex": 4,
-  "coverIsProductImage": true,
-  "specificationImages": [
-    {
-      "alt": "MX2A Black Photo 1",
-      "presentation": "render",
-      "galleryVariants": [
-        {
-          "src": "/media/switches/mx2a-black/0874480dd67f533b-9c988a45e7b3-source-gallery-0-5dfcda0b9df0-gallery-4x3-5332ac4ca83a-640.webp",
-          "width": 640,
-          "height": 480
-        }
-      ],
-      "variants": [
-        {
-          "src": "/media/switches/mx2a-black/0874480dd67f533b-9c988a45e7b3-source-gallery-0-5dfcda0b9df0-640.avif",
-          "width": 640,
-          "height": 529
-        },
-        {
-          "src": "/media/switches/mx2a-black/0874480dd67f533b-9c988a45e7b3-source-gallery-0-5dfcda0b9df0-1280.avif",
-          "width": 1280,
-          "height": 1057
-        },
-        {
-          "src": "/media/switches/mx2a-black/0874480dd67f533b-9c988a45e7b3-source-gallery-0-5dfcda0b9df0-2400.avif",
-          "width": 1327,
-          "height": 1096
-        }
-      ]
-    }
-  ]
+  "coverIsProductImage": true
 }

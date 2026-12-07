@@ -1,5 +1,9 @@
 ---
 import '../styles/global.css';
+import collections from '../data/collections.json';
+const layouts = (collections as {pageElements?: Record<string, Record<string, boolean>>}).pageElements;
+const pageLayout = layouts && layouts[Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',
+  new TextEncoder().encode(Astro.url.pathname))), byte => byte.toString(16).padStart(2, '0')).join('')];
 import TaxonomyNav from '../components/TaxonomyNav.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
 
@@ -37,13 +41,19 @@ const pageTitle = title === 'KEYLOG' ? title : `${title} — KEYLOG`;
         <TaxonomyNav />
       </header>
     </slot>
-    <main id="main">
+    <main id="main" data-page-layout={pageLayout ? JSON.stringify(pageLayout) : undefined}>
       <slot />
     </main>
     <script type="module" is:inline>
       import '/ui/controls.mjs';
+      import '/ui/switch-return.mjs';
       import { bindGalleryInteractions } from '/ui/gallery.mjs';
       bindGalleryInteractions(document);
+      const main = document.querySelector('#main');
+      if (main?.dataset.pageLayout) {
+        const { applyPageLayout } = await import('/ui/page-layout.mjs');
+        await applyPageLayout(main, JSON.parse(main.dataset.pageLayout));
+      }
     </script>
   </body>
 </html>

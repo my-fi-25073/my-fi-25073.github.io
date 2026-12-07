@@ -3,7 +3,7 @@ export { galleryAspectRatio } from './gallery-profiles.mjs';
 /**
  * @typedef {{src:string,width:number,height:number}} ImageVariant
  * @typedef {{src?:string,url?:string,thumbnailUrl?:string,galleryUrl?:string,frameUrl?:string,srcset?:string,sizes?:string,width?:number,height?:number,alt?:string,presentation?:'icon'|'photo'|'render',mode?:'icon'|'photo'|'render',eager?:boolean,framed?:boolean,fillFrame?:boolean,preserveColor?:boolean,brandLabel?:string,springLabel?:{series:string,force:string},variants?:ImageVariant[],galleryVariants?:ImageVariant[]}} GalleryImage
- * @typedef {{title:string,href?:string,image?:GalleryImage|null,placeholderLogo?:GalleryImage|null,kind?:string,metadata?:Array<{label?:string,value:unknown}>,attributes?:Record<string,unknown>,headingLevel?:number,previewImage?:GalleryImage|null,actions?:Array<{id:string,label:string}>,linkAttributes?:Record<string,unknown>}} GalleryCard
+ * @typedef {{title:string,href?:string,image?:GalleryImage|null,placeholderLogo?:GalleryImage|null,kind?:string,metadata?:Array<{label?:string,value:unknown}>,attributes?:Record<string,unknown>,headingLevel?:number,previewImage?:GalleryImage|null,insetImage?:GalleryImage|null,actions?:Array<{id:string,label:string}>,linkAttributes?:Record<string,unknown>}} GalleryCard
  */
 const icons = {
   keycap: '<path d="m7 7 18 0 4 20H3L7 7Zm0 0 3 12h12l3-12M10 19 3 27m19-8 7 8"/>',
@@ -198,8 +198,9 @@ export function renderBrandMark(logo) {
  * @param {GalleryImage|null|undefined} image
  * @param {string} kind
  * @param {GalleryImage|null|undefined} placeholderLogo
+ * @param {GalleryImage|null|undefined} insetImage
  */
-export function renderGalleryMedia(image, kind = 'switch', placeholderLogo = null) {
+export function renderGalleryMedia(image, kind = 'switch', placeholderLogo = null, insetImage = null) {
   const aspect = galleryAspectRatio(kind);
   const value = galleryImage(image, kind);
   const src = safeUrl(value?.src);
@@ -210,18 +211,20 @@ export function renderGalleryMedia(image, kind = 'switch', placeholderLogo = nul
     ? galleryImage({ ...placeholderLogo, galleryUrl: undefined, galleryVariants: undefined }, 'vendor') : null;
   const logoSrc = safeUrl(logo?.src);
   const logoHtml = logoSrc ? `<img class="kl-placeholder-logo" src="${escapeHtml(logoSrc)}" alt="${escapeHtml(logo.alt)}" loading="lazy" decoding="async"${logo.preserveColor ? ' data-preserve-color="true"' : ''}>` : '';
+  const insetSrc = safeUrl(galleryImage(insetImage, kind)?.src);
+  const inset = insetSrc ? `<img class="kl-tuning-inset" src="${escapeHtml(insetSrc)}" alt="Tuning photo" loading="lazy" decoding="async">` : '';
   const forceParts = String(value?.springLabel?.force ?? '').match(/^(\d+(?:\.\d+)?)\s*(.*)$/u);
   const forceLabel = forceParts ? `${escapeHtml(forceParts[1])}<small class="kl-spring-unit">${escapeHtml(forceParts[2])}</small>` : escapeHtml(value?.springLabel?.force);
   const label = src && value.springLabel
     ? `<div class="kl-spring-label"><span class="kl-spring-series">${escapeHtml(value.springLabel.series).replace(/ (\d+)$/u, '\u00a0$1')}</span><strong class="kl-spring-force">${forceLabel}</strong></div>`
     : src && value.brandLabel ? `<span class="kl-brand-label">${escapeHtml(value.brandLabel)}</span>` : '';
-  return `<div class="kl-media" data-gallery-profile="${galleryProfile(kind)}" data-gallery-kind="${iconKind(kind)}" data-gallery-aspect="${aspect}" data-media-kind="${mode}"${value?.framed ? ' data-preframed="true"' : ''}${value?.preserveColor ? ' data-preserve-color="true"' : ''}${value?.springLabel ? ' data-spring-label="true"' : ''}${label ? ' data-brand-label="true"' : ''}${src ? '' : ' data-placeholder="true"'} data-placeholder-kind="${iconKind(kind)}">${imageHtml}${src ? label : iconMarkup(kind) + logoHtml}</div>`;
+  return `<div class="kl-media" data-gallery-profile="${galleryProfile(kind)}" data-gallery-kind="${iconKind(kind)}" data-gallery-aspect="${aspect}" data-media-kind="${mode}"${value?.framed ? ' data-preframed="true"' : ''}${value?.preserveColor ? ' data-preserve-color="true"' : ''}${value?.springLabel ? ' data-spring-label="true"' : ''}${label ? ' data-brand-label="true"' : ''}${src ? '' : ' data-placeholder="true"'} data-placeholder-kind="${iconKind(kind)}">${imageHtml}${src ? label : iconMarkup(kind) + logoHtml}${inset}</div>`;
 }
 
 /** One card structure for Astro output and the editable Studio gallery.
  * @param {GalleryCard} options
  */
-export function renderGalleryCard({ title, href = '', image = null, placeholderLogo = null, kind = 'switch', metadata = [], attributes = {}, headingLevel = 3, previewImage = null, actions = [], linkAttributes = {} }) {
+export function renderGalleryCard({ title, href = '', image = null, placeholderLogo = null, kind = 'switch', metadata = [], attributes = {}, headingLevel = 3, previewImage = null, insetImage = null, actions = [], linkAttributes = {} }) {
   const tag = headingLevel === 2 ? 'h2' : headingLevel === 3 ? 'h3' : 'strong';
   const metadataHtml = metadata.map(({ label, value }) => {
     const values = (Array.isArray(value) ? value : [value]).filter((item) => item != null && String(item).trim());
@@ -230,7 +233,7 @@ export function renderGalleryCard({ title, href = '', image = null, placeholderL
     return `<div${Array.isArray(value) ? ' data-field-layout="stacked"' : ''}>${label ? `<dt>${escapeHtml(label)}</dt>` : ''}${definitions}</div>`;
   }).join('');
   const preview = previewImage ? `<template data-gallery-preview>${renderGalleryMedia(previewImage, kind)}</template>` : '';
-  const body = `${renderGalleryMedia(image, kind, placeholderLogo)}${preview}<div class="kl-card-copy"><${tag} class="kl-card-title">${escapeHtml(title)}</${tag}>${metadataHtml ? `<dl class="kl-card-fields">${metadataHtml}</dl>` : ''}</div>`;
+  const body = `${renderGalleryMedia(image, kind, placeholderLogo, insetImage)}${preview}<div class="kl-card-copy"><${tag} class="kl-card-title">${escapeHtml(title)}</${tag}>${metadataHtml ? `<dl class="kl-card-fields">${metadataHtml}</dl>` : ''}</div>`;
   const destination = safeUrl(href);
   const link = destination ? `<a class="kl-card-link" href="${escapeHtml(destination)}"${attributesHtml(linkAttributes)}>${body}</a>` : `<div class="kl-card-link"${attributesHtml(linkAttributes)}>${body}</div>`;
   const menu = actions.length ? `<details class="kl-card-menu" data-action-menu><summary aria-label="${escapeHtml(title)} actions">⋯</summary><div>${actions.map((action) => `<button type="button" data-gallery-action="${escapeHtml(action.id)}">${escapeHtml(action.label)}</button>`).join('')}</div></details>` : '';

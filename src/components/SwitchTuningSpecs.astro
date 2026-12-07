@@ -8,7 +8,7 @@ interface Props { record: DomainRecord; tuning: SwitchTuning; title: string; inc
 const { record, tuning, title, includeProduct = false } = Astro.props;
 const components = tuning.components ?? [];
 const fields = buildSwitchTuningFields(tuning).filter(field => {
-  if (components.some(c=>c.role==='spring') && ['spring','initial_force','actuation_force','tactile_force','bottom_out_force','final_force','length','spring_stage'].includes(field.key)) return false;
+  if (components.some(c=>c.role==='spring') && ['spring','initial_force','actuation_force','tactile_force','bottom_out_force','final_force','length','spring_stage','spring_type'].includes(field.key)) return false;
   if (components.some(c=>c.role==='stem_lubricant') && field.key==='stemLubrication') return false;
   if (components.some(c=>c.role==='spring_lubricant') && field.key==='springLubrication') return false;
   if (components.some(c=>c.role==='stem_lubricant') && components.some(c=>c.role==='spring_lubricant') && field.key==='lubrication') return false;
@@ -21,16 +21,16 @@ const specificationImages = tuning.isStock || tuning.isFactoryConfiguration
   ? tuning.specificationImages ?? [] : [];
 ---
     <div class="switch-overview">
-      {includeProduct && detailImages.length > 0 && <div class="switch-photos"><ImageGallery images={detailImages} label={title} compact /></div>}
-      <DisplayFields fields={[...(includeProduct ? buildDomainFields(record) : []), ...fields]} variant="detail" textFootprint switchTitle={record.title} />
+      {includeProduct && detailImages.length > 0 && <div class="switch-photos" data-layout-key="tuning-photos"><ImageGallery images={detailImages} label={title} compact /></div>}
+      <DisplayFields fields={[...(includeProduct ? buildDomainFields(record) : []), ...fields]} variant="detail" textFootprint />
     </div>
-    {components.length > 0 && <section class="record-section kl-gallery-scope" aria-label="Components">
+    {components.length > 0 && <section class="record-section kl-gallery-scope" aria-label="Components" data-layout-key="tuning-components">
       <div class="kl-gallery" data-gallery-role="relation">
-        {components.map(component => <section class="k-tuning-component"><h2>{tuningComponentRoleLabels[component.role]}</h2><Fragment set:html={renderTuningComponent(component)} /></section>)}
+        {components.map(component => <section class="k-tuning-component" data-layout-key={`component-${component.role}`}><h2>{tuningComponentRoleLabels[component.role]}</h2><Fragment set:html={renderTuningComponent(component)} /></section>)}
       </div>
     </section>}
 
-    {!includeProduct && detailImages.length > 0 && <div class="switch-photos"><ImageGallery images={detailImages} label={title} compact /></div>}
+    {!includeProduct && detailImages.length > 0 && <div class="switch-photos" data-layout-key="tuning-photos"><ImageGallery images={detailImages} label={title} compact /></div>}
     {specificationImages.length > 0 && <section class="record-section" aria-label="Stock specifications">
       <ImageGallery images={specificationImages} label={`${record.title} Stock specifications`} />
     </section>}

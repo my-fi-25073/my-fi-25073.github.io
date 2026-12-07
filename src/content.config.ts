@@ -158,6 +158,7 @@ const records = defineCollection({
         }),
         images: z.array(galleryImage),
         specificationImages: z.array(galleryImage).optional(),
+        donorImageIndex: z.number().int().nonnegative().optional(),
         detailImageIndexes: z.array(z.number().int().nonnegative()).optional(),
       })),
       specificationImages: z.array(galleryImage).optional(),

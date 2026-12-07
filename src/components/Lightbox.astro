@@ -16,7 +16,7 @@
 <script>
   const dialog = document.querySelector('[data-lightbox]');
   const triggers = [...document.querySelectorAll<HTMLElement>('[data-lightbox-open]')];
-  if (dialog instanceof HTMLDialogElement && triggers.length > 0) {
+  if (dialog instanceof HTMLDialogElement) {
     const image = dialog.querySelector('[data-lightbox-image]');
     const caption = dialog.querySelector('[data-lightbox-caption]');
     const count = dialog.querySelector('[data-lightbox-count]');
@@ -55,11 +55,11 @@
         if (dialog instanceof HTMLDialogElement && !dialog.open) dialog.showModal();
         document.documentElement.classList.add('has-lightbox');
     }
-    triggers.forEach((trigger) => {
-      trigger.addEventListener('click', (event) => {
-        event.preventDefault();
-        openPhoto(trigger);
-      });
+    document.addEventListener('click', event => {
+      const trigger = event.target instanceof Element ? event.target.closest<HTMLElement>('[data-lightbox-open]') : null;
+      if (!trigger) return;
+      event.preventDefault();
+      openPhoto(trigger);
     });
     const requested = new URL(location.href).searchParams.get('photo');
     const initial = requested && triggers.find(trigger => photoKey(trigger) === requested);

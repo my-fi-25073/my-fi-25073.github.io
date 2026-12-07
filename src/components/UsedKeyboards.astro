@@ -2,15 +2,15 @@
 import { getCollection } from 'astro:content';
 import KeyboardCard from './KeyboardCard.astro';
 
-interface Props { componentHrefs: string[]; kind: 'keycap' | 'switch'; }
-const { componentHrefs, kind } = Astro.props;
+interface Props { componentHrefs: string[]; kind: 'keycap' | 'switch'; initiallyHidden?: boolean; }
+const { componentHrefs, kind, initiallyHidden = false } = Astro.props;
 const hrefs = new Set(componentHrefs);
 const keyboards = (await getCollection('keyboards')).filter(({ data }) => {
   const parts = kind === 'keycap' ? data.build.keycaps : data.build.switches;
   return parts.some(part => hrefs.has(part.href));
 }).sort((a, b) => a.data.title.localeCompare(b.data.title));
 ---
-{keyboards.length > 0 && <section class="record-section kl-gallery-scope" aria-label="Used in keyboards">
+{keyboards.length > 0 && <section data-layout-key="used-keyboards" data-layout-default-hidden={initiallyHidden || undefined} hidden={initiallyHidden} class="record-section kl-gallery-scope" aria-label="Used in keyboards">
   <header class="section-heading"><h2>Used in keyboards</h2></header>
   <div class="kl-gallery" data-gallery-role="relation">
     {keyboards.map(({ data }) => <KeyboardCard keyboard={data} headingLevel={3} />)}

@@ -16,9 +16,11 @@ const example = typeof types === 'string' && switchTitle ? switchExampleUrl(type
 ---
 
 {fields.length > 0 && (
-  <dl class:list={['display-fields', `is-${variant}`]}>
+  <dl class:list={['display-fields', `is-${variant}`, {
+    'switch-diagrams': !textFootprint && example && fields.map(field => field.key).join(',') === 'manufacturer,footprintType,switchTypes',
+  }]}>
     {fields.map((field) => (
-      <div class="display-field">
+      <div class="display-field" data-field={field.key}>
         <dt>{field.label}</dt>
         <dd>{field.key === 'footprintType' && variant === 'detail' && !textFootprint ? <FootprintView name={field.value} /> : field.value}</dd>
         {field.key === 'switchTypes' && example && <dd><iframe class="k-switch-action-frame" src={example} title="Switch mechanism example" loading="lazy"></iframe></dd>}

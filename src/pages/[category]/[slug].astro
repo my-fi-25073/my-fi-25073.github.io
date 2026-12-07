@@ -5,7 +5,6 @@ import ImageGallery from '../../components/ImageGallery.astro';
 import Lightbox from '../../components/Lightbox.astro';
 import UsedKeyboards from '../../components/UsedKeyboards.astro';
 import SwitchTuningSpecs from '../../components/SwitchTuningSpecs.astro';
-import FootprintView from '../../components/FootprintView.astro';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import { buildDomainFields } from '../../lib/domain-display';
 import { switchModelFamilies } from '../../lib/switch-models';
@@ -50,7 +49,7 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
 <SiteLayout title={title}>
   <article class="detail shell">
     <header class="detail-header"><h1>{title}</h1></header>
-    {fields.length > 0 && <DisplayFields fields={fields} variant="detail" textFootprint switchTitle={title} />}
+    {fields.length > 0 && <DisplayFields fields={fields} variant="detail" switchTitle={title} />}
     {!family && record.parts.length > 0 && (
       <section aria-label="Franken components">
         <h2>Franken</h2>
@@ -63,13 +62,14 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
     {sections.map(({ product, label, tunings, placeholderLogo }) => tunings.length > 0 && (
       <section class="record-section switch-tunings kl-gallery-scope" aria-label={label}>
         <div class="section-heading"><h2>{label}</h2></div>
-        {tunings.length === 1 ? <>
+        {tunings.length === 1 && !tunings[0].tuning.donorDescription ? <>
           <h3>{tunings[0].label}</h3>
           {tunings[0].tuning.donorDescription && <p>{tunings[0].tuning.donorDescription}</p>}
           <SwitchTuningSpecs record={product} tuning={tunings[0].tuning} title={tunings[0].label} />
         </> : <ul class="kl-gallery" data-gallery-role="archive">
           {tunings.map(({ label, href, tuning }) => <li set:html={renderGalleryCard({
-            title: label, href, kind: 'switch', image: galleryImage(switchCoverImage(tuning), 'switch'),
+            title: label, href, kind: 'switch', image: galleryImage(tuning.donorImageIndex !== undefined ? tuning.images[tuning.donorImageIndex] : switchCoverImage(tuning) ?? tuning.images[0], 'switch'),
+            insetImage: tuning.donorImageIndex !== undefined ? galleryImage(tuning.images.find((_, i) => i !== tuning.donorImageIndex), 'switch') : null,
             metadata: [{ value: tuning.donorDescription }],
             placeholderLogo: galleryImage(placeholderLogo, 'vendor'),
           })} />)}
@@ -78,10 +78,7 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
       </section>
     ))}
     {!family && record.tunings.length === 0 && <div class="switch-photos"><ImageGallery images={record.images} label={title} compact /></div>}
-    <UsedKeyboards kind="switch" componentHrefs={sections.flatMap(section => section.tunings.map(t => t.href))} />
-    {fields.filter(field => field.key === 'footprintType').map(field => (
-      <details class="k-disclosure record-section"><summary>{field.value} footprint</summary><FootprintView name={field.value} /></details>
-    ))}
+    <UsedKeyboards initiallyHidden={family} kind="switch" componentHrefs={sections.flatMap(section => section.tunings.map(t => t.href))} />
   </article>
   <Lightbox />
 </SiteLayout>

@@ -64,6 +64,7 @@ try{
     // Canvas allocation clears the drawing buffer. Resize only in the render
     // callback, so a complete frame is drawn before the browser can paint it.
     renderer.setDrawingBufferSize(w,h,ratio);
+    composer.resize(w,h,ratio);
     const aspect=w/h,span=bounds*1.3;camera.left=-span*aspect;camera.right=span*aspect;camera.top=span;camera.bottom=-span;camera.updateProjectionMatrix();controls.handleResize();
     return true;
   }

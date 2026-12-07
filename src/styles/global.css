@@ -84,6 +84,13 @@ img { display: block; max-width: 100%; }
 }
 .display-fields.is-detail { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 24px; border-block: 1px solid var(--k-rule); }
 .display-fields.is-detail .display-field { padding: 12px 0; }
+@media (min-width: 661px) {
+  .display-fields.is-detail.switch-diagrams { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .switch-diagrams > [data-field="manufacturer"] { grid-area: 1 / 1; }
+  .switch-diagrams > [data-field="switchTypes"] { grid-area: 2 / 1; }
+  .switch-diagrams > [data-field="footprintType"] { grid-area: 2 / 2; }
+  .switch-diagrams .k-footprint-frame { margin-top: var(--k-space-2); }
+}
 .display-fields.is-detail dd { margin-top: 4px; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }
 .kit-gallery-section [id] { scroll-margin-top: 24px; }
 .kit-gallery-section [id]:target { outline: 3px solid var(--k-focus); outline-offset: 3px; }
@@ -185,3 +192,5 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+#main [data-layout-removed], #main [data-layout-default-hidden][hidden] { display: none !important; }
