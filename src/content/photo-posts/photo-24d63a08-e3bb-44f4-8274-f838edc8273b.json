@@ -1,0 +1,147 @@
+{
+  "kind": "photo-post",
+  "section": "photolog",
+  "title": "Ramune Kuro",
+  "publishedAt": "2026-12-02",
+  "body": "",
+  "images": [
+    {
+      "alt": "Ramune Kuro · 1",
+      "variants": [
+        {
+          "src": "/media/photolog/1f89a11b9d08ee1793e8e847ccfbb67073a7e47c442bd2940f9dc6da15493f00.webp",
+          "width": 2400,
+          "height": 1843
+        }
+      ],
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/photolog/ad0037d13b703ba4817d1654401c74bcba726bed6258ba7ea63357118a90de20.webp",
+          "width": 640,
+          "height": 360
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 2",
+      "variants": [
+        {
+          "src": "/media/photolog/e88dbe504b6ec98a10c60e0ad009e0f2ee383c82205924be545aea809d85d4da.webp",
+          "width": 2400,
+          "height": 1871
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 3",
+      "variants": [
+        {
+          "src": "/media/photolog/c46758f3672b9872e43732401fe6944a567eda576d238b017f1201ad48e6bf96.webp",
+          "width": 2400,
+          "height": 1542
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 4",
+      "variants": [
+        {
+          "src": "/media/photolog/38a4fc890dbb3b93b22542a0560e909e1fb1acf4bd8807ea16a96c250b0f84cb.webp",
+          "width": 2400,
+          "height": 2068
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 5",
+      "variants": [
+        {
+          "src": "/media/photolog/91329d62c88b9b2955d5a125e72e9ce14e3da10f6061a7dc429230fe5cda15a7.webp",
+          "width": 1994,
+          "height": 2400
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 6",
+      "variants": [
+        {
+          "src": "/media/photolog/20e02528a975da9de71fa9fb1776101eeff5e3ae50f80e02279547d0197ef59f.webp",
+          "width": 2284,
+          "height": 2400
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 7",
+      "variants": [
+        {
+          "src": "/media/photolog/d321a66be9cb022491f8c9240a679279e4a4fefda9e2a88f8e846d035452cc17.webp",
+          "width": 2400,
+          "height": 1441
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 8",
+      "variants": [
+        {
+          "src": "/media/photolog/a6a18ecb4a0fb20b1b59ebee1c2ccc4c223e480bf88526e03718de44b8d93a77.webp",
+          "width": 2333,
+          "height": 2400
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 9",
+      "variants": [
+        {
+          "src": "/media/photolog/2df5f953ebbe9a1c19e8891b91d93132c3210cba31420901a988155da6e5aea7.webp",
+          "width": 2400,
+          "height": 2278
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 10",
+      "variants": [
+        {
+          "src": "/media/photolog/ebc21d7e04a192d8864e0a76835d9bc72c6db5dace0742a1358cbf2a312f6191.webp",
+          "width": 2400,
+          "height": 1999
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 11",
+      "variants": [
+        {
+          "src": "/media/photolog/86db56ed0656ab5ba068bfb9b26a666b65b202a59abfdd1c48d5d3826069d15c.webp",
+          "width": 2400,
+          "height": 1800
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 12",
+      "variants": [
+        {
+          "src": "/media/photolog/482aefac6cd7cb904fab611704bc40dfb3f9729e3ffd5b6dfb0097452021521c.webp",
+          "width": 2400,
+          "height": 2101
+        }
+      ]
+    },
+    {
+      "alt": "Ramune Kuro · 13",
+      "variants": [
+        {
+          "src": "/media/photolog/7e1ea34528276ee919966cfad278981b066707445e077d18b39b037658aff541.webp",
+          "width": 2349,
+          "height": 2400
+        }
+      ]
+    }
+  ]
+}
