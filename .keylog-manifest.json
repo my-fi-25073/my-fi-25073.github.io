@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "releaseId": "e82b0e7a92740e0080c7afbb24cc822f5deb2ab8f5475898ce189046cef32c80",
+  "releaseId": "f87584fafde3143ca7f77dbd458852004f36494f9ce5940ba111ff5f5f6b9798",
   "files": [
     {
       "path": "content/collections.json",
@@ -1134,13 +1134,13 @@
     },
     {
       "path": "content/records/switches--cherry-mx-black-vintage-wyse.json",
-      "bytes": 4167,
-      "sha256": "10dbfe193ea8d25593daf1e648c4089a8ce585b56cbde9684324adf830617f58"
+      "bytes": 5348,
+      "sha256": "b905fde02ece7e6587ed09de4e2bf8b5905d09c6aa848e8a4faec0b5e4fca67f"
     },
     {
       "path": "content/records/switches--cherry-vintage.json",
-      "bytes": 13819,
-      "sha256": "f49786c3115fc677ae48f6f95bd9e46cae683a1b0f2ccf2967c3d9d09b1121bb"
+      "bytes": 15006,
+      "sha256": "0090075ae5b132062ac5377712d7a89c15d097c94523393338007e978fd4401a"
     },
     {
       "path": "content/records/switches--choc-v1-blue.json",
@@ -1674,8 +1674,8 @@
     },
     {
       "path": "content/records/switches--mx1a-black.json",
-      "bytes": 61082,
-      "sha256": "43bcaff4ab608e15ae9e8e82456f84645a9459b0584291f0b00d2ca0a900d98c"
+      "bytes": 61822,
+      "sha256": "e5e677e7358d623ba73a8463b20b420da2c9ca78fd1153cb53bbb53380159d6d"
     },
     {
       "path": "content/records/switches--mx1a-blue-rgb.json",
@@ -1734,8 +1734,8 @@
     },
     {
       "path": "content/records/switches--mx2a-black.json",
-      "bytes": 140937,
-      "sha256": "78ff57a9dd86d83202fe8327ab39c0b8c16020388a3d3a56474f6ec0bace2779"
+      "bytes": 142851,
+      "sha256": "91d54a80c0715eb1db56d6e874f31ccb934cf026b6b66df2337583aad1fa576c"
     },
     {
       "path": "content/records/switches--mx2a-blossom.json",
