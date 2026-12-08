@@ -23,6 +23,13 @@ export async function loadBuildComponentCoverResolver() {
   for (const pcb of pcbCatalog.items) {
     const cover = pcb.images[0];
     components.set(`/pcbs/${pcb.slug}/`, { cover: cover ? { ...cover, presentation: 'render', preserveColor: true } : undefined });
+    for (const finish of pcb.scene?.finishes ?? []) {
+      const index = (finish as {imageIndex?:number}).imageIndex;
+      const image = index === undefined ? cover : pcb.images[index];
+      components.set(`/pcbs/${pcb.slug}/?${new URLSearchParams({finish:finish.label})}`, {
+        cover: image ? {...image,presentation:'render',preserveColor:true} : undefined,
+      });
+    }
   }
 
   for (const { data: gallery } of galleries) {

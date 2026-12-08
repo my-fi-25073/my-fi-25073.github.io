@@ -7,7 +7,7 @@ import data from '../../data/pcbs.json';
 export function getStaticPaths(){return data.items.map(record=>({params:{slug:record.slug},props:{record}}));}
 const {record}=Astro.props;
 const keyboards = (await getCollection('keyboards')).filter(({data}) =>
-  data.build.pcbs?.some(pcb => pcb.href === `/pcbs/${record.slug}/`));
+  data.build.pcbs?.some(pcb => pcb.href.split('?')[0] === `/pcbs/${record.slug}/`));
 ---
 <SiteLayout title={record.title} description={record.description??undefined}>
   <article class="shell pcb-detail">

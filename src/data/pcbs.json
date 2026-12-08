@@ -95,6 +95,18 @@
           "preserveColor": true,
           "variants": [
             {
+              "src": "/media/pcbs/c8c8417af3560308a41452eb7c468767400b049dfe91a8b6f22f960a45a12a52.webp",
+              "width": 1200,
+              "height": 750
+            }
+          ]
+        },
+        {
+          "alt": "Castor ULP",
+          "presentation": "render",
+          "preserveColor": true,
+          "variants": [
+            {
               "src": "/media/pcbs/96010c9b1343f812a9a449cfc524ff5a1f03444141817d21872ab324a964086c.webp",
               "width": 1200,
               "height": 750
@@ -118,8 +130,8 @@
           "backSilk": "#FFFFFF",
           "copper": "#C0C0C0",
           "substrate": "#ADB393",
-          "leftMask": "#395381",
-          "rightMask": "#B4051D"
+          "leftMask": "#B4051D",
+          "rightMask": "#395381"
         },
         "splitColors": true
       }
@@ -181,6 +193,18 @@
               "height": 750
             }
           ]
+        },
+        {
+          "alt": "MF40-R12AW",
+          "presentation": "render",
+          "preserveColor": true,
+          "variants": [
+            {
+              "src": "/media/pcbs/a9512be30cfc482f17b02f3ef1097ab28ed0926a50a4490437078feffce43fbd.webp",
+              "width": 1200,
+              "height": 750
+            }
+          ]
         }
       ],
       "scene": {
@@ -212,7 +236,8 @@
               "substrate": "#ADB393",
               "frontMask": "#E3AC05",
               "backMask": "#E3AC05"
-            }
+            },
+            "imageIndex": 0
           },
           {
             "label": "빨강",
@@ -223,7 +248,8 @@
               "substrate": "#ADB393",
               "frontMask": "#B4051D",
               "backMask": "#B4051D"
-            }
+            },
+            "imageIndex": 1
           }
         ]
       }

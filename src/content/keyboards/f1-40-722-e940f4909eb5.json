@@ -53,18 +53,60 @@
         "title": "UwU Macro Add On",
         "quantity": null,
         "href": "/gallery/uwu-macro-add-on/"
+      },
+      {
+        "kind": "kit",
+        "title": "Alpha",
+        "quantity": null,
+        "href": "/gallery/black-snail/#alpha-84574456ec94"
+      },
+      {
+        "kind": "kit",
+        "title": "40s",
+        "quantity": null,
+        "href": "/gallery/beige-add-on/#40s-d1e157550666"
+      },
+      {
+        "kind": "kit",
+        "title": "Dimple",
+        "quantity": null,
+        "href": "/gallery/vintage-keys/#dimple"
+      },
+      {
+        "kind": "kit",
+        "title": "UwU ",
+        "quantity": null,
+        "href": "/gallery/uwu-macro-add-on/#uwu"
+      },
+      {
+        "kind": "kit",
+        "title": "Base",
+        "quantity": null,
+        "href": "/gallery/classic-beige-oco/#base"
+      },
+      {
+        "kind": "kit",
+        "title": "2002 ",
+        "quantity": null,
+        "href": "/gallery/beige-add-on/#2002"
+      },
+      {
+        "kind": "kit",
+        "title": "Base",
+        "quantity": null,
+        "href": "/gallery/any-key/#base"
       }
     ],
     "switches": [
       {
-        "title": "MX2A Black 25g",
-        "href": "/switches/mx2a-black/tunings/9c988a45e7b3/"
+        "title": "MX2A Black 35g GLM",
+        "href": "/switches/mx2a-black/tunings/a7ddd58541d6/"
       }
     ],
     "pcbs": [
       {
         "title": "MF40-R12AW",
-        "href": "/pcbs/mf40-r12aw/"
+        "href": "/pcbs/mf40-r12aw/?finish=%EB%B9%A8%EA%B0%95"
       }
     ]
   },

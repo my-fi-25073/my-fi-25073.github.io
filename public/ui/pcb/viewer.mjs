@@ -240,6 +240,13 @@ try{
       const specified=specifiedColors(file),policy=specified?JSON.stringify(specified):null;
       if(specified&&localStorage.getItem('keylog-pcb-specified-colors:'+file)!==policy){savedColors={...savedColors,...specified};if(splitModel(file)){delete savedColors.frontMask;delete savedColors.backMask;}localStorage.setItem('keylog-pcb-specified-colors:'+file,policy);storeColors();}
       versions.replaceChildren();versionButtons.clear();versions.hidden=!item.finishes?.length;
+      let requestedFinish = params.get('finish');
+      if (!requestedFinish && embedded && window.parent !== window) {
+        try { requestedFinish = new URLSearchParams(window.parent.location.search).get('finish'); }
+        catch (error) { if (error.name !== 'SecurityError') throw error; }
+      }
+      const linkedFinish = item.finishes?.find(finish => finish.label === requestedFinish);
+      if (linkedFinish) Object.assign(savedColors, linkedFinish.colors);
       for(const finish of item.finishes??[]){const button=document.createElement('button');button.type='button';button.className='k-button';button.textContent=finish.label;button.onclick=()=>{for(const [role,value]of Object.entries(finish.colors))applyColor(role,value,false);savedColors={...savedColors,...finish.colors};storeColors();syncColorInputs();};versions.append(button);versionButtons.set(button,finish.colors);}
       if(embedded)document.querySelector('.toolbar').append(versions);
       renderer.setClearColor(0,0);for(const [role,value] of Object.entries(savedColors))if(colorInputs.has(role))applyColor(role,value,false);syncColorInputs();restore.disabled=false;

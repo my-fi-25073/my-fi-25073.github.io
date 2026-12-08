@@ -8,7 +8,7 @@
   "lastBuiltAt": "2024-10-12",
   "modules": [],
   "plates": [
-    "구리"
+    "황동"
   ],
   "ergonomicFeatures": [],
   "layouts": [
@@ -46,12 +46,42 @@
         "title": "Beige Add On ",
         "quantity": null,
         "href": "/gallery/beige-add-on/"
+      },
+      {
+        "kind": "kit",
+        "title": "Alpha",
+        "quantity": null,
+        "href": "/gallery/black-snail/#alpha-41ab20f86eb4"
+      },
+      {
+        "kind": "kit",
+        "title": "40s",
+        "quantity": null,
+        "href": "/gallery/beige-add-on/#40s-d7ad87ed6cb7"
+      },
+      {
+        "kind": "kit",
+        "title": "Addition",
+        "quantity": null,
+        "href": "/gallery/beige-add-on/#addition-ad7dee749b6f"
+      },
+      {
+        "kind": "kit",
+        "title": "Base",
+        "quantity": null,
+        "href": "/gallery/norde-beige/#base"
+      },
+      {
+        "kind": "kit",
+        "title": "Beige 2000s",
+        "quantity": null,
+        "href": "/gallery/vintage-keys/#beige-2000s"
       }
     ],
     "switches": [
       {
-        "title": "Yogurt",
-        "href": "/switches/yogurt/tunings/fe5efa8560e6/"
+        "title": "MX2A Black 35g",
+        "href": "/switches/mx2a-black/tunings/f0ee5f16881c/"
       }
     ],
     "pcbs": [

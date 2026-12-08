@@ -49,6 +49,12 @@
         "title": "Stock Light",
         "href": "/switches/egg-yolk/tunings/1/"
       }
+    ],
+    "pcbs": [
+      {
+        "title": "MF40-R13BW",
+        "href": "/pcbs/mf40-r13bw/"
+      }
     ]
   },
   "images": [
