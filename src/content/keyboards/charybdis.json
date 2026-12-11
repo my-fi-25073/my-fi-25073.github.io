@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "kind": "keyboard",
+  "slug": "charybdis",
+  "title": "Charybdis",
+  "category": "keyboards",
+  "status": "빌드 완료",
+  "formerlyOwned": true,
+  "lastBuiltAt": "2024-01-08",
+  "modules": [
+    "트랙볼"
+  ],
+  "plates": [
+    "인티보강",
+    "3DP",
+    "PLA"
+  ],
+  "ergonomicFeatures": [
+    "썸클러스터",
+    "키웰",
+    "텐팅"
+  ],
+  "layouts": [
+    "트루 스플릿",
+    "칼럼스태거",
+    "4x6"
+  ],
+  "mounts": [
+    "인티 마운트"
+  ],
+  "foams": [
+    "노폼"
+  ],
+  "build": {
+    "label": "2024-01-08",
+    "state": "approved",
+    "startedAt": null,
+    "completedAt": "2024-01-08",
+    "keycaps": [
+      {
+        "kind": "series",
+        "title": "biip Extended 2048 Light",
+        "quantity": null,
+        "href": "/gallery/biip-extended-2048-light/"
+      },
+      {
+        "kind": "series",
+        "title": "biip Extended 2048 Dark",
+        "quantity": null,
+        "href": "/gallery/biip-extended-2048-dark/"
+      }
+    ],
+    "switches": [
+      {
+        "title": "Gazzew Boba U4T RGB Silent",
+        "href": "/switches/gazzew-boba-u4t-rgb-silent/tunings/1ada9729122e/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "alt": "Charybdis Photo 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/charybdis/07da8e1d17a0d9a0-source-gallery-0-75e76131863f-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/charybdis/07da8e1d17a0d9a0-source-gallery-0-75e76131863f-6x5-extended-v3-native.webp",
+          "width": 2052,
+          "height": 1710
+        }
+      ]
+    }
+  ]
+}

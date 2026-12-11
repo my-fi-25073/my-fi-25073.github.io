@@ -14,6 +14,7 @@ const card = renderGalleryCard({
   title: keyboard.title, href: `/keyboards/${keyboard.slug}/`, kind: 'keyboard', headingLevel,
   image: { ...galleryImage(keyboard.images[0], 'keyboard'), eager }, metadata: buildKeyboardCardFields(keyboard),
   attributes: {
+    'data-formerly-owned': keyboard.formerlyOwned,
     'data-archive-card': true, 'data-keyboard-slug': keyboard.slug,
     'data-keyboard-title': keyboard.title, 'data-keyboard-date': keyboard.lastBuiltAt,
     'data-keyboard-layouts': JSON.stringify(keyboard.layouts), 'data-search': searchText,

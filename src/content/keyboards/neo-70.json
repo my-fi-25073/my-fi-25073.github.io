@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "kind": "keyboard",
+  "slug": "neo-70",
+  "title": "Neo 70",
+  "category": "keyboards",
+  "status": "빌드 완료",
+  "formerlyOwned": true,
+  "lastBuiltAt": "2024-01-20",
+  "modules": [],
+  "plates": [
+    "FR4"
+  ],
+  "ergonomicFeatures": [],
+  "layouts": [
+    "모노블럭",
+    "로우스태거",
+    "70%",
+    "WK"
+  ],
+  "mounts": [
+    "실리콘",
+    "마운트"
+  ],
+  "foams": [
+    "노폼"
+  ],
+  "build": {
+    "label": "2024-01-20",
+    "state": "approved",
+    "startedAt": null,
+    "completedAt": "2024-01-20",
+    "keycaps": [
+      {
+        "kind": "series",
+        "title": "Oblivion",
+        "quantity": null,
+        "href": "/gallery/oblivion/"
+      }
+    ],
+    "switches": [
+      {
+        "title": "Bsun Raw",
+        "href": "/switches/bsun-raw/tunings/4ff40d1faf1b/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "alt": "Neo 70 Photo 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/neo-70/dc69f79713c1d9bc-source-gallery-0-0daf8589592a-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/neo-70/dc69f79713c1d9bc-source-gallery-0-0daf8589592a-6x5-extended-v3-native.webp",
+          "width": 2052,
+          "height": 1710
+        }
+      ]
+    }
+  ]
+}

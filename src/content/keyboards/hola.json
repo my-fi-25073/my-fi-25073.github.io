@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "keyboard",
+  "slug": "hola",
+  "title": "Hola",
+  "category": "keyboards",
+  "status": "빌드 완료",
+  "formerlyOwned": true,
+  "lastBuiltAt": "2024-11-14",
+  "modules": [],
+  "plates": [
+    "PC"
+  ],
+  "ergonomicFeatures": [],
+  "layouts": [
+    "모노블럭",
+    "로우스태거",
+    "50%",
+    "WK"
+  ],
+  "mounts": [
+    "가스켓 마운트"
+  ],
+  "foams": [
+    "노폼"
+  ],
+  "build": {
+    "label": "2024-11-14",
+    "state": "approved",
+    "startedAt": null,
+    "completedAt": "2024-11-14",
+    "keycaps": [
+      {
+        "kind": "series",
+        "title": "Oblivion",
+        "quantity": null,
+        "href": "/gallery/oblivion/"
+      }
+    ],
+    "switches": [
+      {
+        "title": "Candy Red",
+        "href": "/switches/candy-red/tunings/fd3018fd1141/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "alt": "Hola Photo 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/hola/ffefaf03810d1a81-source-gallery-0-557ac3445cc5-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/hola/ffefaf03810d1a81-source-gallery-0-557ac3445cc5-6x5-extended-v3-native.webp",
+          "width": 4032,
+          "height": 3360
+        }
+      ]
+    }
+  ]
+}

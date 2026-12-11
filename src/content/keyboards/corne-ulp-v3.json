@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "kind": "keyboard",
+  "slug": "corne-ulp-v3",
+  "title": "Corne ULP v3",
+  "category": "keyboards",
+  "status": "빌드 완료",
+  "formerlyOwned": true,
+  "lastBuiltAt": "2025-01-31",
+  "modules": [],
+  "plates": [
+    "무보강"
+  ],
+  "ergonomicFeatures": [
+    "썸클러스터"
+  ],
+  "layouts": [
+    "트루 스플릿",
+    "칼럼스태거",
+    "3x6"
+  ],
+  "mounts": [
+    "N/A"
+  ],
+  "foams": [
+    "노폼"
+  ],
+  "build": {
+    "label": "2025-01-31",
+    "state": "approved",
+    "startedAt": null,
+    "completedAt": "2025-01-31",
+    "keycaps": [
+      {
+        "kind": "kit",
+        "title": "ULP Flat Transparent Blanks",
+        "quantity": null,
+        "href": "/gallery/ulp-flat-blanks/#ulp-flat-transparent-blanks"
+      }
+    ],
+    "switches": [
+      {
+        "title": "Kailh ULP Tactile 35g",
+        "href": "/switches/ulp-tactile/tunings/757e0a462edd/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "alt": "Corne ULP v3 Photo 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/corne-ulp-v3/04272ce0c9363c24-source-gallery-0-1c1d63efc16f-6x5-simple-v1-card.webp",
+          "width": 648,
+          "height": 540
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/corne-ulp-v3/04272ce0c9363c24-source-gallery-0-1c1d63efc16f-6x5-simple-v1-native.webp",
+          "width": 3630,
+          "height": 3025
+        }
+      ]
+    }
+  ]
+}

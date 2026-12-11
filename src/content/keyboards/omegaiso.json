@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "kind": "keyboard",
+  "slug": "omegaiso",
+  "title": "OmegaISO",
+  "category": "keyboards",
+  "status": "빌드 완료",
+  "formerlyOwned": true,
+  "lastBuiltAt": "2024-11-21",
+  "modules": [],
+  "plates": [
+    "알루미늄"
+  ],
+  "ergonomicFeatures": [],
+  "layouts": [
+    "모노블럭",
+    "오쏘리니어",
+    "6x17",
+    "WKL"
+  ],
+  "mounts": [
+    "탑 마운트"
+  ],
+  "foams": [
+    "노폼"
+  ],
+  "build": {
+    "label": "2024-11-21",
+    "state": "approved",
+    "startedAt": null,
+    "completedAt": "2024-11-21",
+    "keycaps": [
+      {
+        "kind": "series",
+        "title": "Blanks ISO",
+        "quantity": null,
+        "href": "/gallery/blanks-iso/"
+      }
+    ],
+    "switches": [
+      {
+        "title": "SR YETI",
+        "href": "/switches/sr-yeti/tunings/8002f6522265/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "alt": "OmegaISO Photo 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/omegaiso/ecca86c17ce2cd06-source-gallery-0-7c984b8ff052-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/omegaiso/ecca86c17ce2cd06-source-gallery-0-7c984b8ff052-6x5-extended-v3-native.webp",
+          "width": 4032,
+          "height": 3360
+        }
+      ]
+    },
+    {
+      "alt": "OmegaISO Photo 2",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/omegaiso/ecca86c17ce2cd06-source-gallery-1-b8957cee0e60-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/omegaiso/ecca86c17ce2cd06-source-gallery-1-b8957cee0e60-6x5-extended-v3-native.webp",
+          "width": 4032,
+          "height": 3360
+        }
+      ]
+    },
+    {
+      "alt": "OmegaISO Photo 3",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/omegaiso/ecca86c17ce2cd06-source-gallery-2-dca6166e3c30-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/omegaiso/ecca86c17ce2cd06-source-gallery-2-dca6166e3c30-6x5-extended-v3-native.webp",
+          "width": 2052,
+          "height": 1710
+        }
+      ]
+    },
+    {
+      "alt": "OmegaISO Photo 4",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/omegaiso/ecca86c17ce2cd06-source-gallery-3-c395ae4621ba-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/omegaiso/ecca86c17ce2cd06-source-gallery-3-c395ae4621ba-6x5-extended-v3-native.webp",
+          "width": 4032,
+          "height": 3360
+        }
+      ]
+    }
+  ]
+}

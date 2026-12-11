@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "kind": "keyboard",
+  "slug": "qk-75n",
+  "title": "QK 75N",
+  "category": "keyboards",
+  "status": "빌드 완료",
+  "formerlyOwned": true,
+  "lastBuiltAt": "2024-01-13",
+  "modules": [
+    "디스플레이",
+    "노브"
+  ],
+  "plates": [
+    "알루미늄"
+  ],
+  "ergonomicFeatures": [],
+  "layouts": [
+    "모노블럭",
+    "로우스태거",
+    "75%"
+  ],
+  "mounts": [
+    "가스켓 마운트"
+  ],
+  "foams": [
+    "노폼"
+  ],
+  "build": {
+    "label": "2024-01-13",
+    "state": "approved",
+    "startedAt": null,
+    "completedAt": "2024-01-13",
+    "keycaps": [
+      {
+        "kind": "series",
+        "title": "LotR Dwarvish",
+        "quantity": null,
+        "href": "/gallery/lotr-dwarvish/"
+      }
+    ],
+    "switches": [
+      {
+        "title": "G-Square x Moondrop Lunalight",
+        "href": "/switches/g-square-x-moondrop-lunalight/tunings/b724e7ea3dd7/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "alt": "QK 75N Photo 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/qk-75n/aa102851955fc069-source-gallery-0-6ad64d3aeec9-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/qk-75n/aa102851955fc069-source-gallery-0-6ad64d3aeec9-6x5-extended-v3-native.webp",
+          "width": 2052,
+          "height": 1710
+        }
+      ]
+    }
+  ]
+}

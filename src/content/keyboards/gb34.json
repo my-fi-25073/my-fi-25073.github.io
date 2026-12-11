@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "keyboard",
+  "slug": "gb34",
+  "title": "GB34",
+  "category": "keyboards",
+  "status": "빌드 완료",
+  "formerlyOwned": true,
+  "lastBuiltAt": "2025-02-11",
+  "modules": [],
+  "plates": [
+    "카본"
+  ],
+  "ergonomicFeatures": [],
+  "layouts": [
+    "모노 스플릿",
+    "오쏘리니어",
+    "3x5"
+  ],
+  "mounts": [
+    "실리콘",
+    "마운트"
+  ],
+  "foams": [
+    "노폼"
+  ],
+  "build": {
+    "label": "2025-02-11",
+    "state": "approved",
+    "startedAt": null,
+    "completedAt": "2025-02-11",
+    "keycaps": [
+      {
+        "kind": "series",
+        "title": "Minimal",
+        "quantity": null,
+        "href": "/gallery/minimal/"
+      },
+      {
+        "kind": "kit",
+        "title": "Classic BoW 40s (Cannon Key)",
+        "quantity": null,
+        "href": "/gallery/minimal/#classic-bow-40s-cannon-key"
+      }
+    ],
+    "switches": [
+      {
+        "title": "Snow Crash",
+        "href": "/switches/snow-crash/tunings/5aebe75327da/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "alt": "GB34 Photo 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/keyboards/gb34/de9c3c42db0d26f6-source-gallery-0-20c02eb6585b-6x5-extended-v3-card.webp",
+          "width": 648,
+          "height": 540
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/keyboards/gb34/de9c3c42db0d26f6-source-gallery-0-20c02eb6585b-6x5-extended-v3-native.webp",
+          "width": 4032,
+          "height": 3360
+        }
+      ]
+    }
+  ]
+}

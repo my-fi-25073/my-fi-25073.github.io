@@ -51,6 +51,7 @@ const keyboards = defineCollection({
     slug: z.string().min(1),
     title: z.string().min(1),
     category: z.literal('keyboards'),
+    formerlyOwned: z.boolean().optional(),
     status: z.string().nullable(),
     lastBuiltAt: z.string().nullable(),
     modules: z.array(z.string()),
