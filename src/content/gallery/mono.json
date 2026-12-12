@@ -85,6 +85,71 @@
       ]
     },
     {
+      "slug": "base-fa90a51577d3",
+      "title": "Base",
+      "kittingTypes": [
+        "Base - Simple"
+      ],
+      "images": [
+        {
+          "alt": "Base Images 1",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/mono/kit-fa90a51577d396fb-gallery-0-0636ea5dcc37-gallery-6x5-4a91bf04def1-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/mono/kit-fa90a51577d396fb-gallery-0-0636ea5dcc37-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/mono/kit-fa90a51577d396fb-gallery-0-0636ea5dcc37-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/mono/kit-fa90a51577d396fb-gallery-0-0636ea5dcc37-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        },
+        {
+          "alt": "Base Images 2",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/mono/kit-fa90a51577d396fb-gallery-1-00fc625289c2-gallery-6x5-4a91bf04def1-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/mono/kit-fa90a51577d396fb-gallery-1-00fc625289c2-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/mono/kit-fa90a51577d396fb-gallery-1-00fc625289c2-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/mono/kit-fa90a51577d396fb-gallery-1-00fc625289c2-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "hhkb",
       "title": "HHKB",
       "kittingTypes": [
@@ -125,29 +190,29 @@
   "images": [
     {
       "alt": "Mono Images 1",
-      "presentation": "render",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/mono/series-09141e990ecf62e1-source-gallery-0-0db613a3688f-gallery-6x5-5332ac4ca83a-640.webp",
+          "src": "/media/mono/series-09141e990ecf62e1-gallery-0-18c3d694be03-gallery-6x5-0cd72109a97f-640.webp",
           "width": 640,
           "height": 533
         }
       ],
       "variants": [
         {
-          "src": "/media/mono/series-09141e990ecf62e1-source-gallery-0-0db613a3688f-640.avif",
+          "src": "/media/mono/series-09141e990ecf62e1-gallery-0-18c3d694be03-640.avif",
           "width": 640,
-          "height": 556
+          "height": 536
         },
         {
-          "src": "/media/mono/series-09141e990ecf62e1-source-gallery-0-0db613a3688f-1280.avif",
+          "src": "/media/mono/series-09141e990ecf62e1-gallery-0-18c3d694be03-1280.avif",
           "width": 1280,
-          "height": 1112
+          "height": 1072
         },
         {
-          "src": "/media/mono/series-09141e990ecf62e1-source-gallery-0-0db613a3688f-2400.avif",
-          "width": 1566,
-          "height": 1360
+          "src": "/media/mono/series-09141e990ecf62e1-gallery-0-18c3d694be03-2400.avif",
+          "width": 2400,
+          "height": 2009
         }
       ]
     }

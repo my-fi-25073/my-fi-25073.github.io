@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "kind": "keycap-series",
+  "slug": "soware",
+  "title": "Soware",
+  "category": "keycaps",
+  "manufacturer": "GMK",
+  "profile": "Cherry-CYL",
+  "manufacturingProcess": "Double Shot",
+  "sleeveStatus": "슬리브 있음",
+  "createdAt": null,
+  "materials": [
+    "ABS"
+  ],
+  "colors": [],
+  "compatibility": [
+    "MX"
+  ],
+  "kits": [
+    {
+      "slug": "grand-base",
+      "title": "Grand Base",
+      "kittingTypes": [
+        "Base - Standard"
+      ],
+      "images": [
+        {
+          "alt": "Grand Base Images 1",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/soware/kit-50902bad124b8ef6-gallery-0-3097dddb69cd-gallery-6x5-4a91bf04def1-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/soware/kit-50902bad124b8ef6-gallery-0-3097dddb69cd-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/soware/kit-50902bad124b8ef6-gallery-0-3097dddb69cd-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/soware/kit-50902bad124b8ef6-gallery-0-3097dddb69cd-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        },
+        {
+          "alt": "Grand Base Images 2",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/soware/kit-50902bad124b8ef6-gallery-1-6e8e4eb8282d-gallery-6x5-4a91bf04def1-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/soware/kit-50902bad124b8ef6-gallery-1-6e8e4eb8282d-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/soware/kit-50902bad124b8ef6-gallery-1-6e8e4eb8282d-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/soware/kit-50902bad124b8ef6-gallery-1-6e8e4eb8282d-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "add-on",
+      "title": "Add on",
+      "kittingTypes": [
+        "Child - Extension"
+      ],
+      "images": [
+        {
+          "alt": "Add on Images 1",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/soware/kit-fc1467e8471f6cdc-gallery-0-cbbca41b961b-gallery-6x5-4a91bf04def1-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/soware/kit-fc1467e8471f6cdc-gallery-0-cbbca41b961b-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/soware/kit-fc1467e8471f6cdc-gallery-0-cbbca41b961b-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/soware/kit-fc1467e8471f6cdc-gallery-0-cbbca41b961b-2400.avif",
+              "width": 2400,
+              "height": 1800
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "alt": "Soware Images 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
+          "src": "/media/soware/series-495730c957326f7c-gallery-0-012f6903e782-gallery-6x5-0cd72109a97f-640.webp",
+          "width": 640,
+          "height": 533
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/soware/series-495730c957326f7c-gallery-0-012f6903e782-640.avif",
+          "width": 640,
+          "height": 538
+        },
+        {
+          "src": "/media/soware/series-495730c957326f7c-gallery-0-012f6903e782-1280.avif",
+          "width": 1280,
+          "height": 1076
+        },
+        {
+          "src": "/media/soware/series-495730c957326f7c-gallery-0-012f6903e782-2400.avif",
+          "width": 2400,
+          "height": 2017
+        }
+      ]
+    }
+  ]
+}

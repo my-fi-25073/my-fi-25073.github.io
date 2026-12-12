@@ -29,24 +29,24 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a7eaba5ea66e-gallery-6x5-4a91bf04def1-640.webp",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a0b07075000e-gallery-6x5-4a91bf04def1-640.webp",
               "width": 640,
               "height": 533
             }
           ],
           "variants": [
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a7eaba5ea66e-640.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a0b07075000e-640.avif",
               "width": 640,
               "height": 480
             },
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a7eaba5ea66e-1280.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a0b07075000e-1280.avif",
               "width": 1280,
               "height": 960
             },
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a7eaba5ea66e-2400.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-0-a0b07075000e-2400.avif",
               "width": 2400,
               "height": 1800
             }
@@ -57,24 +57,24 @@
           "presentation": "photo",
           "galleryVariants": [
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-ea1a2a082389-gallery-6x5-4a91bf04def1-640.webp",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-60bbbd0509c8-gallery-6x5-4a91bf04def1-640.webp",
               "width": 640,
               "height": 533
             }
           ],
           "variants": [
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-ea1a2a082389-640.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-60bbbd0509c8-640.avif",
               "width": 640,
               "height": 480
             },
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-ea1a2a082389-1280.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-60bbbd0509c8-1280.avif",
               "width": 1280,
               "height": 960
             },
             {
-              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-ea1a2a082389-2400.avif",
+              "src": "/media/nord/kit-17afece06998bd2c-gallery-1-60bbbd0509c8-2400.avif",
               "width": 2400,
               "height": 1800
             }
@@ -86,29 +86,29 @@
   "images": [
     {
       "alt": "Nord Images 1",
-      "presentation": "render",
+      "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/nord/series-54d31b370ee78de9-gallery-0-516862ef1d0c-gallery-6x5-5332ac4ca83a-640.webp",
+          "src": "/media/nord/series-54d31b370ee78de9-gallery-0-0cb6d0672eab-gallery-6x5-0cd72109a97f-640.webp",
           "width": 640,
           "height": 533
         }
       ],
       "variants": [
         {
-          "src": "/media/nord/series-54d31b370ee78de9-gallery-0-516862ef1d0c-640.avif",
+          "src": "/media/nord/series-54d31b370ee78de9-gallery-0-0cb6d0672eab-640.avif",
           "width": 640,
-          "height": 522
+          "height": 538
         },
         {
-          "src": "/media/nord/series-54d31b370ee78de9-gallery-0-516862ef1d0c-1280.avif",
+          "src": "/media/nord/series-54d31b370ee78de9-gallery-0-0cb6d0672eab-1280.avif",
           "width": 1280,
-          "height": 1044
+          "height": 1076
         },
         {
-          "src": "/media/nord/series-54d31b370ee78de9-gallery-0-516862ef1d0c-2400.avif",
+          "src": "/media/nord/series-54d31b370ee78de9-gallery-0-0cb6d0672eab-2400.avif",
           "width": 2400,
-          "height": 1957
+          "height": 2017
         }
       ]
     }

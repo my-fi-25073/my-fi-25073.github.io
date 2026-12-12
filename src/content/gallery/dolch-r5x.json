@@ -85,6 +85,43 @@
       ]
     },
     {
+      "slug": "hangul",
+      "title": "Hangul",
+      "kittingTypes": [
+        "Alpha - Hangul"
+      ],
+      "images": [
+        {
+          "alt": "Hangul Images 1",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/dolch-r5x/kit-15cfc90c7f498a02-gallery-0-92070cba3c6a-gallery-6x5-4a91bf04def1-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/dolch-r5x/kit-15cfc90c7f498a02-gallery-0-92070cba3c6a-640.avif",
+              "width": 640,
+              "height": 853
+            },
+            {
+              "src": "/media/dolch-r5x/kit-15cfc90c7f498a02-gallery-0-92070cba3c6a-1280.avif",
+              "width": 1280,
+              "height": 1707
+            },
+            {
+              "src": "/media/dolch-r5x/kit-15cfc90c7f498a02-gallery-0-92070cba3c6a-2400.avif",
+              "width": 2400,
+              "height": 3200
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "r5x-extension-03a1deab8556",
       "title": "R5X Extension ",
       "kittingTypes": [
@@ -222,6 +259,43 @@
               "src": "/media/dolch-r5x/kit-7ec535a165a472f0-source-gallery-0-b19314d36bbf-2400.avif",
               "width": 1586,
               "height": 1238
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "og-extension-macro",
+      "title": "OG Extension Macro",
+      "kittingTypes": [
+        "Child - Extension"
+      ],
+      "images": [
+        {
+          "alt": "OG Extension Macro Images 1",
+          "presentation": "photo",
+          "galleryVariants": [
+            {
+              "src": "/media/dolch-r5x/kit-c24519e37832f8e3-gallery-0-ec4c32cc7500-gallery-6x5-4a91bf04def1-640.webp",
+              "width": 640,
+              "height": 533
+            }
+          ],
+          "variants": [
+            {
+              "src": "/media/dolch-r5x/kit-c24519e37832f8e3-gallery-0-ec4c32cc7500-640.avif",
+              "width": 640,
+              "height": 480
+            },
+            {
+              "src": "/media/dolch-r5x/kit-c24519e37832f8e3-gallery-0-ec4c32cc7500-1280.avif",
+              "width": 1280,
+              "height": 960
+            },
+            {
+              "src": "/media/dolch-r5x/kit-c24519e37832f8e3-gallery-0-ec4c32cc7500-2400.avif",
+              "width": 2400,
+              "height": 1800
             }
           ]
         }
