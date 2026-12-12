@@ -53,14 +53,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/vault-35/cb6d5b2e9c14a7ff-source-gallery-0-bb0914b3ba93-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/vault-35/cb6d5b2e9c14a7ff-source-gallery-0-bb0914b3ba93-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/vault-35/cb6d5b2e9c14a7ff-source-gallery-0-bb0914b3ba93-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/vault-35/cb6d5b2e9c14a7ff-source-gallery-0-bb0914b3ba93-6x5-extended-v5-native.webp",
           "width": 4032,
           "height": 3360
         }
@@ -71,14 +71,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/vault-35/cb6d5b2e9c14a7ff-source-gallery-1-5151eecbd57e-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/vault-35/cb6d5b2e9c14a7ff-source-gallery-1-5151eecbd57e-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/vault-35/cb6d5b2e9c14a7ff-source-gallery-1-5151eecbd57e-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/vault-35/cb6d5b2e9c14a7ff-source-gallery-1-5151eecbd57e-6x5-extended-v5-native.webp",
           "width": 4032,
           "height": 3360
         }

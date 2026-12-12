@@ -49,14 +49,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/eave65/26ae553d6dac6c67-source-gallery-0-8d2a8c02a9bf-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/eave65/26ae553d6dac6c67-source-gallery-0-8d2a8c02a9bf-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/eave65/26ae553d6dac6c67-source-gallery-0-8d2a8c02a9bf-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/eave65/26ae553d6dac6c67-source-gallery-0-8d2a8c02a9bf-6x5-extended-v5-native.webp",
           "width": 3726,
           "height": 3105
         }
@@ -67,14 +67,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/eave65/26ae553d6dac6c67-source-gallery-1-dd0c07c9bbb2-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/eave65/26ae553d6dac6c67-source-gallery-1-dd0c07c9bbb2-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/eave65/26ae553d6dac6c67-source-gallery-1-dd0c07c9bbb2-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/eave65/26ae553d6dac6c67-source-gallery-1-dd0c07c9bbb2-6x5-extended-v5-native.webp",
           "width": 4032,
           "height": 3360
         }

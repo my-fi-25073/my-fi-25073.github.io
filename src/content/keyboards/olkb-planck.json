@@ -71,14 +71,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-0-dd742037f24b-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-0-dd742037f24b-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-0-dd742037f24b-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-0-dd742037f24b-6x5-extended-v5-native.webp",
           "width": 4032,
           "height": 3360
         }
@@ -89,14 +89,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-1-8887eb3f96d9-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-1-8887eb3f96d9-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-1-8887eb3f96d9-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-1-8887eb3f96d9-6x5-extended-v5-native.webp",
           "width": 4032,
           "height": 3360
         }
@@ -107,14 +107,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-2-0ed306602627-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-2-0ed306602627-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-2-0ed306602627-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/olkb-planck/ca17d1ee1ebca5fe-source-gallery-2-0ed306602627-6x5-extended-v5-native.webp",
           "width": 2052,
           "height": 1710
         }

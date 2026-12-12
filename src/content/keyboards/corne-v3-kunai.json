@@ -52,14 +52,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/corne-v3-kunai/49168ea33e098046-source-gallery-0-061b95047757-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/corne-v3-kunai/49168ea33e098046-source-gallery-0-061b95047757-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/corne-v3-kunai/49168ea33e098046-source-gallery-0-061b95047757-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/corne-v3-kunai/49168ea33e098046-source-gallery-0-061b95047757-6x5-extended-v5-native.webp",
           "width": 4032,
           "height": 3360
         }
@@ -70,14 +70,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/corne-v3-kunai/49168ea33e098046-source-gallery-1-87e80455dd14-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/corne-v3-kunai/49168ea33e098046-source-gallery-1-87e80455dd14-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/corne-v3-kunai/49168ea33e098046-source-gallery-1-87e80455dd14-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/corne-v3-kunai/49168ea33e098046-source-gallery-1-87e80455dd14-6x5-extended-v5-native.webp",
           "width": 2052,
           "height": 1710
         }

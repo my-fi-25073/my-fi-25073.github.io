@@ -55,14 +55,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/vulpes-majora/95b86deb8c09f013-source-gallery-0-69abe5738224-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/vulpes-majora/95b86deb8c09f013-source-gallery-0-69abe5738224-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/vulpes-majora/95b86deb8c09f013-source-gallery-0-69abe5738224-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/vulpes-majora/95b86deb8c09f013-source-gallery-0-69abe5738224-6x5-extended-v5-native.webp",
           "width": 2052,
           "height": 1710
         }
@@ -73,14 +73,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/vulpes-majora/95b86deb8c09f013-source-gallery-1-67ad2ff37008-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/vulpes-majora/95b86deb8c09f013-source-gallery-1-67ad2ff37008-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/vulpes-majora/95b86deb8c09f013-source-gallery-1-67ad2ff37008-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/vulpes-majora/95b86deb8c09f013-source-gallery-1-67ad2ff37008-6x5-extended-v5-native.webp",
           "width": 1536,
           "height": 1280
         }

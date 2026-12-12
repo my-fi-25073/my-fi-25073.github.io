@@ -53,14 +53,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/dilemma-max/a8f85a610394fdff-source-gallery-0-6f31edb8122b-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/dilemma-max/a8f85a610394fdff-source-gallery-0-6f31edb8122b-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/dilemma-max/a8f85a610394fdff-source-gallery-0-6f31edb8122b-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/dilemma-max/a8f85a610394fdff-source-gallery-0-6f31edb8122b-6x5-extended-v5-native.webp",
           "width": 4032,
           "height": 3360
         }
@@ -71,14 +71,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/dilemma-max/a8f85a610394fdff-source-gallery-1-7be8f63edf43-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/dilemma-max/a8f85a610394fdff-source-gallery-1-7be8f63edf43-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/dilemma-max/a8f85a610394fdff-source-gallery-1-7be8f63edf43-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/dilemma-max/a8f85a610394fdff-source-gallery-1-7be8f63edf43-6x5-extended-v5-native.webp",
           "width": 2052,
           "height": 1710
         }

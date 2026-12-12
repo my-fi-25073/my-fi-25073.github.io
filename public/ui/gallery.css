@@ -46,8 +46,12 @@
   color: var(--k-ink);
 }
 .kl-card-link > .kl-media { border: 1px solid var(--k-rule); border-radius: var(--k-radius); }
-.kl-card[data-formerly-owned] .kl-card-link:not(:hover, :focus-visible) > .kl-media > img {
-  filter: grayscale(1);
+.kl-card[data-formerly-owned] .kl-card-link:not(:hover, :focus-visible) {
+  & > .kl-media > img { filter: grayscale(1); }
+  & > .kl-card-copy {
+    color: var(--k-grayscale-ink);
+    --k-muted: var(--k-grayscale-muted);
+  }
 }
 :root[data-theme="dark"] .kl-media[data-gallery-kind="switch"]:is([data-media-kind="render"], [data-media-kind="icon"][data-preserve-color="true"]):not([data-placeholder="true"]) {
   background: transparent;

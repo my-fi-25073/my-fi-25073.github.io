@@ -6,6 +6,8 @@
   --k-surface: light-dark(#e9e6df, #302e2a);
   --k-ink: light-dark(#171716, #f1eee7);
   --k-muted: light-dark(#68665f, #b8b3a9);
+  --k-grayscale-ink: light-dark(#555555, #bcbcbc);
+  --k-grayscale-muted: light-dark(#696969, #9f9f9f);
   --k-rule: light-dark(#d7d3ca, #514e47);
   --k-focus: var(--k-ink);
   --k-overlay: rgba(10, 10, 10, .96);

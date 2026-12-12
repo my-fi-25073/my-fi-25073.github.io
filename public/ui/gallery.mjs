@@ -1,5 +1,7 @@
 import { galleryProfile, galleryAspectRatio } from './gallery-profiles.mjs';
 export { galleryAspectRatio } from './gallery-profiles.mjs';
+// Studio caches these URLs as immutable, including per-photo framing changes.
+export const galleryPreviewFrame = '6x5-preview-v7';
 /**
  * @typedef {{src:string,width:number,height:number}} ImageVariant
  * @typedef {{src?:string,url?:string,thumbnailUrl?:string,galleryUrl?:string,frameUrl?:string,srcset?:string,sizes?:string,width?:number,height?:number,alt?:string,presentation?:'icon'|'photo'|'render',mode?:'icon'|'photo'|'render',eager?:boolean,framed?:boolean,fillFrame?:boolean,preserveColor?:boolean,brandLabel?:string,springLabel?:{series:string,force:string},variants?:ImageVariant[],galleryVariants?:ImageVariant[]}} GalleryImage
@@ -121,7 +123,7 @@ export function galleryImage(image, kind = 'switch') {
       url.searchParams.set('frame', 'gallery');
       if (!url.searchParams.has('w')) url.searchParams.set('w', '720');
       url.searchParams.set('aspect', galleryAspectRatio(kind));
-      if (kind === 'keyboard') url.searchParams.set('frame', 'extended-6x5-card-v4');
+      if (kind === 'keyboard') url.searchParams.set('frame', galleryPreviewFrame + '-card');
       src = url.pathname + url.search + url.hash;
     }
   }
@@ -170,7 +172,7 @@ export function keycapSeriesCover(image, manufacturer, sleeveStatus) {
     const framed = galleryImage(image, 'keycap');
     if (image.galleryUrl) {
       const url = new URL(image.galleryUrl, 'http://keylog.local');
-      url.searchParams.set('frame', 'extended-6x5-card-v4');
+      url.searchParams.set('frame', galleryPreviewFrame + '-card');
       framed.src = url.pathname + url.search;
     }
     framed.presentation = 'photo';

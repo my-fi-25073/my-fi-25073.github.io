@@ -50,14 +50,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/hola/ffefaf03810d1a81-source-gallery-0-557ac3445cc5-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/hola/ffefaf03810d1a81-source-gallery-0-557ac3445cc5-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/hola/ffefaf03810d1a81-source-gallery-0-557ac3445cc5-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/hola/ffefaf03810d1a81-source-gallery-0-557ac3445cc5-6x5-extended-v5-native.webp",
           "width": 4032,
           "height": 3360
         }

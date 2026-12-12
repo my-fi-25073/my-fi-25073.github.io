@@ -50,14 +50,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/neo-80/c2e67bc676864f2c-source-gallery-0-b016fc7eeccb-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/neo-80/c2e67bc676864f2c-source-gallery-0-b016fc7eeccb-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/neo-80/c2e67bc676864f2c-source-gallery-0-b016fc7eeccb-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/neo-80/c2e67bc676864f2c-source-gallery-0-b016fc7eeccb-6x5-extended-v5-native.webp",
           "width": 2052,
           "height": 1710
         }

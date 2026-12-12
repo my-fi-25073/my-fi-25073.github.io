@@ -50,14 +50,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/castor-v3-titanium/361d2ea0ee45de17-gallery-0-21e9f7145a12-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/castor-v3-titanium/361d2ea0ee45de17-gallery-0-21e9f7145a12-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/castor-v3-titanium/361d2ea0ee45de17-gallery-0-21e9f7145a12-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/castor-v3-titanium/361d2ea0ee45de17-gallery-0-21e9f7145a12-6x5-extended-v5-native.webp",
           "width": 3984,
           "height": 3320
         }

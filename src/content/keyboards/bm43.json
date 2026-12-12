@@ -48,14 +48,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/bm43/b3e5cf57a108e6fd-source-gallery-0-8eac0597e323-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/bm43/b3e5cf57a108e6fd-source-gallery-0-8eac0597e323-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/bm43/b3e5cf57a108e6fd-source-gallery-0-8eac0597e323-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/bm43/b3e5cf57a108e6fd-source-gallery-0-8eac0597e323-6x5-extended-v5-native.webp",
           "width": 3840,
           "height": 3200
         }

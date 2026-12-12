@@ -153,14 +153,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/eava55/66f273f0c1107292-gallery-0-a343564d2f3d-6x5-simple-v1-card.webp",
+          "src": "/media/keyboards/eava55/66f273f0c1107292-gallery-0-a343564d2f3d-6x5-mat-v2-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/eava55/66f273f0c1107292-gallery-0-a343564d2f3d-6x5-simple-v1-native.webp",
+          "src": "/media/keyboards/eava55/66f273f0c1107292-gallery-0-a343564d2f3d-6x5-mat-v2-native.webp",
           "width": 3834,
           "height": 3195
         }
@@ -171,14 +171,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/eava55/66f273f0c1107292-source-gallery-0-db74ced7bfca-6x5-simple-v1-card.webp",
+          "src": "/media/keyboards/eava55/66f273f0c1107292-source-gallery-0-db74ced7bfca-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/eava55/66f273f0c1107292-source-gallery-0-db74ced7bfca-6x5-simple-v1-native.webp",
+          "src": "/media/keyboards/eava55/66f273f0c1107292-source-gallery-0-db74ced7bfca-6x5-extended-v5-native.webp",
           "width": 3678,
           "height": 3065
         }

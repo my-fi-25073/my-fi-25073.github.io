@@ -54,14 +54,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/cygnus-3x6/f19300a11370490f-source-gallery-0-604bb7bbb789-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/cygnus-3x6/f19300a11370490f-source-gallery-0-604bb7bbb789-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/cygnus-3x6/f19300a11370490f-source-gallery-0-604bb7bbb789-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/cygnus-3x6/f19300a11370490f-source-gallery-0-604bb7bbb789-6x5-extended-v5-native.webp",
           "width": 2052,
           "height": 1710
         }
@@ -72,14 +72,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/cygnus-3x6/f19300a11370490f-source-gallery-1-751a70973d8f-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/cygnus-3x6/f19300a11370490f-source-gallery-1-751a70973d8f-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/cygnus-3x6/f19300a11370490f-source-gallery-1-751a70973d8f-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/cygnus-3x6/f19300a11370490f-source-gallery-1-751a70973d8f-6x5-extended-v5-native.webp",
           "width": 3798,
           "height": 3165
         }

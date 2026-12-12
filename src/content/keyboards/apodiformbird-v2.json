@@ -68,14 +68,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/apodiformbird-v2/0352d745163fe5fc-source-gallery-1-79fbc14de7ed-6x5-simple-v1-card.webp",
+          "src": "/media/keyboards/apodiformbird-v2/0352d745163fe5fc-source-gallery-1-79fbc14de7ed-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/apodiformbird-v2/0352d745163fe5fc-source-gallery-1-79fbc14de7ed-6x5-simple-v1-native.webp",
+          "src": "/media/keyboards/apodiformbird-v2/0352d745163fe5fc-source-gallery-1-79fbc14de7ed-6x5-extended-v5-native.webp",
           "width": 4032,
           "height": 3360
         }

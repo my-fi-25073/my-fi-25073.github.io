@@ -49,14 +49,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/think-6-5-v3/3e98af1ff868a777-source-gallery-0-0bfe12fe9f21-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/think-6-5-v3/3e98af1ff868a777-source-gallery-0-0bfe12fe9f21-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/think-6-5-v3/3e98af1ff868a777-source-gallery-0-0bfe12fe9f21-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/think-6-5-v3/3e98af1ff868a777-source-gallery-0-0bfe12fe9f21-6x5-extended-v5-native.webp",
           "width": 3702,
           "height": 3085
         }
@@ -67,14 +67,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/think-6-5-v3/3e98af1ff868a777-source-gallery-1-d98bb7a57350-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/think-6-5-v3/3e98af1ff868a777-source-gallery-1-d98bb7a57350-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/think-6-5-v3/3e98af1ff868a777-source-gallery-1-d98bb7a57350-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/think-6-5-v3/3e98af1ff868a777-source-gallery-1-d98bb7a57350-6x5-extended-v5-native.webp",
           "width": 4032,
           "height": 3360
         }

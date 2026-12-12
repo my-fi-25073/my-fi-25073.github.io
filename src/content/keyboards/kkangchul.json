@@ -55,14 +55,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/kkangchul/c2da2a51eb23a0e2-source-gallery-0-0588bd79224b-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/kkangchul/c2da2a51eb23a0e2-source-gallery-0-0588bd79224b-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/kkangchul/c2da2a51eb23a0e2-source-gallery-0-0588bd79224b-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/kkangchul/c2da2a51eb23a0e2-source-gallery-0-0588bd79224b-6x5-extended-v5-native.webp",
           "width": 3768,
           "height": 3140
         }
@@ -73,14 +73,14 @@
       "presentation": "photo",
       "galleryVariants": [
         {
-          "src": "/media/keyboards/kkangchul/c2da2a51eb23a0e2-source-gallery-1-4fa8ee38e105-6x5-extended-v3-card.webp",
+          "src": "/media/keyboards/kkangchul/c2da2a51eb23a0e2-source-gallery-1-4fa8ee38e105-6x5-extended-v5-card.webp",
           "width": 648,
           "height": 540
         }
       ],
       "variants": [
         {
-          "src": "/media/keyboards/kkangchul/c2da2a51eb23a0e2-source-gallery-1-4fa8ee38e105-6x5-extended-v3-native.webp",
+          "src": "/media/keyboards/kkangchul/c2da2a51eb23a0e2-source-gallery-1-4fa8ee38e105-6x5-extended-v5-native.webp",
           "width": 3228,
           "height": 2690
         }
