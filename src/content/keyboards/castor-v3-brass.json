@@ -23,8 +23,20 @@
     "state": "draft",
     "startedAt": null,
     "completedAt": null,
-    "keycaps": [],
-    "switches": [],
+    "keycaps": [
+      {
+        "kind": "kit",
+        "title": "Base - Custom",
+        "quantity": null,
+        "href": "/gallery/klp-justsystem/#base-custom"
+      }
+    ],
+    "switches": [
+      {
+        "title": "Four Seasons Fall",
+        "href": "/switches/four-seasons-fall/tunings/dacaa9173b73/"
+      }
+    ],
     "pcbs": [
       {
         "title": "Castor LP v3",

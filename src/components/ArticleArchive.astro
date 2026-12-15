@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import ArchiveFacet from './ArchiveFacet.astro';
 import ArchiveSidebar from './ArchiveSidebar.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
-import { galleryImage, renderGalleryCard } from '../../public/ui/gallery.mjs';
+import { galleryAttributes, galleryImage, renderGalleryCard } from '../../public/ui/gallery.mjs';
 
 interface Props {
   section: 'photolog' | 'buildlog';
@@ -32,7 +32,7 @@ const years = [...Map.groupBy(posts, ({ date }) => date.slice(0, 4))]
         {posts.length ? <>
           <p class="visually-hidden" aria-live="polite" aria-atomic="true">Results: <span data-archive-search-count>{posts.length}</span></p>
           <p class="archive-search-empty" data-archive-search-empty hidden>No matching posts.</p>
-          <div class="kl-gallery gallery-grid" data-gallery-role="archive">
+          <div {...galleryAttributes('archive', 'gallery-grid')}>
             {posts.map((post) => <Fragment set:html={renderGalleryCard({
               title: post.title,
               href: `/${section}/${post.id}/`,

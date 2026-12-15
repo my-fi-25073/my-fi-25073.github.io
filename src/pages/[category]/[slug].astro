@@ -9,7 +9,7 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import { buildDomainFields } from '../../lib/domain-display';
 import { switchModelFamilies } from '../../lib/switch-models';
 import { publicSwitchTunings, switchCoverImage } from '../../lib/switch-tuning-display';
-import { galleryImage, renderGalleryCard } from '../../../public/ui/gallery.mjs';
+import { galleryAttributes, galleryImage, renderGalleryCard } from '../../../public/ui/gallery.mjs';
 
 export async function getStaticPaths() {
   const entries = await getCollection('records');
@@ -39,10 +39,7 @@ const sections = records.map((product) => ({
   product,
   placeholderLogo: product.manufacturerLogo,
   label: family ? product.modelFamily!.variantLabel : 'Tuning Specs',
-  tunings: publicSwitchTunings(product).toSorted((a, b) => (
-    Number(b.tuning.isStock === true || b.tuning.isFactoryConfiguration === true)
-    - Number(a.tuning.isStock === true || a.tuning.isFactoryConfiguration === true)
-  )),
+  tunings: publicSwitchTunings(product),
 }));
 const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing: 'Top housing' };
 ---
@@ -66,7 +63,7 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
           <h3>{tunings[0].label}</h3>
           {tunings[0].tuning.donorDescription && <p>{tunings[0].tuning.donorDescription}</p>}
           <SwitchTuningSpecs record={product} tuning={tunings[0].tuning} title={tunings[0].label} />
-        </> : <ul class="kl-gallery" data-gallery-role="archive">
+        </> : <ul {...galleryAttributes('archive')}>
           {tunings.map(({ label, href, tuning }) => <li set:html={renderGalleryCard({
             title: label, href, kind: 'switch', image: galleryImage(tuning.donorImageIndex !== undefined ? tuning.images[tuning.donorImageIndex] : switchCoverImage(tuning) ?? tuning.images[0], 'switch'),
             insetImage: tuning.donorImageIndex !== undefined ? galleryImage(tuning.images.find((_, i) => i !== tuning.donorImageIndex), 'switch') : null,

@@ -1,13 +1,13 @@
 ---
 import type { BuildComponentPresentation } from '../lib/build-component-covers';
-import { galleryImage, renderGalleryCard } from '../../public/ui/gallery.mjs';
+import { galleryAttributes, galleryImage, renderGalleryCard } from '../../public/ui/gallery.mjs';
 interface Props {
   items: Array<BuildComponentPresentation & { title: string; href: string; quantity?: number | null }>;
 }
 const { items } = Astro.props;
 ---
 <div class="kl-gallery-scope">
-<ul class="kl-gallery" data-gallery-role="relation">
+<ul {...galleryAttributes('relation')}>
   {items.map(({ title, href, quantity, cover, placeholderLogo, productTitle, tuningLabel, fields }) => {
     const kind = href.startsWith('/pcbs/') ? 'pcb' : href.startsWith('/switches/') ? 'switch' : 'keycap';
     return <li set:html={renderGalleryCard({

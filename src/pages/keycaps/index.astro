@@ -1,4 +1,5 @@
 ---
+import { galleryAttributes } from '../../../public/ui/gallery.mjs';
 import { getCollection } from 'astro:content';
 import ArchiveSidebar from '../../components/ArchiveSidebar.astro';
 import ArchiveViewTabs from '../../components/ArchiveViewTabs.astro';
@@ -98,7 +99,7 @@ const keycapViews = [
                   return (
                     <Group class="keycap-view-group kl-gallery-scope" data-archive-group open={group.label ? true : undefined}>
                       {group.label && <summary><h2>{group.label}</h2><span class="keycap-group-count">{group.records.length}</span></summary>}
-                      <div class="gallery-grid kl-gallery" data-gallery-role="archive">
+                      <div {...galleryAttributes('archive', 'gallery-grid')}>
                         {group.records.map((gallery) => (
                           <GalleryCard
                             gallery={gallery}

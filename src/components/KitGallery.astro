@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { galleryImage, renderGalleryCard } from '../../public/ui/gallery.mjs';
+import { galleryAttributes, galleryImage, renderGalleryCard } from '../../public/ui/gallery.mjs';
 import { kitPath } from '../lib/kit-path';
 import ImageGallery from './ImageGallery.astro';
 type Series = CollectionEntry<'gallery'>['data'];
@@ -16,7 +16,7 @@ const only = kits.length === 1 ? kits[0] : null;
     <h3><a class="k-link" href={kitPath(seriesSlug, only.slug)}>{only.title}</a></h3>
     {only.kittingTypes.length > 0 && <p>{only.kittingTypes.join(' · ')}</p>}
     <div class="kit-photos"><ImageGallery images={only.images.filter(image => !shown.has(galleryImageKey(image)))} label={only.title} kind="kit" compact /></div>
-  </div> : <div class="kl-gallery" data-gallery-role="archive">
+  </div> : <div {...galleryAttributes('archive')}>
     {kits.map(kit => <Fragment set:html={renderGalleryCard({
       title: kit.title, kind: 'kit', image: galleryImage(kit.images[0], 'kit'),
       href: kitPath(seriesSlug, kit.slug), attributes: { id: kit.slug },

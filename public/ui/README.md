@@ -6,7 +6,7 @@
 
 - `tokens.css`: 종이·잉크, 서체, 간격, 밀도, 포커스, 컨트롤 상태 토큰.
 - `controls.css` / `controls.mjs`: 버튼, 필드, 선택, 달력, 메뉴, 대화상자, 검증과 툴팁. 기본 HTML 컨트롤은 동일한 진입점에서 초기화하며 동적으로 추가된 폼도 포함합니다.
-- `gallery.mjs` / `gallery.css`: 공개 출력과 Studio의 카드·이미지 렌더러.
+- `gallery.mjs` / `gallery.css`는 공개 화면과 Studio의 목록, 카드, 사진 확대, 편집 조작을 담당합니다.
 - `gallery-profiles.mjs`: 종류별 비율과 `archive`, `relation`, `media`, `timeline` 역할. `gallery-profiles.css`는 `npm run ui:tokens`로 생성합니다. 빌드 전 자동 생성, 검사 시 원천 일치를 확인합니다.
 
 페이지 CSS는 배치만 담당합니다. 버튼·입력·선택·갤러리의 색, 상태, 모서리, 크기를 페이지 선택자로 다시 정의하지 않습니다. 새 표현이 필요하면 이 디렉터리의 의미 있는 역할이나 프로파일을 추가하고 기존 사용처를 함께 확인합니다. 공개와 편집 모드는 별도 테마가 아닙니다.
@@ -21,7 +21,11 @@ Studio와 공개 페이지에서 호버로 밑줄을 추가하거나 굵게 만�
 
 입력값의 원천은 native `input`, `select`, `textarea`입니다. 표시용 combobox·달력은 해당 값을 투영하며 취소, 비활성, 제한값, 필드 검증을 유지합니다. 프로그램에서 값을 바꾼 뒤에는 `change` 이벤트를 전달합니다. 숨겨진 원천 필드의 포커스는 `focusControl`, 폼 검증은 `validateForm`을 사용합니다. 브라우저 confirm과 reportValidity 대신 공통 확인창과 인라인 오류를 사용합니다.
 
-갤러리 목록에는 `kl-gallery`와 등록된 `data-gallery-role`을 지정합니다. 포함 영역은 `kl-gallery-scope`입니다. 카드 종류는 렌더러가 `data-gallery-profile`로 정합니다. 이미지의 원본·승인된 로고·가공 정책을 CSS에서 변경하지 않습니다.
+Astro 목록은 `galleryAttributes(role, className)`, 동적 목록은 `createGallery(tag, role, options)`를 사용합니다. 포함 영역은 `kl-gallery-scope`입니다. 카드 종류는 렌더러가 `data-gallery-profile`로 정합니다. 이미지의 원본·승인된 로고·가공 정책을 CSS에서 변경하지 않습니다.
+
+편집 목록은 `items`와 `edit`를 함께 전달합니다. 항목은 `element`, 고유 `id`, `removeLabel`을 가지며 다른 기록에 속하는 항목에는 `readOnly`를 지정합니다. `edit`는 목록별 `key`, `onReorder(ids)`, `onRemove(id)`, `onError(error)`를 제공합니다. 콜백은 저장과 화면 갱신을 마치면 완료되고 실패하면 오류를 전달합니다. 화면별로 드래그·이동 버튼·×·작업 메뉴를 붙이지 않습니다. 공개 목록에는 편집 설정을 전달하지 않습니다.
+
+사진은 `photoAttributes` 또는 `createGalleryPhoto`로 확대 대상을 등록합니다. `bindGalleryInteractions`가 목록 안에서만 이동하고 닫을 때 원래 항목으로 포커스를 돌립니다.
 
 선택 순서에 의미가 있는 복수 선택은 `configureSelect`에 레코드의 `selectionOrder`를 전달하고 `selectedValuesInOrder`로 읽습니다. Mount는 이 순서로 조합명을 표시합니다. 선택지 목록의 순서는 Dropdown DB에서 관리합니다.
 

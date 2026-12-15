@@ -1,4 +1,5 @@
 ---
+import { galleryAttributes } from '../../public/ui/gallery.mjs';
 import { getCollection } from 'astro:content';
 import ArchiveSidebar from './ArchiveSidebar.astro';
 import KeyboardCard from './KeyboardCard.astro';
@@ -8,6 +9,8 @@ import cover2024Small from '../assets/recap-2024-768.avif';
 import cover2024 from '../assets/recap-2024-1600.avif';
 import cover2025Small from '../assets/recap-2025-768.avif';
 import cover2025 from '../assets/recap-2025-1600.avif';
+import cover2026Small from '../assets/recap-2026-768.avif';
+import cover2026 from '../assets/recap-2026-1600.avif';
 import {
   recordsForCollectionView,
   requiredCollectionView,
@@ -26,6 +29,7 @@ const isIndex = requestedYear === undefined;
 const covers = {
   '2024': { small: cover2024Small, large: cover2024, alt: 'Keyboard with a gold knob and black keycaps' },
   '2025': { small: cover2025Small, large: cover2025, alt: 'Beige keyboard with red Cyrillic legends' },
+  '2026': { small: cover2026Small, large: cover2026, alt: 'Black and white keyboard with three ceramic vessels against a deep blue backdrop' },
 };
 const cover = covers[year as keyof typeof covers];
 const pageCopy = collectionData.copy;
@@ -100,7 +104,7 @@ const timeline = activeMonths.map((month) => {
                 {days.map(([date, keyboards]) => (
                   <li class="recap-date" data-archive-group>
                     <time datetime={date}>{Number(date.slice(8, 10))}</time>
-                    <div class="recap-date-builds kl-gallery-scope"><div class="kl-gallery" data-gallery-role="timeline">
+                    <div class="recap-date-builds kl-gallery-scope"><div {...galleryAttributes('timeline')}>
                       {keyboards.map((keyboard) => {
                         const entry = entryBySlug.get(keyboard.slug);
                         if (!entry) throw new Error(`Keyboard entry is missing: ${keyboard.slug}`);
@@ -184,6 +188,7 @@ const timeline = activeMonths.map((month) => {
   }
   .recap-cover h1 { position: relative; z-index: 1; }
   .recap-cover-2024 img { object-position: 50% 57%; }
+  .recap-cover-2026 img { object-position: 50% 44%; }
   .recap-builds { --timeline-label-width: 5.25rem; --timeline-rule: var(--k-rule); }
   .recap-month { padding-bottom: clamp(26px, 4vw, 52px); }
   .recap-month h2 {

@@ -1,4 +1,5 @@
 ---
+import { galleryAttributes, photoAttributes } from '../../public/ui/gallery.mjs';
 import type { CollectionEntry } from 'astro:content';
 import Lightbox from './Lightbox.astro';
 
@@ -59,14 +60,13 @@ if (portraitColumn && photos.length === 3) {
   }
 }
 ---
-<section class="collage" aria-label="Photos" data-image-gallery style={`aspect-ratio:${aspect}`}>
+<section {...galleryAttributes('media', 'collage')} aria-label="Photos" style={`aspect-ratio:${aspect}`}>
   {photos.map((photo, index) => {
     const { x, y, w, h } = tiles[index];
     const scale = (w / h * aspect) / photo.ratio;
     const allowMargin = !(fillLast && index === photos.length - 1);
     const fit = allowMargin && Math.min(scale, 1 / scale) < 0.80 ? 'contain' : 'cover';
-    return <button type="button" data-ui="media" data-lightbox-open
-      data-full={photo.src} data-alt={photo.alt} aria-label={`Open photo ${index + 1} of ${photos.length}`}
+    return <button {...photoAttributes(photo.src, photo.alt, `Open photo ${index + 1} of ${photos.length}`)}
       style={`left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%`}>
       <img src={photo.src} width={photo.width} height={photo.height} alt={photo.alt}
         style={`object-fit:${fit}`} loading={index === 0 ? 'eager' : 'lazy'} />
@@ -74,9 +74,3 @@ if (portraitColumn && photos.length === 3) {
   })}
 </section>
 <Lightbox />
-<style>
-  .collage { position: relative; margin-block: var(--k-space-6); }
-  .collage button { position: absolute; padding: clamp(1px, .18vw, 3px); box-sizing: border-box; }
-  .collage button:focus-visible { z-index: 1; }
-  .collage img { display: block; width: 100%; height: 100%; }
-</style>

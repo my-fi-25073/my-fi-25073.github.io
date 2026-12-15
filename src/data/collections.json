@@ -834,6 +834,40 @@
       "revision": 1
     },
     {
+      "id": "public-recap-2026",
+      "name": "Recap 2026",
+      "entityKind": "keyboard",
+      "predicate": {
+        "all": [
+          {
+            "field": "status",
+            "operator": "equals",
+            "value": "빌드 완료"
+          },
+          {
+            "field": "lastBuiltAt",
+            "operator": "year",
+            "value": 2026
+          }
+        ]
+      },
+      "sort": [
+        {
+          "field": "lastBuiltAt",
+          "direction": "asc"
+        },
+        {
+          "field": "title",
+          "direction": "asc"
+        }
+      ],
+      "group": {
+        "field": "lastBuiltAt",
+        "unit": "month"
+      },
+      "revision": 1
+    },
+    {
       "id": "public-switches",
       "name": "Switch",
       "entityKind": "switch_product",
@@ -1595,6 +1629,57 @@
       "layout": "timeline",
       "projection": {
         "route": "/recap/2025/",
+        "fields": [
+          "lastBuiltAt",
+          "title",
+          "switches"
+        ]
+      },
+      "eligibility": {
+        "requireImages": true
+      },
+      "revision": 1
+    },
+    {
+      "id": "recap-2026-chart",
+      "queryId": "public-recap-2026",
+      "name": "2026 Count",
+      "layout": "chart",
+      "projection": {
+        "route": "/recap/2026/",
+        "value": "count",
+        "groupBy": "month"
+      },
+      "eligibility": {
+        "requireImages": true
+      },
+      "revision": 1
+    },
+    {
+      "id": "recap-2026-gallery",
+      "queryId": "public-recap-2026",
+      "name": "2026",
+      "layout": "gallery",
+      "projection": {
+        "route": "/recap/2026/",
+        "cardFields": [
+          "title",
+          "layouts",
+          "keycaps"
+        ]
+      },
+      "eligibility": {
+        "requireImages": true
+      },
+      "revision": 1
+    },
+    {
+      "id": "recap-2026-timeline",
+      "queryId": "public-recap-2026",
+      "name": "2026 Timeline",
+      "layout": "timeline",
+      "projection": {
+        "route": "/recap/2026/",
         "fields": [
           "lastBuiltAt",
           "title",

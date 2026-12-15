@@ -1,4 +1,5 @@
 ---
+import { galleryAttributes } from '../../public/ui/gallery.mjs';
 import { getCollection } from 'astro:content';
 import KeyboardCard from './KeyboardCard.astro';
 
@@ -12,7 +13,7 @@ const keyboards = (await getCollection('keyboards')).filter(({ data }) => {
 ---
 {keyboards.length > 0 && <section data-layout-key="used-keyboards" data-layout-default-hidden={initiallyHidden || undefined} hidden={initiallyHidden} class="record-section kl-gallery-scope" aria-label="Used in keyboards">
   <header class="section-heading"><h2>Used in keyboards</h2></header>
-  <div class="kl-gallery" data-gallery-role="relation">
+  <div {...galleryAttributes('relation')}>
     {keyboards.map(({ data }) => <KeyboardCard keyboard={data} headingLevel={3} />)}
   </div>
 </section>}

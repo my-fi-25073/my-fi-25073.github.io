@@ -12,7 +12,7 @@ import {
 import DomainRecordCard from './DomainRecordCard.astro';
 import ArchiveSidebar from './ArchiveSidebar.astro';
 import { switchArchiveRecords, switchModelFamilies } from '../lib/switch-models';
-import { renderBrandMark } from '../../public/ui/gallery.mjs';
+import { galleryAttributes, renderBrandMark } from '../../public/ui/gallery.mjs';
 import { switchManufacturerGroup } from '../../public/ui/switch-groups.mjs';
 
 interface Props {
@@ -94,10 +94,10 @@ const browsingViews = [
               </h2><small>{records.length}</small></summary>
               {id === 'switches' && new Set(records.map(record=>record.footprintType)).size > 1 ? recordsGroupedByField(records,'footprintType',[],'asc').map(subgroup=>(
                 <details class="record-section" open><summary><strong>{subgroup.label ?? 'Unspecified'}</strong><small>{subgroup.records.length}</small></summary>
-                  <div class="gallery-grid kl-gallery" data-gallery-role="archive">{subgroup.records.map(record=><DomainRecordCard record={record} members={record.modelFamily ? families.get(record.modelFamily.slug) : undefined} headingLevel={3} groups={membership(record)} />)}</div>
+                  <div {...galleryAttributes('archive', 'gallery-grid')}>{subgroup.records.map(record=><DomainRecordCard record={record} members={record.modelFamily ? families.get(record.modelFamily.slug) : undefined} headingLevel={3} groups={membership(record)} />)}</div>
                 </details>
               )) :
-              <div class="gallery-grid kl-gallery" data-gallery-role="archive">
+              <div {...galleryAttributes('archive', 'gallery-grid')}>
                 {records.map((record) => (
                   <DomainRecordCard record={record} members={record.modelFamily ? families.get(record.modelFamily.slug) : undefined}
                     headingLevel={label ? 3 : 2} groups={membership(record)} />

@@ -1,6 +1,7 @@
 import type { DomainRecord } from './domain-display';
 export { buildSwitchTuningFields } from '../../public/ui/tuning-fields.mjs';
 import { publicSwitchTuningRoute } from './switch-tuning-route.mjs';
+import { compareTuningDisplayOrder } from '../../public/ui/switch-groups.mjs';
 
 export type SwitchTuning = DomainRecord['tunings'][number];
 
@@ -39,5 +40,5 @@ export function publicSwitchTunings(record: DomainRecord) {
       href,
       tuning,
     };
-  });
+  }).sort((a, b) => compareTuningDisplayOrder(a.tuning, b.tuning));
 }

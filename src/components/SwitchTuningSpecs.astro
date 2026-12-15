@@ -1,4 +1,5 @@
 ---
+import { galleryAttributes } from '../../public/ui/gallery.mjs';
 import DisplayFields from './DisplayFields.astro';
 import ImageGallery from './ImageGallery.astro';
 import { renderTuningComponent, tuningComponentRoleLabels } from '../../public/ui/tuning-components.mjs';
@@ -25,7 +26,7 @@ const specificationImages = tuning.isStock || tuning.isFactoryConfiguration
       <DisplayFields fields={[...(includeProduct ? buildDomainFields(record) : []), ...fields]} variant="detail" textFootprint />
     </div>
     {components.length > 0 && <section class="record-section kl-gallery-scope" aria-label="Components" data-layout-key="tuning-components">
-      <div class="kl-gallery" data-gallery-role="relation">
+      <div {...galleryAttributes('relation')}>
         {components.map(component => <section class="k-tuning-component" data-layout-key={`component-${component.role}`}><h2>{tuningComponentRoleLabels[component.role]}</h2><Fragment set:html={renderTuningComponent(component)} /></section>)}
       </div>
     </section>}
