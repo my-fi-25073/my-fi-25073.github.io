@@ -4,24 +4,30 @@ import ImageGallery from './ImageGallery.astro';
 import { tuningComponentRoleLabels } from '../../public/ui/tuning-components.mjs';
 import { buildSwitchTuningFields, type SwitchTuning } from '../lib/switch-tuning-display';
 import { buildDomainFields, type DomainRecord } from '../lib/domain-display';
-interface Props { record: DomainRecord; tuning: SwitchTuning; title: string; modelTitle?: string; }
-const { record, tuning, title, modelTitle } = Astro.props;
+interface Props { record: DomainRecord; tuning: SwitchTuning; title: string; origin?: {name:string;keyboard:string}; modelTitle?: string; }
+const { record, tuning, title, origin, modelTitle } = Astro.props;
 const fields = buildSwitchTuningFields(tuning);
 const details = tuning.detailImageIndexes?.map(index => tuning.images[index]) ?? tuning.images;
-const photos = details.length ? details : tuning.sharedCover ? [tuning.sharedCover] : record.images;
+const donor = origin && tuning.donorImageIndex !== undefined ? tuning.images[tuning.donorImageIndex] : undefined;
+const photos = details.length ? details.filter(image => image !== donor) : tuning.sharedCover ? [tuning.sharedCover] : record.images;
 const components = (tuning.components ?? []).filter(c => c.role !== 'spring' || !fields.some(f => f.key === 'spring'));
 const roles = components.map(c => c.role);
 const specifications = tuning.isStock || tuning.isFactoryConfiguration ? tuning.specificationImages ?? [] : [];
+const gallery = [...photos, ...specifications];
 ---
-<div class:list={['switch-overview',{ standalone:modelTitle, pictured:photos.length }]}>
-  {photos.length > 0 && <div class="switch-photos" data-layout-key="tuning-photos"><ImageGallery images={photos} label={title} /></div>}
+<div class:list={['switch-overview',{ standalone:modelTitle, pictured:gallery.length }]}>
+  {gallery.length > 0 && <div class="switch-photos" data-layout-key="tuning-photos"><ImageGallery images={gallery} label={title} thumbnails /></div>}
   {modelTitle && <header class="detail-header">
     <h1>{modelTitle}</h1>
     <DisplayFields fields={buildDomainFields(record)} variant="detail" textFootprint/>
   </header>}
   <div class="specs">
-    <div class="setup"><h2 data-tuning-label>{tuning.label}</h2><span>Tuning Specs</span></div>
-    {tuning.donorDescription && <p>{tuning.donorDescription}</p>}
+    {origin && <div class="origin">
+      {donor && <div class="donor"><ImageGallery images={[donor]} label={origin.keyboard} compact /></div>}
+      <div><strong>{origin.name}</strong><div>{origin.keyboard}</div></div>
+    </div>}
+    <div class="setup"><h2 data-tuning-label>{title}</h2><span>Tuning Specs</span></div>
+    {!origin && tuning.donorDescription && <p>{tuning.donorDescription}</p>}
     <DisplayFields fields={fields.filter(f => {
       if (f.key === 'lubrication') return !roles.includes('stem_lubricant') || !roles.includes('spring_lubricant');
       if (f.key === 'stemLubrication') return !roles.includes('stem_lubricant');
@@ -33,9 +39,11 @@ const specifications = tuning.isStock || tuning.isFactoryConfiguration ? tuning.
     </dl>}
   </div>
 </div>
-{specifications.length > 0 && <ImageGallery images={specifications} label={record.title + ' Stock specifications'} compact />}
 <style>
   .switch-overview { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:clamp(18px,3vw,48px); align-items:start }
+  .origin { display:flex; align-items:center; gap:12px; font-size:13px; line-height:1.5; color:var(--k-muted); margin-bottom:16px }
+  .origin strong { font-size:16px; color:var(--k-ink) }
+  .donor { width:26%; flex:none; max-width:108px }
   .setup { display:flex; justify-content:space-between; align-items:baseline; gap:12px }
   .setup span { font-size:12px; color:var(--k-muted); flex:none }
   .switch-photos { width:100% }
@@ -54,6 +62,15 @@ const specifications = tuning.isStock || tuning.isFactoryConfiguration ? tuning.
   .components div { display:grid; grid-template-columns:34% 1fr; gap:10px; padding:5px 0 }
   dt { color:var(--k-muted) }
   dd { margin:0 }
+  @media(min-width:760px) and (max-width:1099px) {
+    .switch-overview:not(.standalone) .specs :global(.display-field) { padding:6px 0 }
+    .switch-overview:not(.standalone) .specs :global(.display-field:is([data-field="spring"],[data-field="spring_type"])) {
+      display:flex; gap:8px; align-items:baseline; flex-wrap:wrap;
+    }
+    .switch-overview:not(.standalone) h2 { margin-bottom:8px }
+    .components { margin-top:6px }
+    .components div { padding:3px 0 }
+  }
   @media(max-width:759px) {
     .switch-overview { grid-template-columns:minmax(0,1fr) }
     .switch-photos { max-width:21rem }

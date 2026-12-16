@@ -29,7 +29,7 @@ function comparison(build: typeof keyboards[number]['data']['build']) {
     {record.scene&&<PcbView both={!keyboards.length} model={record.scene.file} title={record.title}/>}
     {record.description&&<p class="pcb-description">{record.description}</p>}
     {keyboards.length > 0 && <section class="record-section kl-gallery-scope">
-      <header class="section-heading"><h2>Used in keyboards</h2></header>
+      <header class="section-heading"><h2>Used in keyboards <small>{keyboards.length}</small></h2></header>
       <DisplayFields fields={shared} variant="detail"/>
       <div {...galleryAttributes('relation', keyboards.length === 1 ? 'pcb-builds single' : 'pcb-builds')}>
         {keyboards.map(({data}) => <KeyboardCard keyboard={data} comparison={comparison(data.build)} headingLevel={3} />)}

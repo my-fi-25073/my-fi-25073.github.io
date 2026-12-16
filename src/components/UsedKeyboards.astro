@@ -12,7 +12,7 @@ const keyboards = (await getCollection('keyboards')).filter(({ data }) => {
 }).sort((a, b) => a.data.title.localeCompare(b.data.title));
 ---
 {keyboards.length > 0 && <section data-layout-key="used-keyboards" class="record-section kl-gallery-scope" aria-label="Used in keyboards">
-  <header class="section-heading"><h2>Used in keyboards</h2></header>
+  <header class="section-heading"><h2>Used in keyboards {kind === 'keycap' && <small>{keyboards.length}</small>}</h2></header>
   <div {...galleryAttributes('relation',kind === 'switch' ? 'switch-usage' : '')}>
     {keyboards.map(({ data }) => <KeyboardCard keyboard={data} headingLevel={3} />)}
   </div>

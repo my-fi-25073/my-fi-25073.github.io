@@ -1,8 +1,9 @@
 import type { DomainRecord } from './domain-display';
-export { buildSwitchTuningFields } from '../../public/ui/tuning-fields.mjs';
+import { buildSwitchTuningFields } from '../../public/ui/tuning-fields.mjs';
 import { publicSwitchTuningRoute } from './switch-tuning-route.mjs';
 import { compareTuningDisplayOrder } from '../../public/ui/switch-groups.mjs';
 
+export { buildSwitchTuningFields };
 export type SwitchTuning = DomainRecord['tunings'][number];
 
 export function switchCoverImage(record: DomainRecord | SwitchTuning) {
@@ -25,7 +26,7 @@ function tuningLabel(tuning: SwitchTuning) {
 
 export function publicSwitchTunings(record: DomainRecord) {
   const keys = new Set<string>();
-  return record.tunings.map((tuning, index) => {
+  const entries = record.tunings.map((tuning, index) => {
     const sources = tuning.images.flatMap((image) => image.variants.map(({ src }) => src));
     const ownerDigest = sources.length ? tuningOwnerDigest.exec(sources[0])?.[1] : null;
     if (sources.length && (!ownerDigest || sources.some((src) => tuningOwnerDigest.exec(src)?.[1] !== ownerDigest))) {
@@ -41,4 +42,18 @@ export function publicSwitchTunings(record: DomainRecord) {
       tuning,
     };
   }).sort((a, b) => compareTuningDisplayOrder(a.tuning, b.tuning));
+
+  // Only this pair has a confirmed shared vintage identity.
+  const factory = record.slug === 'cherry-vintage' && entries.find(entry => entry.key === '0decc83afdf9');
+  const tuned = factory && entries.find(entry => entry.key === '3256169a5295');
+  const source = factory && tuned && factory.tuning.donorDescription
+    && factory.tuning.donorDescription === tuned.tuning.donorDescription
+    ? { name: factory.label, keyboard: factory.tuning.donorDescription } : undefined;
+  return entries.map(entry => {
+    const origin = entry === factory || entry === tuned ? source : undefined;
+    const setting = origin && entry === factory ? buildSwitchTuningFields(entry.tuning)
+      .filter(field => field.key === 'bottom_out_force' || field.key === 'lubrication')
+      .map(field => field.value).join(' · ') : entry.label;
+    return { ...entry, origin, setting: setting || entry.label };
+  });
 }

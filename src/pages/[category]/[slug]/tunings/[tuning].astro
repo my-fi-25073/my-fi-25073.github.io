@@ -12,9 +12,9 @@ import {
 
 export async function getStaticPaths() {
   const entries = await getCollection('records');
-  return entries.flatMap(({ data: record }) => publicSwitchTunings(record).map(({ key, label, tuning }) => ({
+  return entries.flatMap(({ data: record }) => publicSwitchTunings(record).map(({ key, setting, origin, tuning }) => ({
     params: { category: 'switches', slug: record.slug, tuning: key },
-    props: { productTitle: record.modelFamily?.title ?? record.title, productSlug: record.modelFamily?.slug ?? record.slug, label, tuning, record },
+    props: { productTitle: record.modelFamily?.title ?? record.title, productSlug: record.modelFamily?.slug ?? record.slug, label: setting, origin, tuning, record },
   })));
 }
 
@@ -23,10 +23,11 @@ interface Props {
   productTitle: string;
   productSlug: string;
   label: string;
+  origin?: {name:string;keyboard:string};
   tuning: SwitchTuning;
 }
 
-const { productTitle, productSlug, label, tuning, record } = Astro.props;
+const { productTitle, productSlug, label, origin, tuning, record } = Astro.props;
 const tuningHref = `/switches/${record.slug}/tunings/${Astro.params.tuning}/`;
 const multiple = !!record.modelFamily || record.tunings.length > 1;
 const title = productTitle === label ? label : `${productTitle} · ${label}`;
@@ -41,7 +42,7 @@ const title = productTitle === label ? label : `${productTitle} · ${label}`;
       </a>
     </header>
 
-    <SwitchTuningSpecs {record} {tuning} {title} modelTitle={productTitle} />
+    <SwitchTuningSpecs {record} {tuning} title={label} {origin} modelTitle={productTitle} />
     <UsedKeyboards kind="switch" componentHrefs={[tuningHref]} />
     <div class="diagrams"><SwitchDiagrams {record}/></div>
   </article>

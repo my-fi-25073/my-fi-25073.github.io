@@ -9,7 +9,7 @@ const { seriesSlug, kits } = Astro.props;
 const only = kits.length === 1 ? kits[0] : null;
 ---
 {kits.length > 0 && <section class="kit-gallery-section record-section kl-gallery-scope" aria-label="Kits">
-  <header class="section-heading"><h2>{only ? 'Kit' : 'Kits'}</h2></header>
+  <header class="section-heading"><h2>{only ? 'Kit' : 'Kits'} <small>{kits.length}</small></h2></header>
   {only ? <div id={only.slug}>
     <h3><a class="k-link" href={kitPath(seriesSlug, only.slug)}>{only.title}</a></h3>
     {only.kittingTypes.length > 0 && <p>{only.kittingTypes.join(' · ')}</p>}

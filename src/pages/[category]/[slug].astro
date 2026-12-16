@@ -57,19 +57,22 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
       <section data-generation aria-label={label} hidden={tunings[0]?.href !== first}>
         {choices.length !== 1 && <p class="identity">{buildDomainFields(product).map(f => f.value).join(' · ')}</p>}
         <div style={`--list-space:${Math.min(tunings.length, 16)*3.2}rem`} class:list={['workspace',{multiple:choices.length > 1}]}>
-          {choices.length > 1 && <aside class="kl-gallery-scope" aria-label="Tunings">
+          {choices.length > 1 && <aside class="kl-gallery-scope" aria-label="Tunings" style={`--tuning-count:${tunings.length}`}>
             <div {...galleryAttributes('relation','tuning-list')}>
-              {tunings.map(({ label, href, tuning }) => <Fragment set:html={renderGalleryCard({
-                title:label, href, kind:'switch', linkAttributes:{'data-choice':href},
-                image:galleryImage(tuning.donorImageIndex !== undefined ? tuning.images[tuning.donorImageIndex] : switchCoverImage(tuning) ?? tuning.images[0], 'switch'),
-                insetImage:tuning.donorImageIndex !== undefined ? galleryImage(tuning.images.find((_,i) => i !== tuning.donorImageIndex),'switch') : null,
-                metadata:[{value:tuning.donorDescription}], placeholderLogo:galleryImage(placeholderLogo,'vendor'),
-              })} />)}
+              {tunings.map(({ setting, href, tuning, origin }, index) => <>
+                {origin && origin !== tunings[index - 1]?.origin && <header class="origin"><h3>{origin.name}</h3>{origin.keyboard}</header>}
+                <Fragment set:html={renderGalleryCard({
+                  title:setting, href, kind:'switch', linkAttributes:{'data-choice':href},
+                  image:galleryImage(tuning.donorImageIndex !== undefined ? tuning.images[tuning.donorImageIndex] : switchCoverImage(tuning) ?? tuning.images[0], 'switch'),
+                  insetImage:tuning.donorImageIndex !== undefined ? galleryImage(tuning.images.find((_,i) => i !== tuning.donorImageIndex),'switch') : null,
+                  metadata:origin ? [] : [{value:tuning.donorDescription}], placeholderLogo:galleryImage(placeholderLogo,'vendor'),
+                })} />
+              </>)}
             </div>
           </aside>}
           <div>
-            {tunings.map(({label,href,tuning}) => <div data-detail={href} hidden={href !== first}>
-              <SwitchTuningSpecs record={product} tuning={tuning} title={label} modelTitle={choices.length === 1 ? title : undefined} />
+            {tunings.map(({setting,origin,href,tuning}) => <div data-detail={href} hidden={href !== first}>
+              <SwitchTuningSpecs record={product} tuning={tuning} title={setting} {origin} modelTitle={choices.length === 1 ? title : undefined} />
               <UsedKeyboards kind="switch" componentHrefs={[href]} />
             </div>)}
             {!tunings.length && <ImageGallery images={product.images} label={title} compact />}
@@ -121,6 +124,8 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
   narrow.addEventListener('change', () => requestAnimationFrame(selectTuning));
 </script>
 <style>
+  .origin { font-size:13px; color:var(--k-muted); padding:0 0 12px; line-height:1.5 }
+  .origin h3 { font-size:16px; margin:0 0 6px; color:var(--k-ink) }
   .generations { flex-wrap:wrap; gap:0 24px }
   [data-generation] { padding-top:16px }
   .identity { color:var(--k-muted); margin:0 0 24px }
@@ -135,6 +140,12 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
     .diagrams { grid-template-columns:repeat(2,minmax(0,1fr)) }
     .multiple > div { display:flex; flex-direction:column; gap:22px }
     .multiple .diagrams { margin-top:auto }
+  }
+  @media(min-width:760px) and (max-width:1099px) {
+    .identity { margin-bottom:12px }
+    .multiple > div { gap:12px }
+    .multiple :global(.record-section) { margin-top:8px }
+    .multiple :global(.section-heading + .switch-usage) { margin-top:8px }
   }
   @media(min-width:1100px) {
     .workspace:not(.multiple) > div:has(.record-section) { display:grid; grid-template-columns:1fr 2fr; gap:36px }

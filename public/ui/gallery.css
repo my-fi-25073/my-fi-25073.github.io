@@ -3,6 +3,8 @@
 html.has-lightbox { overflow: hidden; }
 .image-gallery figure { min-width: 0; margin: 0; overflow: hidden; border-radius: var(--k-radius); background: var(--k-surface); }
 .image-gallery .editor-image { border: var(--k-border-width) solid var(--k-rule); border-radius: var(--k-radius); }
+.image-gallery.with-thumbnails { --k-gallery-columns:repeat(auto-fill,minmax(min(100%,64px),1fr)); gap:8px }
+.image-gallery.with-thumbnails figure:not(.is-featured) { max-width:88px }
 .image-gallery figure.is-featured { grid-column: 1 / -1; }
 .image-gallery-button { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
 .image-gallery-button:focus-visible { outline-offset: -4px; }
@@ -199,6 +201,11 @@ html.has-lightbox { overflow: hidden; }
 .tuning-list .kl-card-fields { font-size:12px }
 @media(min-width:760px) {
   .kl-gallery.tuning-list { position:absolute; inset:0; max-height:none }
+  .tuning-list:not(:has(header)) {
+    grid-auto-rows:minmax(max-content,min(4rem,calc(100% / var(--tuning-count))));
+    align-items:stretch;
+  }
+  .tuning-list .kl-card-link { height:100% }
 }
 .kl-gallery.pcb-builds { --k-gallery-columns:repeat(auto-fit,minmax(min(100%,156px),1fr)); gap:20px }
 @media(min-width:880px) { .pcb-builds:not(.single) { --k-gallery-columns:repeat(auto-fit,minmax(min(100%,max(155px,calc((100% - 80px)/5))),1fr)) } }

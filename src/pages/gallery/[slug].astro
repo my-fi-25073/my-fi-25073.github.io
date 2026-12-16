@@ -25,16 +25,19 @@ const { entry } = Astro.props;
 const gallery = entry.data;
 const seriesImages = gallery.images;
 const seriesHref = `/gallery/${gallery.slug}/`;
-const detailFields = buildSeriesFields(gallery, galleryDisplay.seriesDetail);
+const fields = buildSeriesFields(gallery, galleryDisplay.seriesDetail);
+const sleeve = fields.find(field => field.key === 'sleeveStatus');
+const detailFields = fields.filter(field => field !== sleeve);
 ---
 
 <SiteLayout title={gallery.title}>
   <article class="detail shell">
     <section class="series-overview" aria-label="Series information">
       {seriesImages.length > 0 && <div class="sleeve"><ImageGallery images={seriesImages} label={gallery.title} kind="keycap" singlePreview /></div>}
-    <header class="detail-header">
-      <h1>{gallery.title}</h1>
-    </header>
+      <header class="detail-header">
+        <h1>{gallery.title}</h1>
+        {sleeve && <span>{sleeve.value}</span>}
+      </header>
 
       <DisplayFields fields={detailFields} variant="detail" />
     </section>
@@ -45,10 +48,11 @@ const detailFields = buildSeriesFields(gallery, galleryDisplay.seriesDetail);
 </SiteLayout>
 <style>
   .series-overview { display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px 28px; align-items:center; margin-top:32px }
-  .detail-header { padding:0 }
+  .detail-header { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 16px; padding:0 }
+  .detail-header span { font-size:14px; color:var(--k-muted) }
   .sleeve { width:clamp(5rem,16vw,12rem); grid-row:span 2 }
-  .series-overview :global(dl.display-fields.is-detail) { grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr)); border-bottom:0 }
-  @media(max-width:700px) {
+  .series-overview :global(dl.display-fields.is-detail) { grid-template-columns:repeat(6,minmax(0,1fr)); gap:0 clamp(8px,1vw,16px); border-bottom:0 }
+  @media(max-width:860px) {
     .sleeve { grid-row:auto; width:22vw }
     .series-overview { gap:12px }
     .series-overview :global(dl.display-fields.is-detail) { grid-column:1/-1; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 10px }

@@ -5,14 +5,15 @@ interface Props {
   images: CollectionEntry<'gallery'>['data']['images'];
   label: string;
   compact?: boolean;
+  thumbnails?: boolean;
   singlePreview?: boolean;
   kind?: string;
 }
-const { images, label, singlePreview, compact = false, kind = 'switch' } = Astro.props;
+const { images, label, thumbnails, singlePreview, compact = false, kind = 'switch' } = Astro.props;
 ---
 {images.length > 0 && (
   <div class="kl-gallery-scope">
-  <div {...galleryAttributes('media', compact ? 'image-gallery is-compact' : 'image-gallery', kind === 'keyboard' ? 'three-columns' : '')} role="group" aria-label={label}>
+  <div {...galleryAttributes('media', thumbnails ? 'image-gallery with-thumbnails' : compact ? 'image-gallery is-compact' : 'image-gallery', kind === 'keyboard' ? 'three-columns' : '')} role="group" aria-label={label}>
     {images.map((item, index) => {
       const full = item.variants.toSorted((a, b) => b.width - a.width)[0];
       const sourceDigest = full.src.match(/-([a-f0-9]{12})-\d+\.(?:webp|avif)$/u)?.[1];
