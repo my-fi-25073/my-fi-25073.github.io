@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import SwitchDiagrams from '../../../../components/SwitchDiagrams.astro';
 import SwitchTuningSpecs from '../../../../components/SwitchTuningSpecs.astro';
 import Lightbox from '../../../../components/Lightbox.astro';
 import UsedKeyboards from '../../../../components/UsedKeyboards.astro';
@@ -26,27 +27,29 @@ interface Props {
 }
 
 const { productTitle, productSlug, label, tuning, record } = Astro.props;
+const tuningHref = `/switches/${record.slug}/tunings/${Astro.params.tuning}/`;
+const multiple = !!record.modelFamily || record.tunings.length > 1;
 const title = productTitle === label ? label : `${productTitle} · ${label}`;
 
 ---
 
 <SiteLayout title={title}>
   <article class="detail shell">
-    <header class="detail-header">
-      <a class="switch-product-link" href={`/switches/${productSlug}/`}>
-        <span aria-hidden="true">←</span> {productTitle}
+    <header>
+      <a class="switch-product-link" href={`/switches/${productSlug}/` + (multiple ? '?tuning=' + encodeURIComponent(tuningHref) : '')}>
+        <span aria-hidden="true">←</span> {multiple ? 'All tunings' : 'Switch overview'}
       </a>
-      <h1>{label}</h1>
-      {tuning.donorDescription && <p class="switch-product-link">{tuning.donorDescription}</p>}
     </header>
 
-    <SwitchTuningSpecs {record} {tuning} {title} includeProduct />
-    <UsedKeyboards kind="switch" componentHrefs={[`/switches/${record.slug}/tunings/${Astro.params.tuning}/`]} />
+    <SwitchTuningSpecs {record} {tuning} {title} modelTitle={productTitle} />
+    <UsedKeyboards kind="switch" componentHrefs={[tuningHref]} />
+    <div class="diagrams"><SwitchDiagrams {record}/></div>
   </article>
   <Lightbox />
 </SiteLayout>
 
 <style>
+  .diagrams { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:24px; margin-top:32px }
   .switch-product-link {
     display: inline-flex;
     align-items: center;

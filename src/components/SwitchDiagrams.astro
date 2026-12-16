@@ -1,0 +1,15 @@
+---
+import FootprintView from './FootprintView.astro';
+import { switchExampleUrl } from '../../public/ui/switch-action/profiles.mjs';
+import type { DomainRecord } from '../lib/domain-display';
+interface Props { record: DomainRecord }
+const {record} = Astro.props;
+const example = switchExampleUrl(record.switchTypes,record.title);
+---
+{example && <section><h2>Switch action</h2><iframe class="k-switch-action-frame" src={example} title="Switch mechanism example" loading="lazy"></iframe></section>}
+{record.footprintType && record.footprintType !== 'None' && <section><h2>Footprint</h2><FootprintView name={record.footprintType}/></section>}
+<style>
+  section { min-width:0 }
+  h2 { margin:0; font-size:18px }
+  section :global(span) { display:inline-block; font-size:13px; color:var(--k-muted); margin-block:4px }
+</style>

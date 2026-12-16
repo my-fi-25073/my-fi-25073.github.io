@@ -9,7 +9,9 @@ export interface BuildComponentPresentation {
   href?: string;
   cover?: BuildComponentCover;
   placeholderLogo?: BuildComponentCover;
+  seriesTitle?: string;
   productTitle?: string;
+  tuningHref?: string;
   tuningLabel?: string;
   fields?: DisplayField[];
 }
@@ -36,7 +38,7 @@ export async function loadBuildComponentCoverResolver() {
     const href = `/gallery/${gallery.slug}/`;
     components.set(href, { cover: gallery.images[0] });
     for (const kit of gallery.kits) {
-      components.set(`${href}#${kit.slug}`, { href: kitPath(gallery.slug, kit.slug), cover: kit.images[0] });
+      components.set(`${href}#${kit.slug}`, { href: kitPath(gallery.slug, kit.slug), seriesTitle: gallery.title, cover: kit.images[0] });
     }
   }
   for (const { data: record } of switches) {
@@ -45,6 +47,8 @@ export async function loadBuildComponentCoverResolver() {
       const productTitle = record.title.trim();
       const repeatedName = productTitle === label || productTitle.endsWith(' ' + label);
       components.set(href, {
+        href: `/switches/${record.modelFamily?.slug ?? record.slug}/` + (record.modelFamily || record.tunings.length > 1 ? '?tuning=' + encodeURIComponent(href) : ''),
+        tuningHref: href,
         cover: switchCoverImage(tuning),
         placeholderLogo: record.manufacturerLogo,
         productTitle,

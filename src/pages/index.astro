@@ -5,9 +5,8 @@ import ThemeToggle from '../components/ThemeToggle.astro';
 import smallHero from '../assets/keylog-hero-800.avif';
 import mediumHero from '../assets/keylog-hero-1600.avif';
 import largeHero from '../assets/keylog-hero-2400.avif';
-import { projectSections } from '../lib/site-sections.mjs';
 
-const archiveIds = ['keyboards', 'keycaps', 'switches', 'recap'];
+const archiveIds = ['keyboards', 'keycaps', 'switches', 'pcbs', 'photolog', 'recap'];
 const archives = archiveIds.map((id) => {
   const item = collectionData.navigation.find((entry) => entry.id === id);
   if (!item) throw new Error(`Missing Home navigation for ${id}`);
@@ -36,9 +35,6 @@ const sources = [smallHero, mediumHero, largeHero]
           <strong>{label}</strong><span aria-hidden="true">↗</span>
         </a>
       ))}
-    </nav>
-    <nav class="home-directory home-projects" aria-label="Projects and logs">
-      {projectSections.map(({href,label})=>(<a href={href}><strong>{label}</strong><span aria-hidden="true">↗</span></a>))}
     </nav>
   </div>
 </SiteLayout>
@@ -79,7 +75,7 @@ const sources = [smallHero, mediumHero, largeHero]
   }
   .home-directory {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0 24px;
     margin-top: 18px;
     border-bottom: 1px solid var(--k-rule);
@@ -92,7 +88,7 @@ const sources = [smallHero, mediumHero, largeHero]
     min-height: 82px;
     padding-inline: 3px;
   }
-  .home-projects { margin-top:0; }
+  .home-directory a:nth-child(-n+3) { border-bottom: 1px solid var(--k-rule); }
   .home-directory a > span:last-child { color: var(--k-muted); }
   .home-directory strong { font-size: clamp(1.05rem, 1.8vw, 1.45rem); font-weight: 660; letter-spacing: -.035em; }
   @media (max-width: 680px) {
@@ -100,8 +96,9 @@ const sources = [smallHero, mediumHero, largeHero]
     .home-cover { min-height: clamp(390px, 66svh, 570px); }
     .home-cover img { object-position: 48% center; }
     .home-cover h1 { font-size: clamp(4.25rem, 13vw, 7rem); }
-    .home-directory { grid-template-columns: 1fr 1fr; gap: 0 12px; margin-top: 8px; }
-    .home-directory a { min-height: 62px; gap: 8px; }
-    .home-directory a:nth-child(-n+2) { border-bottom: 1px solid var(--k-rule); }
+    .home-directory { grid-template-columns: 1fr 1fr; column-gap: 10px; margin-top: 8px; }
+    .home-directory a { min-height: 62px; gap: 4px; padding-inline: 0; }
+    .home-directory a:nth-child(-n+4) { border-bottom: 1px solid var(--k-rule); }
+    .home-directory strong { font-size: clamp(.8rem, 4vw, 1.05rem); }
   }
 </style>

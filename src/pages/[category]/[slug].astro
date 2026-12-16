@@ -1,6 +1,6 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
-import DisplayFields from '../../components/DisplayFields.astro';
+import SwitchDiagrams from '../../components/SwitchDiagrams.astro';
 import ImageGallery from '../../components/ImageGallery.astro';
 import Lightbox from '../../components/Lightbox.astro';
 import UsedKeyboards from '../../components/UsedKeyboards.astro';
@@ -28,25 +28,22 @@ const { records, family } = Astro.props;
 const record = records[0];
 if (!family && record.modelFamily) return Astro.redirect(`/switches/${record.modelFamily.slug}/`);
 const title = family ? record.modelFamily!.title : record.title;
-const fields = family ? [
-  ...['manufacturer','footprintType','switchTypes'].flatMap(key => {
-    const values = [...new Set(records.flatMap(item => key === 'manufacturer' ? item.manufacturers??(item.manufacturer?[item.manufacturer]:[]) : key === 'footprintType' ? item.footprintType ? [item.footprintType] : [] : item.switchTypes))];
-    const label = {manufacturer:'Manufacturer',footprintType:'Footprint',switchTypes:'Type'}[key]!;
-    return key === 'footprintType' ? values.map(value => ({key,label,value})) : values.length ? [{key,label,value:values.join(' · ')}] : [];
-  }),
-] : buildDomainFields(record);
 const sections = records.map((product) => ({
   product,
   placeholderLogo: product.manufacturerLogo,
   label: family ? product.modelFamily!.variantLabel : 'Tuning Specs',
   tunings: publicSwitchTunings(product),
 }));
+const choices = sections.flatMap(section => section.tunings);
+const first = choices[0]?.href;
 const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing: 'Top housing' };
 ---
 <SiteLayout title={title}>
   <article class="detail shell">
-    <header class="detail-header"><h1>{title}</h1></header>
-    {fields.length > 0 && <DisplayFields fields={fields} variant="detail" switchTitle={title} />}
+    {choices.length !== 1 && <header class="detail-header"><h1>{title}</h1></header>}
+    <div class="generations k-tabs" aria-label="Generations" hidden={!family}>
+      {sections.map(({label,tunings}) => <button class="k-tab" data-ui="navigation" data-choice={tunings[0]?.href} disabled={!tunings.length} aria-pressed={!!tunings.length && tunings[0].href === first}>{label} · {tunings.length}</button>)}
+    </div>
     {!family && record.parts.length > 0 && (
       <section aria-label="Franken components">
         <h2>Franken</h2>
@@ -56,26 +53,93 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
         })}</dl>
       </section>
     )}
-    {sections.map(({ product, label, tunings, placeholderLogo }) => tunings.length > 0 && (
-      <section class="record-section switch-tunings kl-gallery-scope" aria-label={label}>
-        <div class="section-heading"><h2>{label}</h2></div>
-        {tunings.length === 1 && !tunings[0].tuning.donorDescription ? <>
-          <h3>{tunings[0].label}</h3>
-          {tunings[0].tuning.donorDescription && <p>{tunings[0].tuning.donorDescription}</p>}
-          <SwitchTuningSpecs record={product} tuning={tunings[0].tuning} title={tunings[0].label} />
-        </> : <ul {...galleryAttributes('archive')}>
-          {tunings.map(({ label, href, tuning }) => <li set:html={renderGalleryCard({
-            title: label, href, kind: 'switch', image: galleryImage(tuning.donorImageIndex !== undefined ? tuning.images[tuning.donorImageIndex] : switchCoverImage(tuning) ?? tuning.images[0], 'switch'),
-            insetImage: tuning.donorImageIndex !== undefined ? galleryImage(tuning.images.find((_, i) => i !== tuning.donorImageIndex), 'switch') : null,
-            metadata: [{ value: tuning.donorDescription }],
-            placeholderLogo: galleryImage(placeholderLogo, 'vendor'),
-          })} />)}
-        </ul>}
-        {product.specificationImages?.length && <section aria-label="Stock specifications"><h3>Stock specifications</h3><ImageGallery images={product.specificationImages} label={product.title} compact /></section>}
+    {sections.map(({ product, label, tunings, placeholderLogo }) => (tunings.length > 0 || !family) && (
+      <section data-generation aria-label={label} hidden={tunings[0]?.href !== first}>
+        {choices.length !== 1 && <p class="identity">{buildDomainFields(product).map(f => f.value).join(' · ')}</p>}
+        <div style={`--list-space:${Math.min(tunings.length, 16)*3.2}rem`} class:list={['workspace',{multiple:choices.length > 1}]}>
+          {choices.length > 1 && <aside class="kl-gallery-scope" aria-label="Tunings">
+            <div {...galleryAttributes('relation','tuning-list')}>
+              {tunings.map(({ label, href, tuning }) => <Fragment set:html={renderGalleryCard({
+                title:label, href, kind:'switch', linkAttributes:{'data-choice':href},
+                image:galleryImage(tuning.donorImageIndex !== undefined ? tuning.images[tuning.donorImageIndex] : switchCoverImage(tuning) ?? tuning.images[0], 'switch'),
+                insetImage:tuning.donorImageIndex !== undefined ? galleryImage(tuning.images.find((_,i) => i !== tuning.donorImageIndex),'switch') : null,
+                metadata:[{value:tuning.donorDescription}], placeholderLogo:galleryImage(placeholderLogo,'vendor'),
+              })} />)}
+            </div>
+          </aside>}
+          <div>
+            {tunings.map(({label,href,tuning}) => <div data-detail={href} hidden={href !== first}>
+              <SwitchTuningSpecs record={product} tuning={tuning} title={label} modelTitle={choices.length === 1 ? title : undefined} />
+              <UsedKeyboards kind="switch" componentHrefs={[href]} />
+            </div>)}
+            {!tunings.length && <ImageGallery images={product.images} label={title} compact />}
+            <div class="diagrams"><SwitchDiagrams record={product}/></div>
+            {!!product.specificationImages?.length && <section aria-label="Stock specifications"><h3>Stock specifications</h3><ImageGallery images={product.specificationImages} label={product.title} compact /></section>}
+          </div>
+        </div>
       </section>
     ))}
-    {!family && record.tunings.length === 0 && <div class="switch-photos"><ImageGallery images={record.images} label={title} compact /></div>}
-    <UsedKeyboards initiallyHidden={family} kind="switch" componentHrefs={sections.flatMap(section => section.tunings.map(t => t.href))} />
+    <p data-invalid hidden role="alert">This tuning is unavailable. <a class="k-link" href={Astro.url.pathname}>View all tunings</a></p>
   </article>
   <Lightbox />
 </SiteLayout>
+<script>
+  const panels = [...document.querySelectorAll<HTMLElement>('[data-detail]')];
+  const controls = [...document.querySelectorAll<HTMLElement>('[data-choice]')];
+  function selectTuning() {
+    const href = new URL(location.href).searchParams.get('tuning') ?? panels[0]?.dataset.detail;
+    const selected = panels.find(panel => panel.dataset.detail === href);
+    document.querySelector<HTMLElement>('[data-invalid]')!.hidden = href === undefined || !!selected;
+    for (const panel of panels) panel.hidden = panel !== selected;
+    for (const section of document.querySelectorAll<HTMLElement>('[data-generation]')) {
+      section.hidden = href !== undefined && !section.contains(selected ?? null);
+    }
+    for (const control of controls) {
+      if (control instanceof HTMLButtonElement) {
+        const target = panels.find(panel => panel.dataset.detail === control.dataset.choice);
+        control.setAttribute('aria-pressed',String(!!target?.closest('[data-generation]')?.contains(selected ?? null)));
+      } else if (control.dataset.choice === href) {
+        control.setAttribute('aria-current','true');
+        const list = control.closest('.tuning-list')!;
+        const offset = control.getBoundingClientRect().top - list.getBoundingClientRect().top;
+        if (offset < 0 || offset + control.offsetHeight > list.clientHeight) list.scrollTop += offset;
+      } else control.removeAttribute('aria-current');
+    }
+  }
+  for (const control of controls) control.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (control.matches('[aria-current],[aria-pressed=true]')) return;
+    const url = new URL(location.href);
+    url.searchParams.set('tuning',control.dataset.choice!);
+    history.pushState(null,'',url);
+    selectTuning();
+  });
+  window.addEventListener('popstate',selectTuning);
+  selectTuning();
+  const narrow = matchMedia('(max-width:759px)');
+  narrow.addEventListener('change', () => requestAnimationFrame(selectTuning));
+</script>
+<style>
+  .generations { flex-wrap:wrap; gap:0 24px }
+  [data-generation] { padding-top:16px }
+  .identity { color:var(--k-muted); margin:0 0 24px }
+
+  .workspace,.diagrams { display:grid; grid-template-columns:minmax(0,1fr); gap:24px }
+  aside { position:relative; min-width:0 }
+  .diagrams { margin-top:28px }
+  .multiple [data-detail]:not(:has(.record-section))::after { content:'No linked keyboards'; display:block; margin-top:20px; color:var(--k-muted); font-size:14px }
+  .workspace :global(.record-section) { margin-top:20px }
+  @media(min-width:760px) {
+    .multiple { grid-template-columns:clamp(180px,22%,222px) minmax(0,1fr); min-height:var(--list-space) }
+    .diagrams { grid-template-columns:repeat(2,minmax(0,1fr)) }
+    .multiple > div { display:flex; flex-direction:column; gap:22px }
+    .multiple .diagrams { margin-top:auto }
+  }
+  @media(min-width:1100px) {
+    .workspace:not(.multiple) > div:has(.record-section) { display:grid; grid-template-columns:1fr 2fr; gap:36px }
+    .workspace:not(.multiple) [data-detail]:not([hidden]) { display:contents }
+    .workspace:not(.multiple) :global(.switch-overview) { grid-column:1/-1 }
+    .workspace:not(.multiple) :global(.record-section),.diagrams { margin-top:0 }
+  }
+</style>

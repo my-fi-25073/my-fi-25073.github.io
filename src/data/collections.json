@@ -43,12 +43,6 @@
       "label": "Photolog",
       "href": "/photolog/",
       "order": 60
-    },
-    {
-      "id": "buildlog",
-      "label": "Buildlog",
-      "href": "/buildlog/",
-      "order": 70
     }
   ],
   "queries": [

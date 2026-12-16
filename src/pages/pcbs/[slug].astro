@@ -4,24 +4,37 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import { getCollection } from 'astro:content';
 import KeyboardCard from '../../components/KeyboardCard.astro';
 import PcbView from '../../components/PcbView.astro';
+import DisplayFields from '../../components/DisplayFields.astro';
+import { buildKeyboardDetailFields } from '../../lib/keyboard-display';
+import { loadBuildComponentCoverResolver } from '../../lib/build-component-covers';
 import data from '../../data/pcbs.json';
 export function getStaticPaths(){return data.items.map(record=>({params:{slug:record.slug},props:{record}}));}
 const {record}=Astro.props;
 const keyboards = (await getCollection('keyboards')).filter(({data}) =>
   data.build.pcbs?.some(pcb => pcb.href.split('?')[0] === `/pcbs/${record.slug}/`));
+const resolvePart = await loadBuildComponentCoverResolver();
+const specs = keyboards.map(({data}) => buildKeyboardDetailFields(data).filter(f => f.key !== 'lastBuiltAt'));
+const shared = (specs[0] ?? []).filter(f => specs.every(list => list.some(other => other.key === f.key && other.value === f.value)));
+function comparison(build: typeof keyboards[number]['data']['build']) {
+  return [
+    {label:'Switch',value:build.switches.map(resolvePart).map(part => [part.productTitle,part.tuningLabel].filter(Boolean).join(' · '))},
+    {label:'Keycap',value:build.keycaps.map(resolvePart).map(part => part.seriesTitle && build.keycaps.length > 1 ? `${part.seriesTitle} · ${part.title}` : part.seriesTitle ?? part.title)},
+  ];
+}
 ---
 <SiteLayout title={record.title} description={record.description??undefined}>
   <article class="shell pcb-detail">
     <a class="back-link" href="/pcbs/">← PCB</a>
     <header class="detail-header section-heading"><h1>{record.title}</h1>{record.repositoryUrl&&<a class="k-button" data-variant="quiet" href={record.repositoryUrl} target="_blank" rel="noopener noreferrer">GitHub ↗</a>}</header>
-    {record.scene&&<PcbView model={record.scene.file} title={record.title}/>}
+    {record.scene&&<PcbView both={!keyboards.length} model={record.scene.file} title={record.title}/>}
     {record.description&&<p class="pcb-description">{record.description}</p>}
     {keyboards.length > 0 && <section class="record-section kl-gallery-scope">
       <header class="section-heading"><h2>Used in keyboards</h2></header>
-      <div {...galleryAttributes('relation')}>
-        {keyboards.map(({data}) => <KeyboardCard keyboard={data} headingLevel={3} />)}
+      <DisplayFields fields={shared} variant="detail"/>
+      <div {...galleryAttributes('relation', keyboards.length === 1 ? 'pcb-builds single' : 'pcb-builds')}>
+        {keyboards.map(({data}) => <KeyboardCard keyboard={data} comparison={comparison(data.build)} headingLevel={3} />)}
       </div>
     </section>}
   </article>
 </SiteLayout>
-<style>.pcb-description{white-space:pre-wrap;line-height:1.8;max-width:70ch}.back-link{display:inline-flex;min-height:44px;align-items:center;color:var(--k-muted)}.pcb-detail .section-heading{align-items:center;gap:var(--k-space-4);flex-wrap:wrap}</style>
+<style>.pcb-detail :global(.pcb-builds){margin-top:20px}.pcb-detail .record-section{margin-top:20px}.pcb-detail header.detail-header{border:0;padding-top:10px}.pcb-description{white-space:pre-wrap;line-height:1.8;max-width:70ch}.back-link{display:inline-flex;min-height:44px;align-items:center;color:var(--k-muted)}.pcb-detail .section-heading{align-items:center;gap:var(--k-space-4);flex-wrap:wrap}</style>

@@ -4,10 +4,8 @@ import { galleryAttributes, galleryImage, renderGalleryCard } from '../../public
 import { kitPath } from '../lib/kit-path';
 import ImageGallery from './ImageGallery.astro';
 type Series = CollectionEntry<'gallery'>['data'];
-interface Props { seriesSlug: string; kits: Series['kits']; seriesImages: Series['images']; }
-const { seriesSlug, kits, seriesImages } = Astro.props;
-import { galleryImageKey } from '../lib/gallery-display';
-const shown = new Set(seriesImages.map(galleryImageKey));
+interface Props { seriesSlug: string; kits: Series['kits']; }
+const { seriesSlug, kits } = Astro.props;
 const only = kits.length === 1 ? kits[0] : null;
 ---
 {kits.length > 0 && <section class="kit-gallery-section record-section kl-gallery-scope" aria-label="Kits">
@@ -15,8 +13,8 @@ const only = kits.length === 1 ? kits[0] : null;
   {only ? <div id={only.slug}>
     <h3><a class="k-link" href={kitPath(seriesSlug, only.slug)}>{only.title}</a></h3>
     {only.kittingTypes.length > 0 && <p>{only.kittingTypes.join(' · ')}</p>}
-    <div class="kit-photos"><ImageGallery images={only.images.filter(image => !shown.has(galleryImageKey(image)))} label={only.title} kind="kit" compact /></div>
-  </div> : <div {...galleryAttributes('archive')}>
+    <div class="kit-photos"><ImageGallery images={only.images} label={only.title} kind="kit" /></div>
+  </div> : <div {...galleryAttributes('relation', kits.length > 6 ? 'kit-set many' : 'kit-set')}>
     {kits.map(kit => <Fragment set:html={renderGalleryCard({
       title: kit.title, kind: 'kit', image: galleryImage(kit.images[0], 'kit'),
       href: kitPath(seriesSlug, kit.slug), attributes: { id: kit.slug },

@@ -1,9 +1,9 @@
 import { getCollection } from 'astro:content';
 
-export async function articlePaths(section: 'photolog' | 'buildlog') {
-  const articles = await getCollection('posts', ({data}) => data.section === section && !data.draft);
-  const studioPosts = await getCollection('photoPosts', ({data}) => data.section === section);
+export async function articlePaths() {
+  const articles = await getCollection('posts', ({data}) => !data.draft);
+  const studioPosts = await getCollection('photoPosts');
   const posts = [...articles, ...studioPosts];
-  if (new Set(posts.map(post => post.id)).size !== posts.length) throw new Error('Duplicate post URL in ' + section);
+  if (new Set(posts.map(post => post.id)).size !== posts.length) throw new Error('Duplicate Photolog URL');
   return posts.map(post => ({ params: { slug: post.id }, props: { post } }));
 }

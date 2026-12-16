@@ -22,3 +22,18 @@ html[data-pcb-mode=poster] main { width:800px;margin:0 }
 html[data-pcb-mode=poster] #viewport { width:800px;height:500px;border:0 }
 html[data-pcb-ready=true][data-pcb-mode=embed] #status,html[data-pcb-mode=poster] #status { display:none }
 #error { margin:8px }
+
+html[data-paired=primary] .toolbar { padding:0 0 12px; min-height:0 }
+html[data-paired=rear] .toolbar { display:none }
+.board-frame { display:flex; flex-direction:column; flex:1; min-height:0; border:1px solid var(--k-rule); background:var(--k-surface) }
+.board-frame iframe { width:100%; flex:1; min-height:0; border:0 }
+.side-label { display:none; text-align:center; font-size:13px; line-height:32px; color:var(--k-muted) }
+[data-both=true] .side-label { display:block }
+html[data-paired] body,html[data-paired] #viewport { background:transparent }
+@media(max-width:520px) {
+  html[data-paired] .hint { display:none }
+  html[data-paired] .toolbar { --k-button-padding:6px; --k-button-min-width:0; --k-control-font:12px }
+  html[data-paired] .k-segment > .k-button { min-width:50px }
+}
+
+html[data-paired=rear] { background:var(--k-surface) }

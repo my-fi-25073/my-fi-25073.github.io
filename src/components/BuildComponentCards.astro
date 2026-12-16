@@ -7,15 +7,15 @@ interface Props {
 const { items } = Astro.props;
 ---
 <div class="kl-gallery-scope">
-<ul {...galleryAttributes('relation')}>
-  {items.map(({ title, href, quantity, cover, placeholderLogo, productTitle, tuningLabel, fields }) => {
+<ul {...galleryAttributes('relation', items[0]?.href.startsWith('/gallery/') ? 'build-kits' : 'build-parts')}>
+  {items.map(({ title, href, quantity, cover, placeholderLogo, productTitle, tuningHref, tuningLabel, fields }) => {
     const kind = href.startsWith('/pcbs/') ? 'pcb' : href.startsWith('/switches/') ? 'switch' : 'keycap';
-    return <li set:html={renderGalleryCard({
+    return <li><Fragment set:html={renderGalleryCard({
       title: productTitle ?? title, href, kind,
       image: galleryImage(cover, kind),
       placeholderLogo: galleryImage(placeholderLogo, 'vendor'),
-      metadata: [...(tuningLabel ? [{ value: tuningLabel }] : []), ...(quantity != null ? [{ label: 'Quantity', value: String(quantity) }] : []), ...(fields ?? [])],
-    })} />;
+      metadata: [...(quantity != null ? [{ label: 'Quantity', value: String(quantity) }] : []), ...(fields ?? [])],
+    })} />{tuningLabel && <a class="k-link tuning-link" href={tuningHref}>{tuningLabel}</a>}</li>;
   })}
 </ul>
 </div>

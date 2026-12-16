@@ -85,17 +85,88 @@ try{
   window.addEventListener('pointermove',e=>{if(e.pointerType!=='touch'&&e.buttons===0){cancel();return;}if(pointers.has(e.pointerId))controls.update();});
   window.addEventListener('pointerup',e=>{if(!pointers.has(e.pointerId))return;controls.update();pointers.delete(e.pointerId);});
   window.addEventListener('pointercancel',cancel,true);renderer.domElement.addEventListener('lostpointercapture',()=>{if(pointers.size)cancel();});window.addEventListener('blur',cancel);document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel();});
+  const paired = embedded && params.has('paired');
+  const rear = params.has('rear');
+  const toolbar = document.querySelector('.toolbar');
+  const fit = $('#fit');
+  let opposite, fitWidth, fitHeight;
+  let moved = false;
+  renderer.domElement.addEventListener('pointermove',event=>{
+    if (pointers.has(event.pointerId)) moved=true;
+  });
+  function syncSize() {
+    if (!paired || rear || !fitWidth || !window.frameElement) return;
+    const height = Math.max(150, Math.min(510, host.clientWidth * fitHeight / fitWidth));
+    window.frameElement.style.height = Math.ceil(toolbar.offsetHeight + (opposite ? 2 * height + 64 : height) + 4) + 'px';
+  }
+  function show(mode) {
+    opposite?.remove();
+    opposite = null;
+    if (mode === 'both') {
+      const url = new URL(location.href);
+      url.searchParams.set('rear','1');
+      const finish = versions.querySelector('[aria-pressed=true]');
+      if (finish) url.searchParams.set('finish',finish.textContent);
+      opposite = document.createElement('iframe');
+      opposite.title = 'Back 3D view';
+      opposite.src = url.href;
+      layout.parentElement.append(opposite);
+    }
+    document.documentElement.dataset.both = String(!!opposite);
+    preset(mode === 'bottom' ? 'bottom' : 'top');
+    for (const id of ['top','bottom','both']) $('#'+id).setAttribute('aria-pressed',String(id===mode));
+    syncSize();
+  }
+  if (paired && !rear) {
+    const both = document.createElement('button');
+    both.id='both'; both.className='k-button'; both.textContent='Both';
+    $('#bottom').after(both);
+    for (const id of ['top','bottom','both']) $('#'+id).disabled=true;
+    fit.disabled=true;
+    const frontLabel=document.createElement('div'),backLabel=document.createElement('div');
+    frontLabel.className=backLabel.className='side-label';
+    frontLabel.textContent='Front'; backLabel.textContent='Back';
+    const frame=document.createElement('div');
+    frame.className='board-frame';
+    layout.before(frame);
+    frame.append(frontLabel,layout,backLabel);
+    new ResizeObserver(syncSize).observe(toolbar);
+    versions.addEventListener('click',event=>{
+      if (!opposite || !event.target.closest('button')) return;
+      const name=event.target.closest('button').textContent;
+      const button=[...opposite.contentDocument.querySelectorAll('.color-versions button')].find(b=>b.textContent===name);
+      if (button) button.click(); else show('both');
+    });
+  }
   let oldW=0,oldH=0,oldRatio=0;
-  function resize(){const w=host.clientWidth,h=host.clientHeight,ratio=Math.min(devicePixelRatio*1.5,3);if(!w||!h)return false;if(w!==oldW||h!==oldH||ratio!==oldRatio){oldW=w;oldH=h;oldRatio=ratio;renderer.setDrawingBufferSize(w,h,ratio);composer.resize(w,h,ratio);camera.left=-span*w/h;camera.right=span*w/h;camera.top=span;camera.bottom=-span;camera.updateProjectionMatrix();controls.handleResize();}return true;}
+  function resize(){const w=host.clientWidth,h=host.clientHeight,ratio=Math.min(devicePixelRatio*1.5,3);if(!w||!h)return false;if(w!==oldW||h!==oldH||ratio!==oldRatio){if(fitWidth) span=Math.max(fitHeight,fitWidth*h/w)*.54;oldW=w;oldH=h;oldRatio=ratio;renderer.setDrawingBufferSize(w,h,ratio);composer.resize(w,h,ratio);camera.left=-span*w/h;camera.right=span*w/h;camera.top=span;camera.bottom=-span;camera.updateProjectionMatrix();controls.handleResize();}return true;}
   function preset(mode='top'){
+    moved=false;
     cancel();currentView=mode;camera.zoom=1;camera.up.set(...(normal===2?[0,0,1]:[0,1,0]));
     {camera.position.set(0,0,0);camera.position.setComponent(normal,(mode==='bottom'?-1:1)*diagonal*2);camera.up.set(...(normal===2?[0,1,0]:normal===1?[0,0,-1]:[0,1,0]));}
     const bodyBounds=new THREE.Box3();currentModel?.updateMatrixWorld(true);currentModel?.traverse(o=>{if(o.isMesh&&o.material.userData.pcbSubstrate)bodyBounds.union(new THREE.Box3().setFromObject(o));});
     const target=bodyBounds.isEmpty()?new THREE.Vector3():bodyBounds.getCenter(new THREE.Vector3());camera.position.add(target);camera.lookAt(target);camera.updateMatrixWorld(true);
-    if(currentModel){const box=new THREE.Box3().setFromObject(currentModel),points=[];for(const x of [box.min.x,box.max.x])for(const y of [box.min.y,box.max.y])for(const z of [box.min.z,box.max.z])points.push(new THREE.Vector3(x,y,z).applyMatrix4(camera.matrixWorldInverse));const width=2*Math.max(...points.map(p=>Math.abs(p.x))),height=2*Math.max(...points.map(p=>Math.abs(p.y)));span=Math.max(height,width/(host.clientWidth/host.clientHeight))*.54;}
-    const distance=camera.position.distanceTo(target);camera.near=Math.max(distance-diagonal*1.5,diagonal*.005);camera.far=distance+diagonal*1.5;oldW=0;resize();connect(target);for(const id of ['top','bottom'])$('#'+id).setAttribute('aria-pressed',String(id===mode));
+    if(currentModel){const box=new THREE.Box3().setFromObject(currentModel),points=[];for(const x of [box.min.x,box.max.x])for(const y of [box.min.y,box.max.y])for(const z of [box.min.z,box.max.z])points.push(new THREE.Vector3(x,y,z).applyMatrix4(camera.matrixWorldInverse));const width=2*Math.max(...points.map(p=>Math.abs(p.x))),height=2*Math.max(...points.map(p=>Math.abs(p.y)));fitWidth=width;fitHeight=height;syncSize();}
+    const distance=camera.position.distanceTo(target);camera.near=Math.max(distance-diagonal*1.5,diagonal*.005);camera.far=distance+diagonal*1.5;oldW=0;resize();connect(target);for(const id of ['top','bottom'])$('#'+id).setAttribute('aria-pressed',String(!opposite && id===mode));
   }
   for(const id of ['top','bottom'])$('#'+id).onclick=()=>preset(id);$('#fit').onclick=()=>preset(currentView);
+  if(paired) {
+    document.documentElement.dataset.paired = rear ? 'rear' : 'primary';
+    if(!rear) for(const id of ['top','bottom','both']) $('#'+id).onclick=()=>show(id);
+    function setZoom(reset) {
+      if (reset) preset(currentView);
+      else { camera.zoom=1.8; camera.updateProjectionMatrix(); }
+    }
+    fit.onclick=()=>{
+      const reset=fit.textContent==='Fit to view';
+      setZoom(reset);
+      if(opposite) {
+        opposite.dataset.zoom=String(!reset);
+        opposite.contentWindow.dispatchEvent(new CustomEvent('pcb-zoom',{detail:reset}));
+      }
+    };
+    if(rear) window.addEventListener('pcb-zoom',event=>setZoom(event.detail));
+  }
   function disposeModel(object){const geometries=new Set(),materials=new Set(),textures=new Set();object.traverse(o=>{if(o.geometry)geometries.add(o.geometry);for(const m of Array.isArray(o.material)?o.material:o.material?[o.material]:[]){materials.add(m);for(const v of Object.values(m))if(v?.isTexture)textures.add(v);}});textures.forEach(t=>t.dispose());materials.forEach(m=>m.dispose());geometries.forEach(g=>g.dispose());}
   function mergeStaticModel(source){
     source.updateMatrixWorld(true);const batches=new Map(),oldGeometries=new Set();let count=0;
@@ -253,7 +324,14 @@ try{
       currentModel=mergeStaticModel(gltf.scene);currentModel.position.sub(center);modelRoot.add(currentModel);diagonal=size.length();
       if(assembly){const pivot=new THREE.Group();pivot.userData.pcbPart='B';pivot.position.copy(assembly.basePivot);const meshes=currentModel.children.filter(mesh=>mesh.userData.pcbPart==='B');for(const mesh of meshes){currentModel.remove(mesh);mesh.position.sub(assembly.basePivot);pivot.add(mesh);}currentModel.add(pivot);assembly.pivot=pivot;applyPlacement();}
       const aspect=host.clientWidth/host.clientHeight;span=Math.max(size.x/Math.max(aspect,.2),size.y,size.z)*.65; if(normal===1)span=Math.max(size.x/Math.max(aspect,.2),size.z)*.65;if(normal===2)span=Math.max(size.x/Math.max(aspect,.2),size.y)*.65;
-      let meshes=0,triangles=0;currentModel.traverse(o=>{if(o.isMesh){meshes++;triangles+=(o.geometry.index?o.geometry.index.count:o.geometry.attributes.position.count)/3;}});preset();$('#status').textContent=assembly ? item.name + ' assembly' : 'PCB loaded';$('#model-info').textContent=`Meshes ${meshes} · Triangles ${Math.round(triangles).toLocaleString('ko-KR')}`;$('#model-info').dataset.solidMaterials=String(correctedTotal);const loadedUrl=new URL(location.href);loadedUrl.searchParams.set('model',file);history.replaceState(null,'',loadedUrl);
+      let meshes=0,triangles=0;currentModel.traverse(o=>{if(o.isMesh){meshes++;triangles+=(o.geometry.index?o.geometry.index.count:o.geometry.attributes.position.count)/3;}});if(paired&&!rear){
+        for(const id of ['top','bottom','both','fit']) $('#'+id).disabled=false;
+        show(params.has('both')?'both':'top');
+      }else {
+        preset(rear?'bottom':'top');
+        if(rear && window.frameElement?.dataset.zoom==='true') { camera.zoom=1.8; camera.updateProjectionMatrix(); }
+      }
+      $('#status').textContent=assembly ? item.name + ' assembly' : 'PCB loaded';$('#model-info').textContent=`Meshes ${meshes} · Triangles ${Math.round(triangles).toLocaleString('ko-KR')}`;$('#model-info').dataset.solidMaterials=String(correctedTotal);const loadedUrl=new URL(location.href);loadedUrl.searchParams.set('model',file);history.replaceState(null,'',loadedUrl);
     }catch(error){if(id!==generation)return;$('#status').textContent='Could not display model';$('#error').hidden=false;$('#error').textContent=error.message;throw error;}
   }
   select.onchange=()=>void load(select.value);await load(select.value);
@@ -269,6 +347,11 @@ try{
     download.textContent='Transparent PNG Save';
     host.parentElement.after(download);
   }
-  renderer.setAnimationLoop(()=>{if(!resize())return;controls.update();camera.updateMatrixWorld();composer.render();document.documentElement.dataset.pcbReady=String(Boolean(currentModel));$('#controls-state').textContent=JSON.stringify({model:select.value,position:camera.position.toArray(),up:camera.up.toArray(),activePointers:pointers.size,normal,loaded:!!currentModel});});
+  renderer.setAnimationLoop(()=>{if(!resize())return;controls.update();
+    if(paired && rear) document.documentElement.toggleAttribute('data-zoomed',moved || Math.abs(camera.zoom-1)>.001);
+    if(paired && !rear){
+      const caption=moved || Math.abs(camera.zoom-1)>.001 || opposite?.contentDocument?.documentElement?.hasAttribute('data-zoomed') ? 'Fit to view' : 'Zoom in';
+      if(fit.textContent!==caption)fit.textContent=caption;
+    }camera.updateMatrixWorld();composer.render();document.documentElement.dataset.pcbReady=String(Boolean(currentModel));$('#controls-state').textContent=JSON.stringify({model:select.value,position:camera.position.toArray(),up:camera.up.toArray(),activePointers:pointers.size,normal,loaded:!!currentModel});});
   window.addEventListener('pagehide',()=>{renderer.setAnimationLoop(null);controls.dispose();if(currentModel)disposeModel(currentModel);composer.dispose();envMap.dispose();renderer.dispose();},{once:true});
 }catch(error){$('#error').hidden=false;$('#error').textContent=error.message;$('#status').textContent='3D Could not start viewer';throw error;}

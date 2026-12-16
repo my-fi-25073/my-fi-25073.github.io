@@ -76,8 +76,8 @@ press.addEventListener('click',()=>{
   press.setAttribute('aria-pressed',String(down));
   const from = position, to = Number(down), start = performance.now();
   const duration = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500;
-  function tick(now) {
-    const progress = duration ? Math.min(1,(now-start)/duration) : 1;
+  function tick() {
+    const progress = duration ? Math.min(1,(performance.now()-start)/duration) : 1;
     position = from + (to-from)*progress;
     draw(position);
     if (progress < 1) frame = requestAnimationFrame(tick);

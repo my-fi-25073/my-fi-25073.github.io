@@ -20,7 +20,7 @@ const seriesHref = `/gallery/${Astro.params.slug}/`;
       {kit.kittingTypes.length > 0 && <p>{kit.kittingTypes.join(' · ')}</p>}
     </header>
     <div class="kit-overview">
-      {kit.images.length > 0 && <div class="kit-detail-photos"><ImageGallery images={kit.images} label={kit.title} kind="kit" compact /></div>}
+      {kit.images.length > 0 && <div class="kit-detail-photos"><ImageGallery images={kit.images} label={kit.title} kind="kit" /></div>}
       <UsedKeyboards kind="keycap" componentHrefs={[seriesHref + '#' + kit.slug]} />
     </div>
   </article>

@@ -5,9 +5,10 @@ interface Props {
   images: CollectionEntry<'gallery'>['data']['images'];
   label: string;
   compact?: boolean;
+  singlePreview?: boolean;
   kind?: string;
 }
-const { images, label, compact = false, kind = 'switch' } = Astro.props;
+const { images, label, singlePreview, compact = false, kind = 'switch' } = Astro.props;
 ---
 {images.length > 0 && (
   <div class="kl-gallery-scope">
@@ -18,11 +19,12 @@ const { images, label, compact = false, kind = 'switch' } = Astro.props;
       const eager = !compact && index === 0;
       const media = {
         ...item,
+        ...(kind === 'keyboard' && eager && { galleryVariants: undefined, fillFrame: true }),
         sizes: eager ? '(min-width: 1320px) 1240px, 94vw' : 'auto, 300px',
         eager,
       };
       return (
-        <figure data-layout-key={sourceDigest && 'photo-' + sourceDigest} class:list={{ 'is-featured': index === 0 }}>
+        <figure hidden={singlePreview && index > 0} data-layout-key={sourceDigest && 'photo-' + sourceDigest} class:list={{ 'is-featured': index === 0 }}>
           <button class="image-gallery-button" data-caption={item.caption ?? ''}
             {...photoAttributes(full.src, item.alt, `${label} — image ${index + 1}`)}
             set:html={renderGalleryMedia(media, kind)} />

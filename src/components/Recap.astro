@@ -42,11 +42,14 @@ if (queryIds.size !== 1) throw new Error(`Recap ${year} Views do not share one q
 
 const entries = await getCollection('keyboards');
 const entryBySlug = new Map(entries.map((entry) => [entry.data.slug, entry]));
-const records = recordsForCollectionView(
-  entries.map((entry) => entry.data),
-  manifest,
-  `recap-${year}-gallery`,
-);
+const keyboards = entries.map((entry) => entry.data);
+const annualLists = recapYears.map((availableYear) => ({
+  year: availableYear,
+  records: recordsForCollectionView(keyboards, manifest, `recap-${availableYear}-gallery`),
+}));
+const selected = annualLists.find((list) => list.year === year);
+if (!selected) throw new Error(`Missing Recap for ${year}`);
+const { records } = selected;
 const months = Array.from({ length: 12 }, (_, index) => {
   const month = String(index + 1).padStart(2, '0');
   return {
@@ -83,12 +86,12 @@ const timeline = activeMonths.map((month) => {
       <ArchiveSidebar label="Recap navigation" searchLabel="Search builds">
         <nav class="recap-year-nav" aria-label="Year">
           <ul class="recap-year-links">
-            {recapYears.map((availableYear) => (
+            {annualLists.map(({ year: availableYear, records: annualRecords }) => (
               <li>
-                <a class="k-nav"
+                <a class="k-filter-option"
                   href={`/recap/${availableYear}/`}
                   aria-current={availableYear === year ? 'page' : undefined}
-                >{availableYear}</a>
+                ><span>{availableYear}<small>{annualRecords.length}</small></span></a>
               </li>
             ))}
           </ul>
@@ -237,11 +240,6 @@ const timeline = activeMonths.map((month) => {
     margin-top: 4px;
     padding-bottom: 12px;
     border-bottom: 1px solid var(--k-rule);
-  }
-
-  @media (max-width: 660px) {
-    .recap-year-nav { display: flex; align-items: center; gap: 16px; border-bottom: 1px solid var(--k-rule); }
-    .recap-year-nav .recap-year-links { display: flex; margin: 0; padding: 0; border: 0; }
   }
 
   .monthly-chart {

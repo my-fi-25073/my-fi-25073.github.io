@@ -30,24 +30,28 @@ const detailFields = buildSeriesFields(gallery, galleryDisplay.seriesDetail);
 
 <SiteLayout title={gallery.title}>
   <article class="detail shell">
+    <section class="series-overview" aria-label="Series information">
+      {seriesImages.length > 0 && <div class="sleeve"><ImageGallery images={seriesImages} label={gallery.title} kind="keycap" singlePreview /></div>}
     <header class="detail-header">
       <h1>{gallery.title}</h1>
     </header>
 
-    <section class="series-overview" aria-label="Series information">
-      {seriesImages.length > 0 && <div class="sleeve"><ImageGallery images={seriesImages} label={gallery.title} kind="keycap" compact /></div>}
       <DisplayFields fields={detailFields} variant="detail" />
     </section>
-    <KitGallery seriesSlug={gallery.slug} kits={gallery.kits} seriesImages={seriesImages} />
+    <KitGallery seriesSlug={gallery.slug} kits={gallery.kits} />
     <UsedKeyboards kind="keycap" componentHrefs={[seriesHref, ...gallery.kits.map(kit => seriesHref + '#' + kit.slug)]} />
   </article>
   <Lightbox />
 </SiteLayout>
 <style>
-  .series-overview { display: flex; gap: var(--k-space-4); align-items: start; }
-  .sleeve { width: clamp(5rem, 16vw, 10rem); flex: none; }
-  .series-overview :global(dl) { flex: 1; min-width: 0; }
-  @media (max-width: 640px) {
-    .series-overview :global(.display-fields.is-detail) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--k-space-2); }
+  .series-overview { display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px 28px; align-items:center; margin-top:32px }
+  .detail-header { padding:0 }
+  .sleeve { width:clamp(5rem,16vw,12rem); grid-row:span 2 }
+  .series-overview :global(dl.display-fields.is-detail) { grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr)); border-bottom:0 }
+  @media(max-width:700px) {
+    .sleeve { grid-row:auto; width:22vw }
+    .series-overview { gap:12px }
+    .series-overview :global(dl.display-fields.is-detail) { grid-column:1/-1; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 10px }
   }
+  .series-overview:not(:has(.sleeve)) { grid-template-columns:minmax(0,1fr) }
 </style>

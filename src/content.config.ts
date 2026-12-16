@@ -174,7 +174,7 @@ const records = defineCollection({
 const posts=defineCollection({
   loader:glob({pattern:'*.md',base:'./src/content/posts'}),
   schema:z.object({
-    title:z.string().min(1),section:z.enum(['photolog','buildlog']),
+    title:z.string().min(1),section:z.literal('photolog'),
     publishedAt:z.coerce.date(),description:z.string().optional(),
     draft:z.boolean().default(true),cover:galleryImage.optional(),
     pcbs:z.array(z.string()).default([]),
@@ -185,8 +185,8 @@ const photoPosts = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/photo-posts' }),
   schema: z.object({
     kind: z.literal('photo-post'), title: z.string().min(1),
-    publishedAt: z.coerce.date(), section: z.enum(['photolog','buildlog']).default('photolog'),
-    body: z.string().default(''), images: z.array(galleryImage),
+    publishedAt: z.coerce.date(), section: z.literal('photolog'),
+    body: z.literal(''), images: z.array(galleryImage).min(1),
   }),
 });
 

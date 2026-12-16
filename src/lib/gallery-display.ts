@@ -39,7 +39,14 @@ const seriesDefinitions: Record<string, FieldDefinition<SeriesRecord>> = {
   },
   compatibility: { label: 'Compatibility', read: (record) => record.compatibility },
   colors: { label: 'Color', read: (record) => record.colors },
-  sleeveStatus: { label: 'Sleeve', read: (record) => record.sleeveStatus },
+  sleeveStatus: {
+    label: 'Sleeve',
+    read: ({ sleeveStatus }) => {
+      if (sleeveStatus === '슬리브 있음') return 'Sleeve Included';
+      if (sleeveStatus === '슬리브 없음') return 'No Sleeve';
+      return sleeveStatus;
+    },
+  },
   kitCount: { label: 'Kits', read: (record) => String(record.kits.length) },
   kitNames: { label: 'Kits', read: (record) => record.kits.map((kit) => kit.title) },
 };

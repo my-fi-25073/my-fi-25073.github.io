@@ -400,37 +400,6 @@ export function createGalleryPhoto(item, kind, label, alt, preview = item) {
   return button;
 }
 
-function bindAlbums(root) {
-  for (const album of root.querySelectorAll('.post-album')) {
-    const controls = album.querySelector('.album-controls');
-    if (!controls) continue;
-    const track = album.querySelector('.album-track');
-    const [previous, next] = controls.querySelectorAll('button');
-    const count = track.children.length;
-    const index = () => Math.round(track.scrollLeft / Math.max(track.clientWidth, 1));
-    function show(position) {
-      track.scrollTo({ left: Math.max(0, Math.min(position, count - 1)) * track.clientWidth });
-    }
-    function sync() {
-      const current = index();
-      previous.disabled = current === 0;
-      next.disabled = current === count - 1;
-      controls.querySelector('output').value = `${current + 1} / ${count}`;
-    }
-    previous.onclick = () => show(index() - 1);
-    next.onclick = () => show(index() + 1);
-    track.onkeydown = event => {
-      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
-      event.preventDefault();
-      show(index() + (event.key === 'ArrowRight' ? 1 : -1));
-    };
-    track.addEventListener('scroll', sync, { passive: true });
-    new ResizeObserver(sync).observe(track);
-    controls.hidden = false;
-    sync();
-  }
-}
-
 function bindLightbox(root, dialog) {
   dialog.innerHTML = `
     <button class="lightbox-close k-button" data-icon-only data-variant="quiet" type="button" aria-label="Close">×</button>
@@ -518,7 +487,6 @@ export function bindGalleryInteractions(root) {
   boundRoots.add(root);
   const dialog = root.querySelector('[data-lightbox]');
   if (dialog) bindLightbox(root, dialog);
-  bindAlbums(root);
   // The containing scope follows dynamic Studio lists as well as server-rendered lists.
   const scopes = () => root.querySelectorAll('.kl-gallery').forEach((list) => list.parentElement.classList.add('kl-gallery-scope'));
   scopes();
