@@ -13,3 +13,6 @@ header .k-select-shell { flex: 1; min-width: min(100%,9rem); }
 .contact { stroke: #b48943; }
 .metal { fill: #c0c9cd; stroke: #667882; stroke-width: 1; }
 .damper { fill: #64b8a7; stroke: #366f66; stroke-width: .8; }
+
+html[data-theme-embedded], html[data-theme-embedded] body { background:transparent }
+[data-theme-embedded] #press { appearance:none; height:100%; border:0; background:transparent }

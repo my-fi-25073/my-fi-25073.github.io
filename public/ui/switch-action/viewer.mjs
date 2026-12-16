@@ -9,6 +9,8 @@ for (const [key, example] of Object.entries(examples)) {
 }
 select.value = Object.hasOwn(examples, requested) ? requested : 'linear';
 select.closest('header').hidden = window.parent !== window;
+// Center the unpressed mechanism without moving the view during travel.
+if (window.parent !== window) part('stage').setAttribute('viewBox','65.5 3.5 124 124');
 
 const linearCam = [[110,39],[106,44],[103,54],[101,66],[104,71]];
 const tactileCam = [[110,39],[106,44],[99,49],[96,53],[97,56],[104,62],[105,71]];

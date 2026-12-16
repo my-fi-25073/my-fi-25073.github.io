@@ -1,9 +1,9 @@
 ---
 import { footprintBindings } from '../../public/ui/footprint-bindings.mjs';
-interface Props { name: string; }
-const { name } = Astro.props;
+interface Props { name: string; diagram?: boolean; }
+const { name, diagram = false } = Astro.props;
 const file = footprintBindings[name as keyof typeof footprintBindings];
 ---
-<span>{name}</span>
-{file && <iframe class="k-footprint-frame" title={`${name} Footprint 3D`} src={`/footprints/view.html?footprint=${encodeURIComponent(file)}`} loading="lazy"></iframe>}
-<link rel="stylesheet" href="/ui/footprint.css" />
+{!diagram && <span>{name}</span>}
+{file && <iframe class={diagram ? 'k-switch-diagram' : 'k-footprint-frame'} title={`${name} Footprint 3D`} src={`/footprints/view.html?footprint=${encodeURIComponent(file)}${diagram ? "&embed=switch#switch-diagram" : ""}`} loading="lazy"></iframe>}
+{!diagram && <link rel="stylesheet" href="/ui/footprint.css" />}

@@ -6,10 +6,20 @@ interface Props { record: DomainRecord }
 const {record} = Astro.props;
 const example = switchExampleUrl(record.switchTypes,record.title);
 ---
-{example && <section><h2>Switch action</h2><iframe class="k-switch-action-frame" src={example} title="Switch mechanism example" loading="lazy"></iframe></section>}
-{record.footprintType && record.footprintType !== 'None' && <section><h2>Footprint</h2><FootprintView name={record.footprintType}/></section>}
+<div class="diagrams">
+  {example && <section>
+    <h2>Switch action</h2>
+    <iframe class="k-switch-diagram" src={`${example}&embed=switch`} title="Switch mechanism example" loading="lazy"></iframe>
+  </section>}
+  {record.footprintType && record.footprintType !== 'None' && <section>
+    <h2>Footprint</h2>
+    <FootprintView name={record.footprintType} diagram />
+  </section>}
+</div>
 <style>
-  section { min-width:0 }
-  h2 { margin:0; font-size:18px }
-  section :global(span) { display:inline-block; font-size:13px; color:var(--k-muted); margin-block:4px }
+  .diagrams { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(12px,3vw,24px) }
+  section { min-width:0; container-type:inline-size }
+  section:only-child { grid-column:1/-1 }
+  h2 { margin:0 0 var(--k-space-2); font-size:clamp(16px,2vw,18px); font-weight:var(--k-weight-strong); line-height:1.4 }
+  section :global(.k-switch-diagram) { display:block; width:100%; height:min(17rem,96cqi); border:0; background:transparent }
 </style>

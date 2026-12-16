@@ -76,7 +76,7 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
               <UsedKeyboards kind="switch" componentHrefs={[href]} />
             </div>)}
             {!tunings.length && <ImageGallery images={product.images} label={title} compact />}
-            <div class="diagrams"><SwitchDiagrams record={product}/></div>
+            <SwitchDiagrams record={product}/>
             {!!product.specificationImages?.length && <section aria-label="Stock specifications"><h3>Stock specifications</h3><ImageGallery images={product.specificationImages} label={product.title} compact /></section>}
           </div>
         </div>
@@ -130,16 +130,15 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
   [data-generation] { padding-top:16px }
   .identity { color:var(--k-muted); margin:0 0 24px }
 
-  .workspace,.diagrams { display:grid; grid-template-columns:minmax(0,1fr); gap:24px }
+  .workspace { display:grid; grid-template-columns:minmax(0,1fr); gap:24px }
   aside { position:relative; min-width:0 }
-  .diagrams { margin-top:28px }
+  .workspace :global(.diagrams) { margin-top:28px }
   .multiple [data-detail]:not(:has(.record-section))::after { content:'No linked keyboards'; display:block; margin-top:20px; color:var(--k-muted); font-size:14px }
   .workspace :global(.record-section) { margin-top:20px }
   @media(min-width:760px) {
     .multiple { grid-template-columns:clamp(180px,22%,222px) minmax(0,1fr); min-height:var(--list-space) }
-    .diagrams { grid-template-columns:repeat(2,minmax(0,1fr)) }
     .multiple > div { display:flex; flex-direction:column; gap:22px }
-    .multiple .diagrams { margin-top:auto }
+    .multiple :global(.diagrams) { margin-top:auto }
   }
   @media(min-width:760px) and (max-width:1099px) {
     .identity { margin-bottom:12px }
@@ -151,6 +150,6 @@ const partLabels = { stem: 'Stem', bottom_housing: 'Bottom housing', top_housing
     .workspace:not(.multiple) > div:has(.record-section) { display:grid; grid-template-columns:1fr 2fr; gap:36px }
     .workspace:not(.multiple) [data-detail]:not([hidden]) { display:contents }
     .workspace:not(.multiple) :global(.switch-overview) { grid-column:1/-1 }
-    .workspace:not(.multiple) :global(.record-section),.diagrams { margin-top:0 }
+    .workspace:not(.multiple) :global(.record-section),.workspace:not(.multiple) :global(.diagrams) { margin-top:0 }
   }
 </style>

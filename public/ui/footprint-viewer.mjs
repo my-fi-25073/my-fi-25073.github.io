@@ -4,6 +4,7 @@ import {TrackballControls} from 'three/addons/controls/TrackballControls.js';
 import {graphicPoints,polygonPoints,worldContour,path,expandLayers,wallGeometry} from './footprint-geometry.mjs';
 const $=s=>document.querySelector(s);
 const compact=document.body.hasAttribute('data-footprint-compact');
+const switchDiagram = compact && window.parent !== window && location.hash === '#switch-diagram';
 try{
   const catalog=await fetch('./catalog.json').then(r=>{if(!r.ok)throw Error('Could not load list');return r.json();});
   const requested=new URL(location.href).searchParams.get('footprint')||'SW_MX_1u';
@@ -65,7 +66,7 @@ try{
     // callback, so a complete frame is drawn before the browser can paint it.
     renderer.setDrawingBufferSize(w,h,ratio);
     composer.resize(w,h,ratio);
-    const aspect=w/h,span=bounds*1.3;camera.left=-span*aspect;camera.right=span*aspect;camera.top=span;camera.bottom=-span;camera.updateProjectionMatrix();controls.handleResize();
+    const aspect=w/h,span=bounds*(switchDiagram ? 1.15/Math.min(1,aspect) : 1.3);camera.left=-span*aspect;camera.right=span*aspect;camera.top=span;camera.bottom=-span;camera.updateProjectionMatrix();controls.handleResize();
     return true;
   }
   function view(mode){cancelDrag();camera.zoom=1;if(mode==='top'){camera.position.set(0,0,42);camera.up.set(0,1,0);}else if(mode==='bottom'){camera.position.set(0,0,-42);camera.up.set(0,1,0);}else{camera.position.set(10,-25,31);camera.up.set(0,0,1);}camera.updateProjectionMatrix();connect(new THREE.Vector3(0,0,-thickness/2));}
@@ -74,6 +75,31 @@ try{
   const defaultView = 'top';
   $('#reset').onclick=()=>{ viewMode.value=defaultView; viewMode.dispatchEvent(new Event('change',{bubbles:true})); };
   view(defaultView);
+  if (switchDiagram) {
+    $('.toolbar').remove();
+    const canvas=renderer.domElement;
+    canvas.tabIndex=0;
+    canvas.setAttribute('role','application');
+    canvas.setAttribute('aria-label', '3D footprint. Arrow keys rotate, plus and minus zoom, Home resets.');
+    canvas.addEventListener('keydown',event=>{
+      if(event.altKey || event.metaKey || event.ctrlKey) return;
+      const key=event.key;
+      if(key==='Home') view(defaultView);
+      else if(['+','=','-'].includes(key)) {
+        const factor=key==='-' ? 1/1.2 : 1.2;
+        camera.zoom=THREE.MathUtils.clamp(camera.zoom*factor,controls.minZoom,controls.maxZoom);
+        camera.updateProjectionMatrix();
+      } else if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(key)) {
+        const horizontal=key==='ArrowLeft'||key==='ArrowRight';
+        const axis=new THREE.Vector3(horizontal?0:1,horizontal?1:0,0).applyQuaternion(camera.quaternion);
+        const angle=(key==='ArrowLeft'||key==='ArrowUp' ? 1 : -1)*Math.PI/12;
+        camera.position.sub(controls.target).applyAxisAngle(axis,angle).add(controls.target);
+        camera.up.applyAxisAngle(axis,angle);
+        controls.update();
+      } else return;
+      event.preventDefault();
+    });
+  }
   $('#status').textContent=`Preview board ${(bounds*2).toFixed(2)} × ${(bounds*2).toFixed(2)} × 1.6 mm`;
   renderer.setAnimationLoop(()=>{if(!resize())return;controls.update();camera.updateMatrixWorld();const unit=(camera.top-camera.bottom)/(camera.zoom*viewportHeight);floating.forEach(({object,aspect,height})=>object.scale.set(unit*height*aspect*(compact?.65:1),unit*height*(compact?.65:1),1));composer.render();$('#camera-state').textContent=JSON.stringify({name:data.name,counts,activePointers:activePointers.size,position:camera.position.toArray(),layers:Object.fromEntries([...groups].map(([k,v])=>[k,v.visible]))});});
   window.addEventListener('pagehide',()=>{renderer.setAnimationLoop(null);controls.dispose();composer.dispose();envMap.dispose();renderer.dispose();},{once:true});
