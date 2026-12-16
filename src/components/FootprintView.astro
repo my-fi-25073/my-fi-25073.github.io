@@ -5,5 +5,5 @@ const { name, diagram = false } = Astro.props;
 const file = footprintBindings[name as keyof typeof footprintBindings];
 ---
 {!diagram && <span>{name}</span>}
-{file && <iframe class={diagram ? 'k-switch-diagram' : 'k-footprint-frame'} title={`${name} Footprint 3D`} src={`/footprints/view.html?footprint=${encodeURIComponent(file)}${diagram ? "&v=0407797df33bb9a5#switch-diagram" : ""}`} loading="lazy"></iframe>}
+{file && <iframe class={diagram ? 'k-switch-diagram' : 'k-footprint-frame'} title={`${name} Footprint 3D`} src={`/footprints/view.html?footprint=${encodeURIComponent(file)}${diagram ? "&v=bbd4211d76ef7625#switch-diagram" : ""}`} loading="lazy"></iframe>}
 {!diagram && <link rel="stylesheet" href="/ui/footprint.css" />}

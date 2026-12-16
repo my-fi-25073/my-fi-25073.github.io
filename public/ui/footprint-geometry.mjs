@@ -20,6 +20,51 @@ export function graphicPoints(g){
   if(g.type==='circle'){const r=Math.hypot(g.end[0]-g.center[0],g.end[1]-g.center[1]);return Array.from({length:97},(_,i)=>[g.center[0]+r*Math.cos(i*Math.PI/48),g.center[1]+r*Math.sin(i*Math.PI/48)]);}
   throw Error('Unsupported graphic '+g.type);
 }
+// KiCad exports these centered guides either as a rectangle or as unordered
+// segments. Match the actual edges, not just a layer name or a bounding box.
+export function switchGuide(graphics, layer, size, rounded = false) {
+  const half = size / 2;
+  const corner = rounded ? half - .5 : half;
+  const pieces = graphics.filter(g => g.layer === layer && !['yes','solid'].includes(g.fill));
+  const rect = !rounded && pieces.find(g => g.type === 'rect'
+    && Math.abs(g.start[0]) === half && Math.abs(g.start[1]) === half
+    && g.end[0] === -g.start[0] && g.end[1] === -g.start[1]);
+  if (rect) return { sources:[rect], points:graphicPoints(rect) };
+
+  const edges = pieces.filter(g => g.type === 'line' && [0,1].some(axis =>
+    Math.abs(g.start[axis]) === half && g.end[axis] === g.start[axis]
+    && Math.abs(g.start[1-axis]) === corner && g.end[1-axis] === -g.start[1-axis]));
+  if (edges.length !== 4) return null;
+  // Trace the four source lines clockwise even if their stored order or
+  // direction differs. Only join complete outlines.
+  const sources = [...edges];
+  const sides = [[1,-half],[0,half],[1,half],[0,-half]].map(([axis,at]) => {
+    const edge = edges.find(g => g.start[axis] === at && g.end[axis] === at);
+    if (!edge) throw Error('Incomplete switch outline on ' + layer);
+    const points = graphicPoints(edge);
+    const direction = axis === 1 ? -at : at;
+    return edge.end[1-axis] * direction > 0 ? points : points.reverse();
+  });
+  const points = [];
+  const near = (a,b) => Math.hypot(a[0]-b[0],a[1]-b[1]) < .005;
+  for (let i=0; i<sides.length; i++) {
+    const start = sides[i][1], end = sides[(i+1)%sides.length][0];
+    points.push(start);
+    if (!rounded) continue;
+    // The MX lower-right arc endpoints differ from the lines by 0.003 mm.
+    // Use the line endpoints for the seam and retain the actual arc samples.
+    const arc = pieces.find(g => g.type === 'arc' &&
+      ((near(g.start,start) && near(g.end,end)) || (near(g.end,start) && near(g.start,end))));
+    if (!arc) throw Error('Missing plate aperture corner on ' + layer);
+    sources.push(arc);
+    const samples = graphicPoints(arc);
+    if (!near(arc.start,start)) samples.reverse();
+    points.push(...samples.slice(1,-1),end);
+  }
+  points.push(points[0]);
+  return {sources,points};
+}
+
 export function contour(shape,size,ratio=0){
   const [w,h=w]=size;
   if(shape==='circle')return Array.from({length:96},(_,i)=>[w/2*Math.cos(i*Math.PI/48),h/2*Math.sin(i*Math.PI/48)]);

@@ -1,7 +1,8 @@
 import * as THREE from 'three';
 import { applyBoardLighting, boardPaint, boardMetalFinish, boardRenderer } from './board-rendering.mjs';
 import {TrackballControls} from 'three/addons/controls/TrackballControls.js';
-import {graphicPoints,polygonPoints,worldContour,path,expandLayers,wallGeometry} from './footprint-geometry.mjs';
+import {SVGLoader} from 'three/addons/loaders/SVGLoader.js';
+import {switchGuide,graphicPoints,polygonPoints,worldContour,path,expandLayers,wallGeometry} from './footprint-geometry.mjs';
 const $=s=>document.querySelector(s);
 const compact=document.body.hasAttribute('data-footprint-compact');
 const switchDiagram = compact && window.parent !== window && location.hash === '#switch-diagram';
@@ -47,7 +48,29 @@ try{
     if(p.drill){const wall=new THREE.Mesh(wallGeometry(worldContour(p,true),thickness),new THREE.MeshStandardMaterial({...plating,side:THREE.DoubleSide}));scene.add(wall);wall.userData={type:'PTH',pad:p};picks.push(wall);}}
   padLabels.forEach(object=>object.visible=false);
   for(const p of npth){const m=new THREE.Mesh(new THREE.ShapeGeometry(path(worldContour(p,true))),new THREE.MeshBasicMaterial({visible:false,side:THREE.DoubleSide}));m.position.z=.01;m.userData={type:'NPTH',pad:p};scene.add(m);picks.push(m);}
-  for(const g of data.graphics){if(g.layer==='Edge.Cuts')continue;const points=graphicPoints(g),parent=groups.get(g.layer);for(let i=1;i<points.length;i++)strip(points[i-1],points[i],g.width,g.layer,parent);if(['solid','yes'].includes(g.fill)&&['poly','circle','rect'].includes(g.type)){const mesh=new THREE.Mesh(new THREE.ShapeGeometry(path(points)),new THREE.MeshBasicMaterial({color:color(g.layer),side:THREE.DoubleSide}));mesh.position.z=zFor(g.layer,isPhysical(g.layer)?.013:.12);parent.add(mesh);}}
+  const replaced = new Set();
+  if (switchDiagram) {
+    const pitch = switchGuide(data.graphics,'Dwgs.User',19.05) ?? switchGuide(data.graphics,'Eco1.User',19.05);
+    const aperture = switchGuide(data.graphics,'Eco2.User',14,true);
+    // A separate square front courtyard coincides with the aperture sides.
+    // Keep other courtyards, including the 14 mm one on 13.9 mm Choc plates.
+    if (aperture) {
+      const courtyard = switchGuide(data.graphics,'F.CrtYd',14);
+      courtyard?.sources.forEach(g => replaced.add(g));
+    }
+    // Twice the 0.12 mm front silk gives ~1.5 CSS pixels on a 390 px phone.
+    const style = SVGLoader.getStrokeStyle(.24);
+    for (const guide of [pitch, aperture]) {
+      if (!guide) continue;
+      const geometry = SVGLoader.pointsToStroke(guide.points.map(([x,y])=>new THREE.Vector2(x,-y)),style);
+      if (!geometry) throw Error('Empty switch guide geometry');
+      const silk = new THREE.Mesh(geometry, new THREE.MeshBasicMaterial({color:color('F.SilkS'),side:THREE.DoubleSide}));
+      silk.position.z = zFor('F.SilkS',.012);
+      scene.add(silk);
+      guide.sources.forEach(g => replaced.add(g));
+    }
+  }
+  for(const g of data.graphics){if(g.layer==='Edge.Cuts'||replaced.has(g))continue;const points=graphicPoints(g),parent=groups.get(g.layer);for(let i=1;i<points.length;i++)strip(points[i-1],points[i],g.width,g.layer,parent);if(['solid','yes'].includes(g.fill)&&['poly','circle','rect'].includes(g.type)){const mesh=new THREE.Mesh(new THREE.ShapeGeometry(path(points)),new THREE.MeshBasicMaterial({color:color(g.layer),side:THREE.DoubleSide}));mesh.position.z=zFor(g.layer,isPhysical(g.layer)?.013:.12);parent.add(mesh);}}
   const heightVolumes=new THREE.Group();scene.add(heightVolumes);
   for(const t of data.texts){if(t.kind!=='user'||/\$\{REFERENCE\}|REF\*\*/u.test(t.text))continue;const parent=groups.get(t.layer);let object;if(t.layer.endsWith('.SilkS'))object=flatText(t.text,t.at,t.size[1],t.layer,parent);else object=label(t.text,t.at,t.layer,parent,t.kind==='user'?16:15);if(t.kind!=='user')refs.push(object);if(t.hidden)object.visible=false;
     const match=t.text.match(/([\d.]+)mm height max/);if(match){const area=data.graphics.find(g=>g.type==='rect'&&g.layer===t.layer);if(!area)throw Error('Missing height restriction outline');const h=Number(match[1]),[x,y]=area.start,[u,v]=area.end;const group=new THREE.Group();parent.add(group);zoneGroups.push({group,kind:'height'});const geom=new THREE.BoxGeometry(Math.abs(u-x),Math.abs(v-y),h),mesh=new THREE.Mesh(geom,new THREE.MeshBasicMaterial({color:color(t.layer),transparent:true,opacity:.09,depthWrite:false}));mesh.position.set((u+x)/2,-(v+y)/2,h/2);group.add(mesh);const edge=new THREE.LineSegments(new THREE.EdgesGeometry(geom),new THREE.LineBasicMaterial({color:color(t.layer)}));edge.position.copy(mesh.position);group.add(edge);object.position.z=h+.35;}}
