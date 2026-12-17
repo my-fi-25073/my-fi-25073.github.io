@@ -21,6 +21,18 @@ export function switchModelFamilies(records: DomainRecord[]) {
   return families;
 }
 
+/** Group the ordered family for display only. Each tuning keeps its product route. */
+export function switchGenerations(records: DomainRecord[]) {
+  const groups = Map.groupBy(records, product =>
+    product.modelFamily?.slug === 'mx-black' && product.slug === 'retooled-fe'
+      ? 'retooled' : product.slug);
+  return Array.from(groups, ([slug, products]) => ({
+    label: products[0].modelFamily?.slug === 'mx-black' && slug === 'retooled'
+      ? 'Retooled' : products[0].modelFamily?.variantLabel ?? 'Tuning Specs',
+    products,
+  }));
+}
+
 export function switchArchiveRecords(records: DomainRecord[]) {
   const families = switchModelFamilies(records);
   const seen = new Set<string>();
