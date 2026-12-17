@@ -7,6 +7,7 @@ interface Props {
   groups?: string[];
   headingLevel?: 2 | 3;
   showProfile?: boolean;
+  facet?: string;
 }
 const { gallery, groups = [], headingLevel = 2, showProfile = false } = Astro.props;
 const cover = gallery.images[0];
@@ -24,7 +25,8 @@ const searchText = [gallery.title, gallery.manufacturer ?? '', gallery.profile ?
 const card = renderGalleryCard({
   title: gallery.title, href: `/gallery/${gallery.slug}/`, kind: 'keycap', headingLevel,
   image: keycapSeriesCover(cover, gallery.manufacturer, gallery.sleeveStatus), previewImage: galleryImage(kitPhoto, 'keycap'), metadata,
-  attributes: { 'data-archive-card': true, 'data-search': searchText, 'data-groups': JSON.stringify(groups) },
+  attributes: { 'data-archive-card': true, 'data-search': searchText, 'data-groups': JSON.stringify(groups),
+    'data-archive-facet': Astro.props.facet },
 });
 ---
 <Fragment set:html={card} />

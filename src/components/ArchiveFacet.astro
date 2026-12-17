@@ -6,11 +6,12 @@ interface Props {
   groups: Array<{ id: string; label: string; count: number; aliases?: string[] }>;
   filterCards?: boolean;
   hideLegend?: boolean;
+  inline?: boolean;
 }
 
 const { name, label, totalCount, groups, filterCards = false, hideLegend = false } = Astro.props;
 ---
-<fieldset class="k-filter-axis">
+<fieldset class:list={['k-filter-axis', { 'k-filter-inline': Astro.props.inline }]}>
   <legend class:list={[hideLegend && 'visually-hidden']}>{label}</legend>
   <div class="k-filter-options">
     {[{ id: '', label: 'All', count: totalCount, aliases: undefined }, ...groups].map((group) => (

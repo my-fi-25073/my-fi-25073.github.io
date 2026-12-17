@@ -34,7 +34,7 @@ const { label, disabled = false } = Astro.props;
     const update = () => {
       const panel = root.querySelector<HTMLElement>('[data-archive-search-panel]:not([hidden])') ?? root;
       const query = input.value.trim().toLocaleLowerCase('ko');
-      const selection = root.querySelector<HTMLInputElement>('[data-archive-search-facet]:checked')?.value;
+      const selection = panel.querySelector<HTMLInputElement>('[data-archive-search-facet]:checked')?.value;
       const visible = new Set<string | HTMLElement>();
       for (const card of panel.querySelectorAll<HTMLElement>('[data-archive-card]')) {
         const matchesSearch = !query || (card.dataset.search ?? '').includes(query);

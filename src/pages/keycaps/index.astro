@@ -1,6 +1,7 @@
 ---
 import { galleryAttributes } from '../../../public/ui/gallery.mjs';
 import { getCollection } from 'astro:content';
+import ArchiveFacet from '../../components/ArchiveFacet.astro';
 import ArchiveSidebar from '../../components/ArchiveSidebar.astro';
 import ArchiveViewTabs from '../../components/ArchiveViewTabs.astro';
 import GalleryCard from '../../components/GalleryCard.astro';
@@ -29,11 +30,26 @@ if (profileGroup?.field !== 'profile' || !profileGroup.order?.length) {
   throw new Error('Missing Keycap profile grouping.');
 }
 const allGroups = recordsGroupedByField(allRecords, 'profile', profileGroup.order).map((group) => {
-  if (group.label && !profileGroup.order!.includes(group.label)) {
+  if (!group.label || !profileGroup.order!.includes(group.label)) {
     throw new Error(`Unknown Keycap profile: ${group.label}`);
   }
-  return { ...group, label: group.label ?? 'Unspecified' };
+  return { ...group, label: group.label };
 });
+const heights = [
+  { label: 'High', profiles: ['SA', 'URSA', 'MT3'], path: 'M5 40 L13 7 Q30 12 48 5 L57 40Z' },
+  { label: 'Mid', profiles: ['OEM-Topre'], path: 'M5 40 L11 15 Q30 20 50 13 L57 40Z' },
+  { label: 'Mid-Low', profiles: ['Cherry-CYL', 'Cherry-Clone', 'DCX', 'DCS', 'MTNU'], path: 'M5 40 L10 21 Q30 26 51 19 L57 40Z' },
+  { label: 'Low', profiles: ['DOYS', 'PBS', 'KAM', 'KLP', 'CLP', 'PFF', 'LAK', 'LCK', 'nSA', 'MBK', 'CFX', 'OEM-ULP'],
+    path: 'M5 40 L8 27 Q30 32 53 25 L57 40Z' },
+].map(({ label, profiles, path }) => {
+  const groups = allGroups.filter(group => profiles.includes(group.label));
+  return { label, path, groups, count: groups.reduce((total, group) => total + group.records.length, 0) };
+});
+for (const group of allGroups) {
+  if (heights.filter(height => height.groups.includes(group)).length !== 1) {
+    throw new Error(`Expected exactly one height for Keycap profile: ${group.label}`);
+  }
+}
 const keycapViews = [
   { id: 'all', label: 'All', count: allRecords.length, groups: allGroups },
   ...keycapArchiveViews(manifest).map(({ view, query, id, label }) => {
@@ -50,6 +66,10 @@ const keycapViews = [
       : [{ label: null, records }];
     if (groupField === 'colors[]') {
       groups = [{ label: null, records: [...new Set(groups.flatMap(group => group.records))] }];
+    }
+    const members = groups.flatMap(group => group.records);
+    if (members.length !== records.length || new Set(members).size !== records.length) {
+      throw new Error(`Invalid Keycap membership: ${view.id}`);
     }
     return {
       id,
@@ -69,8 +89,8 @@ const keycapViews = [
     </section>
     <div class="archive-catalog-layout">
       <ArchiveSidebar label="Keycap navigation" searchLabel="Search keycaps">
-        <details class="keycap-collections" data-archive-disclosure open>
-          <summary>Collection</summary>
+        <details class="keycap-collections k-disclosure" data-archive-disclosure open>
+          <summary>Collection <span data-current-collection>All</span></summary>
           <div class="keycap-filter-bar">
             <p aria-hidden="true">Collection</p>
             <ArchiveViewTabs id="keycap" label="Keycap collections" parameter="collection" views={keycapViews} orientation="vertical" />
@@ -81,6 +101,7 @@ const keycapViews = [
       <div class="keycap-panels archive-catalog-main archive-catalog-gallery">
         {keycapViews.map((view, index) => {
           const deferred = index !== 0;
+          const profiles = new Set(view.groups.flatMap(group => group.records.map(record => record.profile)));
           const Content = deferred ? 'template' : 'div';
           return (
             <section
@@ -94,23 +115,58 @@ const keycapViews = [
               <Content data-archive-panel-content={deferred ? '' : undefined}>
                 <p class="visually-hidden" aria-live="polite" aria-atomic="true">Results: <span data-archive-search-count>{view.count}</span></p>
                 <p class="keycap-empty" data-archive-search-empty hidden={view.count > 0}>No matching keycaps.</p>
-                {view.groups.map((group) => {
-                  const Group = group.label ? 'details' : 'div';
-                  return (
-                    <Group class="keycap-view-group kl-gallery-scope" data-archive-group open={group.label ? true : undefined}>
-                      {group.label && <summary><h2>{group.label}</h2><span class="keycap-group-count">{group.records.length}</span></summary>}
-                      <div {...galleryAttributes('archive', 'gallery-grid')}>
-                        {group.records.map((gallery) => (
-                          <GalleryCard
-                            gallery={gallery}
-                            headingLevel={group.label ? 3 : 2}
-                            showProfile={(titleCounts.get(gallery.title) ?? 0) > 1}
-                          />
-                        ))}
+                {view.id === 'all' ? heights.filter(height => height.count).map(height => (
+                  <section class="height-band" data-archive-group>
+                    <h2>
+                      <svg width="44" height="36" viewBox="0 0 62 48" aria-hidden="true" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" fill="none">
+                        <path d={height.path} />
+                        <path d="M5 40H57" opacity=".5" />
+                        <path d="M25 40v4m12-4v4" />
+                      </svg>
+                      {height.label} <small>{height.count}</small>
+                    </h2>
+                    <div class="profiles">
+                      {height.groups.map(group => (
+                        <button type="button" class="k-disclosure-toggle" data-ui="disclosure"
+                          aria-expanded="false" aria-controls={`profile-${group.label}`}>
+                          {group.label}<small class="k-count">{group.records.length}</small>
+                        </button>
+                      ))}
+                    </div>
+                    {height.groups.map(group => (
+                      <div class="profile-results kl-gallery-scope" data-archive-group>
+                        <div id={`profile-${group.label}`} hidden>
+                          <h3>{group.label}</h3>
+                          <div {...galleryAttributes('archive', 'gallery-grid')}>
+                            {group.records.map(gallery => (
+                              <GalleryCard gallery={gallery} headingLevel={3} showProfile={(titleCounts.get(gallery.title) ?? 0) > 1} />
+                            ))}
+                          </div>
+                        </div>
                       </div>
-                    </Group>
-                  );
-                })}
+                    ))}
+                  </section>
+                )) : (
+                  <div class="kl-gallery-scope">
+                    <h2 class="collection-title">
+                      {view.label} <small>{view.count}</small>
+                      {profiles.size === 1 && <small class="single-profile">{[...profiles][0]}</small>}
+                    </h2>
+                    {view.groups.length > 1 && (
+                      <ArchiveFacet name={view.id} label={`Filter ${view.label}`} totalCount={view.count}
+                        groups={view.groups.map((group, index) => ({
+                          id: String(index), label: group.label ?? 'Unspecified', count: group.records.length,
+                        }))}
+                        inline hideLegend filterCards />
+                    )}
+                    <div {...galleryAttributes('archive', 'gallery-grid')}>
+                      {view.groups.map((group, index) => group.records.map(gallery => (
+                        <GalleryCard gallery={gallery} headingLevel={3} facet={String(index)}
+                          showProfile={(titleCounts.get(gallery.title) ?? 0) > 1} />
+                      )))}
+                    </div>
+                  </div>
+                )}
               </Content>
             </section>
           );
@@ -120,28 +176,108 @@ const keycapViews = [
   </div>
 </SiteLayout>
 
-<style>
-  .keycap-collections { min-width: 0; }
-  .keycap-collections > summary { display: none; }
-  .keycap-filter-bar > p { margin: 0 0 4px; font-size: 13px; font-weight: 680; }
+<script>
+  const directory = document.querySelector<HTMLElement>('#keycap-panel-all')!;
+  const search = document.querySelector<HTMLInputElement>('[data-archive-search]')!;
+  const menu = document.querySelector<HTMLDetailsElement>('.keycap-collections')!;
+  const toggles = directory.querySelectorAll<HTMLButtonElement>('[aria-controls]');
+  function renderDirectory() {
+    const searching = Boolean(search.value.trim());
+    directory.toggleAttribute('data-searching', searching);
+    for (const toggle of toggles) {
+      const id = toggle.getAttribute('aria-controls')!;
+      const expanded = searching || history.state?.keycapProfile === id;
+      toggle.setAttribute('aria-expanded', String(expanded));
+      document.getElementById(id)!.hidden = !expanded;
+    }
+    const selected = menu.querySelector('[aria-selected="true"] span')!;
+    menu.querySelector('[data-current-collection]')!.textContent = selected.textContent;
+  }
+  for (const toggle of toggles) {
+    toggle.addEventListener('click', () => {
+      const keycapProfile = toggle.getAttribute('aria-expanded') === 'true' ? null : toggle.getAttribute('aria-controls');
+      history.replaceState({ ...history.state, keycapProfile }, '');
+      renderDirectory();
+      toggle.scrollIntoView({ block: 'nearest' });
+    });
+  }
+  menu.addEventListener('click', event => {
+    if (event.target instanceof Element && event.target.closest('[role="tab"]') && matchMedia('(max-width: 660px)').matches) {
+      menu.open = false;
+      menu.querySelector('summary')!.focus();
+    }
+  });
+  menu.addEventListener('keylog:archive-view-change', renderDirectory);
+  search.addEventListener('input', renderDirectory);
+  // Native form restoration can follow the initial archive filter pass.
+  window.addEventListener('pageshow', () => {
+    requestAnimationFrame(() => menu.dispatchEvent(new Event('keylog:archive-view-change', { bubbles: true })));
+  });
+  renderDirectory();
+</script>
 
+<style>
+  .keycap-collections { min-width: 0; padding-bottom: 14px; border-bottom: 1px solid var(--k-rule); }
+  .keycap-collections > summary { display: none; }
+  .keycap-filter-bar > p { margin: 0 0 4px; font-size: 14px; font-weight: 680; }
+  .keycap-empty { margin: 24px 0 0; color: var(--k-muted); }
+  .keycap-panels { container-type: inline-size; }
+  .height-band {
+    display: grid;
+    grid-template-columns: 188px minmax(0, 1fr);
+    column-gap: 26px;
+    padding-block: 21px;
+    border-bottom: 1px solid var(--k-rule);
+  }
+  .height-band:first-of-type { padding-top: 5px; }
+  h2 {
+    display: flex;
+    align-items: center;
+    align-self: start;
+    gap: 10px;
+    min-height: 44px;
+    margin: 0;
+    font-size: 21px;
+    letter-spacing: -.038em;
+  }
+  h2 small { font-size: 15px; font-weight: 450; letter-spacing: normal; color: var(--k-muted); font-variant-numeric: tabular-nums; }
+  .collection-title { padding-block: 9px 16px; border-bottom: 1px solid var(--k-rule); margin-bottom: 12px; flex-wrap: wrap; }
+  .single-profile { margin-left: auto; }
+  .profiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px 16px; }
+  .profile-results { grid-column: 1 / -1; }
+  .profile-results > div { padding-block: 24px 8px; }
+  .profile-results h3 { display: none; margin: 0 0 12px; font-size: 16px; }
+  [data-searching] .profiles, [data-searching] .height-band h2 small { display: none; }
+  [data-searching] h3 { display: block; }
+
+  @container (max-width: 920px) {
+    .height-band { grid-template-columns: 150px minmax(0, 1fr); column-gap: 12px; padding-block: 16px; }
+    h2 { gap: 7px; font-size: 20px; }
+    svg { width: 34px; }
+    .profiles { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 10px; }
+  }
+  @container (max-width: 620px) {
+    .height-band { grid-template-columns: minmax(0, 1fr); padding-block: 6px 8px; }
+    .height-band:first-of-type { padding-top: 0; }
+    h2 { min-height: 40px; font-size: 18px; }
+  }
+  @container (max-width: 460px) {
+    .profiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 661px) and (max-width: 1080px) {
+    .archive-catalog-layout { grid-template-columns: 172px minmax(0, 1fr); gap: 30px; }
+  }
   @media (max-width: 660px) {
-    .keycap-collections > summary { display: flex; }
+    .keycap-collections { padding-bottom: 0; }
+    .keycap-collections > summary { display: flex; width: 100%; }
+    [data-current-collection] { margin-left: auto; font-size: 14px; }
     .keycap-filter-bar { padding-block: 8px; }
     .keycap-filter-bar > p { display: none; }
+    .keycap-filter-bar :global(.k-tabs) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .archive-catalog-heading { padding-block: 16px; }
+    .archive-catalog-layout { padding-top: 6px; gap: 5px; }
   }
-
-  .keycap-empty { margin: 24px 0 0; color: var(--k-muted); }
-
-  .keycap-view-group + .keycap-view-group {
-    margin-block-start: var(--k-section-space);
+  @media (max-width: 335px) {
+    .keycap-filter-bar :global(.k-tabs) { grid-template-columns: minmax(0, 1fr); }
   }
-
-  h2 {
-    margin: 0;
-    font-size: 18px;
-    font-weight: 650;
-  }
-
-  .keycap-group-count { color: var(--k-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 </style>

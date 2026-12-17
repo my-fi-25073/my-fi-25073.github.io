@@ -191,6 +191,22 @@ img { display: block; max-width: 100%; }
 .k-filter-option:is(:has(input:checked), [aria-current]), .k-filter-option:hover { color: var(--k-ink); }
 .k-filter-option:is(:has(input:checked), [aria-current]) { border-left-color: var(--k-ink); font-weight: var(--k-weight-strong); }
 .k-filter-option:has(input:focus-visible) { outline: var(--k-focus-width) solid var(--k-focus); outline-offset: -2px; }
+.k-count { color: var(--k-muted); font-size: var(--k-type-caption); font-weight: var(--k-weight-body); font-variant-numeric: tabular-nums; }
+.k-tab:has(.k-count), .k-disclosure-toggle:has(.k-count) { display: flex; align-items: center; gap: var(--k-space-2); overflow-wrap: anywhere; }
+.k-tab .k-count, .k-disclosure-toggle .k-count { margin-inline-start: auto; }
+.k-disclosure-toggle:has(.k-count) { width: 100%; min-height: var(--k-control-height); padding-inline: var(--k-space-2); font-size: var(--k-type-control); font-weight: 550; }
+.k-disclosure-toggle:has(.k-count)::before { order: 1; margin-inline-end: var(--k-space-1); }
+.k-disclosure-toggle:has(.k-count)[aria-expanded="true"] { background: var(--k-selected-bg); box-shadow: inset 2px 0 var(--k-ink); font-weight: var(--k-weight-strong); }
+.k-filter-inline { padding: 0; border: 0; }
+.k-filter-inline .k-filter-options { display: flex; flex-wrap: wrap; column-gap: var(--k-space-3); }
+.k-filter-inline .k-filter-option { padding-inline: var(--k-space-1); border: 0; border-bottom: 2px solid transparent; overflow-wrap: anywhere; }
+.k-filter-inline .k-filter-option:has(input:checked) { border-bottom-color: var(--k-ink); }
+@media (hover: hover) {
+  :is(.k-tab, .k-disclosure-toggle):has(.k-count):hover, .k-filter-inline .k-filter-option:hover { background: var(--k-surface); }
+}
+@media (max-width: 480px) {
+  .k-disclosure-toggle:has(.k-count) { min-height: var(--k-space-10); gap: var(--k-space-1); padding-inline: var(--k-space-1); font-size: 13px; }
+}
 
 .k-button[aria-busy="true"]:not(:has(.k-button-progress))::before { content: ''; flex: none; width: var(--k-button-progress-size); height: var(--k-button-progress-size); border: 1.5px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: button-progress var(--k-button-progress-duration) linear infinite; }
 @media (prefers-reduced-motion: reduce) { .k-button[aria-busy="true"]::before { animation: none; } }

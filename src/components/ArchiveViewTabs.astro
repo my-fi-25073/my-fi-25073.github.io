@@ -3,7 +3,7 @@ interface Props {
   id: string;
   label: string;
   parameter: string;
-  views: Array<{ id: string; label: string; aliases?: string[] }>;
+  views: Array<{ id: string; label: string; aliases?: string[]; count?: number }>;
   orientation?: 'horizontal' | 'vertical';
 }
 
@@ -26,7 +26,8 @@ if (!initialView || new Set(views.map((view) => view.id)).size !== views.length)
       data-view-id={view.id}
       data-view-aliases={view.aliases?.join(' ')}
     >
-      {view.label}
+      <span>{view.label}</span>
+      {view.count !== undefined && <small class="k-count">{view.count}</small>}
     </button>
   ))}
 </div>
