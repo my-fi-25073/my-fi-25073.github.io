@@ -63,12 +63,13 @@ const maxMonthCount = Math.max(...months.map((month) => month.records.length), 1
 const axisStep = Math.max(1, Math.ceil(maxMonthCount / 3));
 const axisMax = axisStep * 3;
 const ticks = [axisMax, axisStep * 2, axisStep, 0];
-const timeline = activeMonths.map((month) => {
+const fullDate = new Intl.DateTimeFormat('en', { dateStyle: 'long', timeZone: 'UTC' });
+const timeline = activeMonths.toReversed().map((month) => {
   const dates = Map.groupBy(month.records, (record) => {
     if (!record.lastBuiltAt) throw new Error(`Recap build has no date: ${record.slug}`);
     return record.lastBuiltAt;
   });
-  return { ...month, days: [...dates].toSorted(([left], [right]) => left.localeCompare(right)) };
+  return { ...month, days: [...dates].toSorted(([left], [right]) => right.localeCompare(left)) };
 });
 ---
 
@@ -106,7 +107,10 @@ const timeline = activeMonths.map((month) => {
               <ol class="recap-dates">
                 {days.map(([date, keyboards]) => (
                   <li class="recap-date" data-archive-group>
-                    <time datetime={date}>{Number(date.slice(8, 10))}</time>
+                    <time datetime={date} aria-label={fullDate.format(new Date(date))} tabindex="0">
+                      <span class="recap-date-month" aria-hidden="true">{label}.</span>
+                      <span>{Number(date.slice(8, 10))}</span>
+                    </time>
                     <div class="recap-date-builds kl-gallery-scope"><div {...galleryAttributes('timeline')}>
                       {keyboards.map((keyboard) => {
                         const entry = entryBySlug.get(keyboard.slug);
@@ -192,11 +196,21 @@ const timeline = activeMonths.map((month) => {
   .recap-cover h1 { position: relative; z-index: 1; }
   .recap-cover-2024 img { object-position: 50% 57%; }
   .recap-cover-2026 img { object-position: 50% 44%; }
-  .recap-builds { --timeline-label-width: 5.25rem; --timeline-rule: var(--k-rule); }
+  .recap-builds {
+    --timeline-label-width: 5.25rem;
+    --timeline-rule: var(--k-rule);
+    --month-height: clamp(44px, 5vw, 60px);
+  }
   .recap-month { padding-bottom: clamp(26px, 4vw, 52px); }
   .recap-month h2 {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    height: var(--month-height);
     margin: 0;
-    padding-bottom: 12px;
+    background: var(--k-canvas);
     border-bottom: 1px solid var(--timeline-rule);
     font-size: clamp(1.25rem, 2.5vw, 1.875rem);
     letter-spacing: -.045em;
@@ -207,14 +221,24 @@ const timeline = activeMonths.map((month) => {
     grid-template-columns: var(--timeline-label-width) minmax(0, 1fr);
   }
   .recap-date time {
-    position: relative;
+    position: sticky;
+    top: var(--month-height);
+    align-self: start;
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-end;
+    gap: .3em;
+    white-space: nowrap;
     padding-top: 18px;
     padding-inline-end: 12px;
-    border-inline-end: 1px solid var(--timeline-rule);
     color: var(--k-muted);
     font-size: .8125rem;
     font-weight: 650;
     font-variant-numeric: tabular-nums;
+  }
+  .recap-date-month { font-weight: 500; }
+  @media (hover: hover) and (pointer: fine) and (min-width: 661px) {
+    .recap-date:not(:hover):not(:focus-within) .recap-date-month { opacity: 0; }
   }
   .recap-date time::after {
     content: '';
@@ -228,11 +252,12 @@ const timeline = activeMonths.map((month) => {
     background: var(--k-ink);
   }
   .recap-date-builds {
+    border-inline-start: 1px solid var(--timeline-rule);
     padding: 16px 0 24px clamp(14px, 2.6vw, 34px);
   }
   .recap-date:last-child .recap-date-builds { padding-bottom: 0; }
   @media (max-width: 660px) {
-    .recap-builds { --timeline-label-width: 3.25rem; }
+    .recap-builds { --timeline-label-width: 4.25rem; }
   }
   .recap-year-nav .recap-year-links {
     display: grid;

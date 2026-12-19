@@ -12,7 +12,6 @@ import {
   navigationLabel,
   recordsForCollectionView,
   recordsGroupedByField,
-  requiredCollectionView,
   type CollectionManifest,
 } from '../../lib/collection-views';
 
@@ -25,33 +24,48 @@ for (const entry of entries) {
   titleCounts.set(entry.title, (titleCounts.get(entry.title) ?? 0) + 1);
 }
 const allRecords = recordsForCollectionView(entries, manifest, 'keycap-collections');
-const profileGroup = requiredCollectionView(manifest, 'keycap-collections').query.group;
-if (profileGroup?.field !== 'profile' || !profileGroup.order?.length) {
-  throw new Error('Missing Keycap profile grouping.');
+const familyOrder = [
+  ['GMK', 'Cherry-CYL'],
+  ['GMK', 'MTNU'],
+  ['Cherry', 'Cherry-CYL'],
+  ['Hammerworks', 'Cherry-CYL'],
+  ['SP', 'DCS'],
+  ['SP', 'SA'],
+  ['Drop', 'MT3'],
+  ['Drop', 'DCX'],
+  ['Keyreative', 'KLP'],
+  ['Keyreative', 'PBS'],
+  ['Keyreative', 'KAM'],
+  ['Keyreative', 'PFF'],
+  ['Keyreative', 'MBK'],
+  ['Keyreative', 'URSA'],
+  ['Keyreative', 'Cherry-Clone'],
+  ['RDW', 'Cherry-Clone'],
+  ['XMI', 'Cherry-Clone'],
+  ['PBTFans', 'Cherry-Clone'],
+  ['LMK', 'Cherry-Clone'],
+  ['SneakBox', 'Cherry-Clone'],
+  ['Kailh', 'OEM-ULP'],
+  ['Chosfox', 'LAK'],
+  ['Chosfox', 'LCK'],
+  ['Chosfox', 'CFX'],
+  ['Deadline', 'DOYS'],
+  ['KeyTok', 'nSA'],
+  ['Topre', 'OEM-Topre'],
+  ['KBDFans', 'OEM-Topre'],
+  ['JLC', 'KLP'],
+  ['JLC', 'CLP'],
+  ['Others', 'KLP'],
+];
+function familyRank(record: typeof allRecords[number]) {
+  const rank = familyOrder.findIndex(([maker, profile]) =>
+    maker === record.manufacturer && profile === record.profile);
+  return rank < 0 ? familyOrder.length : rank;
 }
-const allGroups = recordsGroupedByField(allRecords, 'profile', profileGroup.order).map((group) => {
-  if (!group.label || !profileGroup.order!.includes(group.label)) {
-    throw new Error(`Unknown Keycap profile: ${group.label}`);
-  }
-  return { ...group, label: group.label };
-});
-const heights = [
-  { label: 'High', profiles: ['SA', 'URSA', 'MT3'], path: 'M5 40 L13 7 Q30 12 48 5 L57 40Z' },
-  { label: 'Mid', profiles: ['OEM-Topre'], path: 'M5 40 L11 15 Q30 20 50 13 L57 40Z' },
-  { label: 'Mid-Low', profiles: ['Cherry-CYL', 'Cherry-Clone', 'DCX', 'DCS', 'MTNU'], path: 'M5 40 L10 21 Q30 26 51 19 L57 40Z' },
-  { label: 'Low', profiles: ['DOYS', 'PBS', 'KAM', 'KLP', 'CLP', 'PFF', 'LAK', 'LCK', 'nSA', 'MBK', 'CFX', 'OEM-ULP'],
-    path: 'M5 40 L8 27 Q30 32 53 25 L57 40Z' },
-].map(({ label, profiles, path }) => {
-  const groups = allGroups.filter(group => profiles.includes(group.label));
-  return { label, path, groups, count: groups.reduce((total, group) => total + group.records.length, 0) };
-});
-for (const group of allGroups) {
-  if (heights.filter(height => height.groups.includes(group)).length !== 1) {
-    throw new Error(`Expected exactly one height for Keycap profile: ${group.label}`);
-  }
-}
+// Stable sort preserves the collection order within each family and among new combinations.
+allRecords.sort((a, b) => familyRank(a) - familyRank(b));
 const keycapViews = [
-  { id: 'all', label: 'All', count: allRecords.length, groups: allGroups },
+  { id: 'all', label: 'All', count: allRecords.length, groups: [{ label: null, records: allRecords }] },
   ...keycapArchiveViews(manifest).map(({ view, query, id, label }) => {
     const groupRule = query.group;
     if (query.entityKind !== 'keycap_series' || (groupRule && (
@@ -115,58 +129,25 @@ const keycapViews = [
               <Content data-archive-panel-content={deferred ? '' : undefined}>
                 <p class="visually-hidden" aria-live="polite" aria-atomic="true">Results: <span data-archive-search-count>{view.count}</span></p>
                 <p class="keycap-empty" data-archive-search-empty hidden={view.count > 0}>No matching keycaps.</p>
-                {view.id === 'all' ? heights.filter(height => height.count).map(height => (
-                  <section class="height-band" data-archive-group>
-                    <h2>
-                      <svg width="44" height="36" viewBox="0 0 62 48" aria-hidden="true" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" fill="none">
-                        <path d={height.path} />
-                        <path d="M5 40H57" opacity=".5" />
-                        <path d="M25 40v4m12-4v4" />
-                      </svg>
-                      {height.label} <small>{height.count}</small>
-                    </h2>
-                    <div class="profiles">
-                      {height.groups.map(group => (
-                        <button type="button" class="k-disclosure-toggle" data-ui="disclosure"
-                          aria-expanded="false" aria-controls={`profile-${group.label}`}>
-                          {group.label}<small class="k-count">{group.records.length}</small>
-                        </button>
-                      ))}
-                    </div>
-                    {height.groups.map(group => (
-                      <div class="profile-results kl-gallery-scope" data-archive-group>
-                        <div id={`profile-${group.label}`} hidden>
-                          <h3>{group.label}</h3>
-                          <div {...galleryAttributes('archive', 'gallery-grid')}>
-                            {group.records.map(gallery => (
-                              <GalleryCard gallery={gallery} headingLevel={3} showProfile={(titleCounts.get(gallery.title) ?? 0) > 1} />
-                            ))}
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </section>
-                )) : (
-                  <div class="kl-gallery-scope">
-                    <h2 class="collection-title">
-                      {view.label} <small>{view.count}</small>
-                      {profiles.size === 1 && <small class="single-profile">{[...profiles][0]}</small>}
-                    </h2>
-                    {view.groups.length > 1 && (
-                      <ArchiveFacet name={view.id} label={`Filter ${view.label}`} totalCount={view.count}
-                        groups={view.groups.map((group, index) => ({
-                          id: String(index), label: group.label ?? 'Unspecified', count: group.records.length,
-                        }))}
-                        inline hideLegend filterCards />
-                    )}
-                    <div {...galleryAttributes('archive', 'gallery-grid')}>
-                      {view.groups.map((group, index) => group.records.map(gallery => (
-                        <GalleryCard gallery={gallery} headingLevel={3} facet={String(index)}
-                          showProfile={(titleCounts.get(gallery.title) ?? 0) > 1} />
-                      )))}
-                    </div>
+                <div class="kl-gallery-scope">
+                  <h2 class="collection-title">
+                    {view.label} <small>{view.count}</small>
+                    {profiles.size === 1 && <small class="single-profile">{[...profiles][0]}</small>}
+                  </h2>
+                  {view.groups.length > 1 && (
+                    <ArchiveFacet name={view.id} label={`Filter ${view.label}`} totalCount={view.count}
+                      groups={view.groups.map((group, index) => ({
+                        id: String(index), label: group.label ?? 'Unspecified', count: group.records.length,
+                      }))}
+                      inline hideLegend filterCards />
+                  )}
+                  <div {...galleryAttributes('archive', 'gallery-grid')}>
+                    {view.groups.map((group, index) => group.records.map(gallery => (
+                      <GalleryCard gallery={gallery} headingLevel={3} facet={deferred ? String(index) : undefined}
+                        showProfile={(titleCounts.get(gallery.title) ?? 0) > 1} />
+                    )))}
                   </div>
-                )}
+                </div>
               </Content>
             </section>
           );
@@ -177,29 +158,10 @@ const keycapViews = [
 </SiteLayout>
 
 <script>
-  const directory = document.querySelector<HTMLElement>('#keycap-panel-all')!;
-  const search = document.querySelector<HTMLInputElement>('[data-archive-search]')!;
   const menu = document.querySelector<HTMLDetailsElement>('.keycap-collections')!;
-  const toggles = directory.querySelectorAll<HTMLButtonElement>('[aria-controls]');
-  function renderDirectory() {
-    const searching = Boolean(search.value.trim());
-    directory.toggleAttribute('data-searching', searching);
-    for (const toggle of toggles) {
-      const id = toggle.getAttribute('aria-controls')!;
-      const expanded = searching || history.state?.keycapProfile === id;
-      toggle.setAttribute('aria-expanded', String(expanded));
-      document.getElementById(id)!.hidden = !expanded;
-    }
+  function updateCollectionLabel() {
     const selected = menu.querySelector('[aria-selected="true"] span')!;
     menu.querySelector('[data-current-collection]')!.textContent = selected.textContent;
-  }
-  for (const toggle of toggles) {
-    toggle.addEventListener('click', () => {
-      const keycapProfile = toggle.getAttribute('aria-expanded') === 'true' ? null : toggle.getAttribute('aria-controls');
-      history.replaceState({ ...history.state, keycapProfile }, '');
-      renderDirectory();
-      toggle.scrollIntoView({ block: 'nearest' });
-    });
   }
   menu.addEventListener('click', event => {
     if (event.target instanceof Element && event.target.closest('[role="tab"]') && matchMedia('(max-width: 660px)').matches) {
@@ -207,13 +169,12 @@ const keycapViews = [
       menu.querySelector('summary')!.focus();
     }
   });
-  menu.addEventListener('keylog:archive-view-change', renderDirectory);
-  search.addEventListener('input', renderDirectory);
+  menu.addEventListener('keylog:archive-view-change', updateCollectionLabel);
   // Native form restoration can follow the initial archive filter pass.
   window.addEventListener('pageshow', () => {
     requestAnimationFrame(() => menu.dispatchEvent(new Event('keylog:archive-view-change', { bubbles: true })));
   });
-  renderDirectory();
+  updateCollectionLabel();
 </script>
 
 <style>
@@ -222,14 +183,6 @@ const keycapViews = [
   .keycap-filter-bar > p { margin: 0 0 4px; font-size: 14px; font-weight: 680; }
   .keycap-empty { margin: 24px 0 0; color: var(--k-muted); }
   .keycap-panels { container-type: inline-size; }
-  .height-band {
-    display: grid;
-    grid-template-columns: 188px minmax(0, 1fr);
-    column-gap: 26px;
-    padding-block: 21px;
-    border-bottom: 1px solid var(--k-rule);
-  }
-  .height-band:first-of-type { padding-top: 5px; }
   h2 {
     display: flex;
     align-items: center;
@@ -243,26 +196,12 @@ const keycapViews = [
   h2 small { font-size: 15px; font-weight: 450; letter-spacing: normal; color: var(--k-muted); font-variant-numeric: tabular-nums; }
   .collection-title { padding-block: 9px 16px; border-bottom: 1px solid var(--k-rule); margin-bottom: 12px; flex-wrap: wrap; }
   .single-profile { margin-left: auto; }
-  .profiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px 16px; }
-  .profile-results { grid-column: 1 / -1; }
-  .profile-results > div { padding-block: 24px 8px; }
-  .profile-results h3 { display: none; margin: 0 0 12px; font-size: 16px; }
-  [data-searching] .profiles, [data-searching] .height-band h2 small { display: none; }
-  [data-searching] h3 { display: block; }
 
   @container (max-width: 920px) {
-    .height-band { grid-template-columns: 150px minmax(0, 1fr); column-gap: 12px; padding-block: 16px; }
     h2 { gap: 7px; font-size: 20px; }
-    svg { width: 34px; }
-    .profiles { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 10px; }
   }
   @container (max-width: 620px) {
-    .height-band { grid-template-columns: minmax(0, 1fr); padding-block: 6px 8px; }
-    .height-band:first-of-type { padding-top: 0; }
     h2 { min-height: 40px; font-size: 18px; }
-  }
-  @container (max-width: 460px) {
-    .profiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (min-width: 661px) and (max-width: 1080px) {
     .archive-catalog-layout { grid-template-columns: 172px minmax(0, 1fr); gap: 30px; }
