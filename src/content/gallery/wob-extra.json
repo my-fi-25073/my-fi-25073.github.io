@@ -280,6 +280,24 @@
       "presentation": "photo",
       "galleryVariants": [
         {
+          "src": "/media/wob-extra/series-29c66d87ff9c001c-gallery-0-15a2a2a64f29-6x5-extended-v5-card.webp",
+          "width": 648,
+          "height": 540
+        }
+      ],
+      "variants": [
+        {
+          "src": "/media/wob-extra/series-29c66d87ff9c001c-gallery-0-15a2a2a64f29-6x5-extended-v5-native.webp",
+          "width": 1470,
+          "height": 1225
+        }
+      ]
+    },
+    {
+      "alt": "WoB Extra Images 1",
+      "presentation": "photo",
+      "galleryVariants": [
+        {
           "src": "/media/wob-extra/series-29c66d87ff9c001c-source-gallery-0-e2360e613634-gallery-6x5-4a91bf04def1-640.webp",
           "width": 640,
           "height": 533

@@ -302,6 +302,7 @@ export const wholeSeriesArtwork = new Set([
   '73dd0fbeb7b3', // LCK Retro
   '5e31feedfdc7', // NuPhy Coast
   '8ce065b18235', // MBK Engage
+  '15a2a2a64f29', // WoB Extra
 ]);
 
 /** Apply the series-list crop to the primary photo only. */

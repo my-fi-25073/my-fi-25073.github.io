@@ -72,7 +72,7 @@ const presets = requiredCollectionView(manifest, 'keyboard-all').view.projection
             const entry = entryBySlug.get(keyboard.slug);
             if (!entry) throw new Error(`Keyboard entry is missing: ${keyboard.slug}`);
             const groups = groupIdsForRecord(keyboard, manifest, filterViewIds);
-            return <KeyboardCard keyboard={entry.data} groups={groups} headingLevel={label ? 3 : 2} />;
+            return <KeyboardCard keyboard={entry.data} comparison={[]} groups={groups} headingLevel={label ? 3 : 2} />;
           })}
         </div>
       </section>
