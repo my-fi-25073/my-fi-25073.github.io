@@ -191,6 +191,50 @@ img { display: block; max-width: 100%; }
 .k-filter-option:is(:has(input:checked), [aria-current]), .k-filter-option:hover { color: var(--k-ink); }
 .k-filter-option:is(:has(input:checked), [aria-current]) { border-left-color: var(--k-ink); font-weight: var(--k-weight-strong); }
 .k-filter-option:has(input:focus-visible) { outline: var(--k-focus-width) solid var(--k-focus); outline-offset: -2px; }
+.k-filter-option[data-variant="highlight"] {
+  grid-template-columns: auto 1fr;
+  align-content: center;
+  gap: .4em .75em;
+  border: 0;
+  border-top: 1px solid var(--k-rule);
+  padding: .7em 0 .7em clamp(11px, 1.5vw, 28px);
+  font-size: clamp(11.5px, 1.48vw, 18px);
+}
+.k-filter-option[data-variant="highlight"]:has(:checked)::before {
+  content: "";
+  position: absolute;
+  inset: 14% auto 14% 0;
+  width: 2px;
+  background: var(--k-ink);
+}
+.k-filter-option[data-variant="highlight"] time {
+  min-width: 3.55em;
+  border-right: 1px solid var(--k-rule);
+  padding-right: .65em;
+  color: var(--k-muted);
+  font-weight: var(--k-weight-body);
+}
+.k-filter-option[data-variant="highlight"] small { font-size: inherit; }
+.k-filter-option[data-variant="highlight"] strong {
+  grid-column: 1 / -1;
+  font-size: clamp(14px, 2.3vw, 25px);
+  line-height: 1.22;
+  letter-spacing: -.031em;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.k-filter-option[data-variant="highlight"]:has(:checked) strong { font-weight: var(--k-weight-strong); }
+@media (max-width: 620px) {
+  .k-filter-option[data-variant="highlight"] {
+    grid-template-columns: 52px 1fr;
+    gap: 2px 6px;
+    min-height: 50px;
+    padding: 6px 0 6px 12px;
+    font-size: 12px;
+  }
+  .k-filter-option[data-variant="highlight"] time { grid-row: 1 / 3; border: 0; }
+  .k-filter-option[data-variant="highlight"] strong { grid-column: 2; font-size: 15px; }
+}
 .k-count { color: var(--k-muted); font-size: var(--k-type-caption); font-weight: var(--k-weight-body); font-variant-numeric: tabular-nums; }
 .k-tab:has(.k-count), .k-disclosure-toggle:has(.k-count) { display: flex; align-items: center; gap: var(--k-space-2); overflow-wrap: anywhere; }
 .k-tab .k-count, .k-disclosure-toggle .k-count { margin-inline-start: auto; }

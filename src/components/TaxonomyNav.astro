@@ -1,8 +1,6 @@
 ---
-import collectionData from '../data/collections.json';
-import type { CollectionManifest } from '../lib/collection-views';
+import { navigation } from '../lib/navigation';
 
-const items = (collectionData as CollectionManifest).navigation;
 const pathname = Astro.url.pathname;
 const section = pathname.split('/')[1];
 const current = section === 'gallery' ? 'keycaps' : section || 'home';
@@ -10,7 +8,7 @@ const current = section === 'gallery' ? 'keycaps' : section || 'home';
 
 <nav class="taxonomy" aria-label="Main navigation">
   <ul>
-    {items.map((item) => (
+    {navigation.map((item) => (
       <li>
         <a
           class:list={['taxonomy-item', 'k-tab', { 'is-current': current === item.id }]}

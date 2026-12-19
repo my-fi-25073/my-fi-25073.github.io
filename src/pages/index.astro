@@ -6,12 +6,9 @@ import smallHero from '../assets/keylog-hero-800.avif';
 import mediumHero from '../assets/keylog-hero-1600.avif';
 import largeHero from '../assets/keylog-hero-2400.avif';
 
-const archiveIds = ['keyboards', 'keycaps', 'switches', 'pcbs', 'photolog', 'recap'];
-const archives = archiveIds.map((id) => {
-  const item = collectionData.navigation.find((entry) => entry.id === id);
-  if (!item) throw new Error(`Missing Home navigation for ${id}`);
-  return item;
-});
+import { navigation } from '../lib/navigation';
+
+const archives = navigation.filter(({ id }) => id !== 'home');
 const sources = [smallHero, mediumHero, largeHero]
   .map(({ src, width }) => `${src} ${width}w`).join(', ');
 ---

@@ -1,7 +1,7 @@
 ---
-import { galleryAttributes } from '../../public/ui/gallery.mjs';
+import { galleryImage, galleryAttributes } from '../../public/ui/gallery.mjs';
 import { getCollection } from 'astro:content';
-import ArchiveSidebar from './ArchiveSidebar.astro';
+import ArchiveSearch from './ArchiveSearch.astro';
 import KeyboardCard from './KeyboardCard.astro';
 import collectionData from '../data/collections.json';
 import SiteLayout from '../layouts/SiteLayout.astro';
@@ -12,6 +12,7 @@ import cover2025 from '../assets/recap-2025-1600.avif';
 import cover2026Small from '../assets/recap-2026-768.avif';
 import cover2026 from '../assets/recap-2026-1600.avif';
 import {
+  groupsWithCounts,
   recordsForCollectionView,
   requiredCollectionView,
   type CollectionManifest,
@@ -59,10 +60,10 @@ const months = Array.from({ length: 12 }, (_, index) => {
   };
 });
 const activeMonths = months.filter((month) => month.records.length > 0);
-const maxMonthCount = Math.max(...months.map((month) => month.records.length), 1);
-const axisStep = Math.max(1, Math.ceil(maxMonthCount / 3));
-const axisMax = axisStep * 3;
-const ticks = [axisMax, axisStep * 2, axisStep, 0];
+const structures = groupsWithCounts(records, manifest, ['keyboard-structures']);
+if (months.reduce((total, month) => total + month.records.length, 0) !== records.length) {
+  throw new Error(`Missing or invalid build month for Recap ${year}`);
+}
 const fullDate = new Intl.DateTimeFormat('en', { dateStyle: 'long', timeZone: 'UTC' });
 const timeline = activeMonths.toReversed().map((month) => {
   const dates = Map.groupBy(month.records, (record) => {
@@ -71,131 +72,261 @@ const timeline = activeMonths.toReversed().map((month) => {
   });
   return { ...month, days: [...dates].toSorted(([left], [right]) => right.localeCompare(left)) };
 });
+const days = timeline.flatMap(month => month.days);
+const latest = days.at(0);
+const first = days.at(-1);
+const peakCount = Math.max(1, ...days.map(([, builds]) => builds.length));
+// Preserve both endpoints when a different day shares the peak. Days are newest first.
+const peaks = days.filter(([, builds]) => peakCount > 1 && builds.length === peakCount);
+const peak = peaks.find(day => day !== first && day !== latest) ?? peaks[0];
+const shortDate = new Intl.DateTimeFormat('en', { month: 'short', day: '2-digit', timeZone: 'UTC' });
+const numberWords = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine'];
+const highlights = days.filter(day => day === first || day === latest || day === peak).map(day => {
+  const [date, builds] = day;
+  const count = builds.length;
+  const words = builds[0].title.split(' ');
+  const shared: string[] = [];
+  for (const word of words) {
+    if (builds.some(build => build.title.split(' ')[shared.length] !== word)) break;
+    shared.push(word);
+  }
+  const title = shared.join(' ') || builds.map(build => build.title).join(' · ');
+  const label = day === peak ? `${numberWords[count] ?? count} builds in one day`
+    : (day === first ? 'First build' : 'Latest build') + (count > 1 ? 's' : '');
+  const columns = Math.ceil(Math.sqrt(count));
+  return { date, title, label, selected: day === (peak ?? latest), builds, columns };
+});
 ---
 
 <SiteLayout title={isIndex ? recapTitle : `${year} Recap`} description={description}>
-  <div class="shell archive-catalog-shell" data-archive-filter>
-    <section class:list={['archive-catalog-heading', 'recap-heading', cover && 'recap-cover', cover && `recap-cover-${year}`]} aria-labelledby="recap-year-title">
+  <div class="shell recap">
+    <nav class="recap-year-links" aria-label="Year">
+      {annualLists.map(({ year: availableYear, records: annualRecords }) => (
+        <a class="k-tab" href={`/recap/${availableYear}/`} aria-current={availableYear === year ? 'page' : undefined}>
+          {availableYear}<small class="k-count">{annualRecords.length}</small>
+        </a>
+      ))}
+    </nav>
+    <header class:list={['recap-cover', `recap-cover-${year}`]}>
       {cover && (
         <img src={cover.large.src} srcset={`${cover.small.src} 768w, ${cover.large.src} 1600w`}
-          sizes="(max-width: 1440px) 94vw, 1328px" width={cover.large.width} height={cover.large.height}
+          sizes="(max-width: 1180px) 60vw, 702px" width={cover.large.width} height={cover.large.height}
           alt={cover.alt} fetchpriority="high" />
       )}
-      <h1 id="recap-year-title">{isIndex ? <span lang="en">{recapTitle}</span> : year}</h1>
-    </section>
-    <div class="archive-catalog-layout">
-      <ArchiveSidebar label="Recap navigation" searchLabel="Search builds">
-        <nav class="recap-year-nav" aria-label="Year">
-          <ul class="recap-year-links">
-            {annualLists.map(({ year: availableYear, records: annualRecords }) => (
-              <li>
-                <a class="k-filter-option"
-                  href={`/recap/${availableYear}/`}
-                  aria-current={availableYear === year ? 'page' : undefined}
-                ><span>{availableYear}<small>{annualRecords.length}</small></span></a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-      </ArchiveSidebar>
-      <div class="archive-catalog-main archive-catalog-gallery">
-        <p class="archive-search-empty" data-archive-search-empty hidden={records.length > 0}>No matching builds.</p>
-        <div class="recap-builds">
-          {timeline.map(({ month, label, days }) => (
-            <section class="recap-month" aria-labelledby={`month-${month}`} data-archive-group>
-              <h2 id={`month-${month}`}>{label}</h2>
-              <ol class="recap-dates">
-                {days.map(([date, keyboards]) => (
-                  <li class="recap-date" data-archive-group>
-                    <time datetime={date} aria-label={fullDate.format(new Date(date))} tabindex="0">
-                      <span class="recap-date-month" aria-hidden="true">{label}.</span>
-                      <span>{Number(date.slice(8, 10))}</span>
-                    </time>
-                    <div class="recap-date-builds kl-gallery-scope"><div {...galleryAttributes('timeline')}>
-                      {keyboards.map((keyboard) => {
-                        const entry = entryBySlug.get(keyboard.slug);
-                        if (!entry) throw new Error(`Keyboard entry is missing: ${keyboard.slug}`);
-                        return <KeyboardCard keyboard={entry.data} headingLevel={3} />;
-                      })}
-                    </div></div>
-                  </li>
-                ))}
-              </ol>
-            </section>
-          ))}
-        </div>
-
-  <section class="recap-chart" aria-labelledby="monthly-count-title">
-    <div class="section-heading">
-      <h2 id="monthly-count-title">Monthly builds</h2>
-    </div>
-    <div class="monthly-chart" aria-hidden="true">
-      <div class="chart-axis">
-        {ticks.map((tick) => <span>{tick}</span>)}
+      <h1>{year}<span class="visually-hidden"> {recapTitle}</span></h1>
+    </header>
+    <section class="summary pair" aria-labelledby="build-total">
+      <div class="structure">
+        <h2 id="build-total"><strong>{records.length}</strong> Builds</h2>
+        <dl>
+          {structures.map(({ label, count }) => <div><dt>{label}</dt><dd>{count}</dd></div>)}
+        </dl>
       </div>
-      <div class="chart-plot">
-        <div class="chart-guides">
-          {ticks.map(() => <span></span>)}
-        </div>
-        <div class="chart-columns">
+      <div class="recap-chart">
+        <h2 id="monthly-count-title">Builds by month</h2>
+        <ol aria-labelledby="monthly-count-title">
           {months.map(({ records, label }) => (
-            <div class="chart-month">
-              <div class="chart-track">
-                <div class="chart-bar" style={`--bar-height: ${records.length / axisMax * 100}%`}>
-                  <span>{records.length}</span>
-                </div>
-              </div>
-              <span class="chart-label">{label}</span>
-            </div>
+            <li>
+              <span class:list={{ 'visually-hidden': !records.length }}>{records.length}</span>
+              <i aria-hidden="true" style={`--count: ${records.length}`}></i>
+              <small class="chart-label">{label}</small>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
-    </div>
-    <table class="visually-hidden">
-      <caption class="visually-hidden">Monthly build counts for {year}</caption>
-      <thead><tr><th scope="col">month</th><th scope="col">Build</th></tr></thead>
-      <tbody>
-        {months.map((month) => (
-          <tr><th scope="row">{month.label}</th><td>{month.records.length}</td></tr>
+    </section>
+    {highlights.length > 0 && (
+      <section class="highlights pair" style={`--rows: ${highlights.length + 1}`} aria-labelledby="highlights-title">
+        <h2 id="highlights-title">Highlights</h2>
+        {highlights.map(({ date, title, label, selected, builds, columns }) => (
+          <div class="moment">
+            <label class="k-filter-option" data-variant="highlight">
+              <input type="radio" name="highlight" checked={selected} aria-controls={`photos-${date}`} />
+              <time datetime={date}>{shortDate.format(new Date(date))}</time>
+              <small>{label}</small>
+              <strong>{title}</strong>
+            </label>
+            <div class:list={['photos', { mosaic: builds.length === 5 }]} id={`photos-${date}`} style={`--columns: ${columns}`}>
+              {builds.map((build) => {
+                const photo = galleryImage(build.images[0], 'keyboard');
+                if (!photo?.src) throw new Error(`Missing highlight image: ${build.slug}`);
+                return (
+                  <a href={`/keyboards/${build.slug}/`} aria-label={build.title}>
+                    <img src={photo.src} srcset={photo.srcset} sizes="(max-width: 620px) 92vw, 620px"
+                      alt={build.title} width={photo.width} height={photo.height} />
+                  </a>
+                );
+              })}
+            </div>
+          </div>
         ))}
-      </tbody>
-    </table>
-  </section>
+      </section>
+    )}
+    <section class="all-builds" data-archive-filter aria-labelledby="all-title">
+      <div class="all-heading">
+        <h2 id="all-title">All builds</h2>
+        <ArchiveSearch label="Search builds" />
       </div>
-    </div>
+      <p class="archive-search-empty" data-archive-search-empty hidden={records.length > 0}>No matching builds.</p>
+      <div class="recap-builds">
+        {timeline.map(({ month, label, days }) => (
+          <section class="recap-month" aria-labelledby={`month-${month}`} data-archive-group>
+            <h2 id={`month-${month}`}>{label}</h2>
+            <ol class="recap-dates">
+              {days.map(([date, keyboards]) => (
+                <li class="recap-date" data-archive-group>
+                  <time datetime={date} aria-label={fullDate.format(new Date(date))} tabindex="0">
+                    <span class="recap-date-month" aria-hidden="true">{label}.</span>
+                    <span>{Number(date.slice(8, 10))}</span>
+                  </time>
+                  <div class="recap-date-builds kl-gallery-scope"><div {...galleryAttributes('timeline')}>
+                    {keyboards.map((keyboard) => {
+                      const entry = entryBySlug.get(keyboard.slug);
+                      if (!entry) throw new Error(`Keyboard entry is missing: ${keyboard.slug}`);
+                      return <KeyboardCard keyboard={entry.data} headingLevel={3} />;
+                    })}
+                  </div></div>
+                </li>
+              ))}
+            </ol>
+          </section>
+        ))}
+      </div>
+    </section>
   </div>
 </SiteLayout>
 
 <style>
-  .recap-heading { padding-top: clamp(22px, 3.4vw, 44px); }
-  .recap-cover {
-    position: relative;
-    display: grid;
-    align-content: end;
-    justify-content: start;
-    min-height: clamp(244px, 29vw, 424px);
-    margin-top: clamp(14px, 2.1vw, 32px);
-    padding-inline: clamp(16px, 3vw, 42px);
-    background: var(--k-ink);
-    color: #fff;
+  .recap {
+    --shell: calc(1096px + 2 * var(--page-gutter));
+    --space: clamp(16px, 3.3vw, 24px);
+    font-variant-numeric: tabular-nums;
   }
+  .recap-year-links { display: flex; gap: var(--k-space-6); overflow-x: auto; margin-block: 6px 12px; }
+  .recap-cover {
+    --shade: #232323;
+    container-type: inline-size;
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    aspect-ratio: 3.6;
+    background: var(--shade);
+    color: white;
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .recap-cover-2026 { --shade: #04244c; }
   .recap-cover img {
     position: absolute;
-    inset: 0;
-    width: 100%;
+    right: 0;
+    width: 64%;
     height: 100%;
     object-fit: cover;
-    object-position: 50% 53%;
+    object-position: center 59%;
+    z-index: -2;
   }
   .recap-cover::after {
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgb(0 0 0 / 78%), transparent 68%);
+    background: linear-gradient(90deg, color-mix(in srgb, var(--shade) 82%, black), var(--shade) 36%, transparent 58%);
+    z-index: -1;
   }
-  .recap-cover h1 { position: relative; z-index: 1; }
-  .recap-cover-2024 img { object-position: 50% 57%; }
-  .recap-cover-2026 img { object-position: 50% 44%; }
+  .recap-cover h1 { margin: 0 0 0 4.6%; font-size: 14.54cqw; line-height: 1; letter-spacing: -.08em; }
+  .recap h2 { font-size: clamp(16px, 2.15vw, 23px); font-weight: 650; line-height: 1.15; letter-spacing: -.035em; margin: 0; }
+  .pair {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    column-gap: clamp(18px, 3.4vw, 36px);
+    padding-block: var(--space);
+    border-block-start: 1px solid var(--k-ink);
+  }
+  .summary { margin-top: var(--space); align-items: center; }
+  .structure h2, .structure dl, .structure dl div { display: flex; align-items: baseline; }
+  .structure h2 { gap: clamp(8px, 1.4vw, 20px); }
+  .structure strong { font-size: clamp(48px, 7.7vw, 78px); font-weight: 650; line-height: .92; letter-spacing: -.07em; }
+  .structure dl {
+    margin: clamp(17px, 2.7vw, 34px) 0 0;
+    gap: 10px clamp(20px, 3.4vw, 42px);
+    flex-wrap: wrap;
+    font-size: clamp(13px, 1.7vw, 18px);
+    color: var(--k-muted);
+  }
+  .structure dl div { gap: .5em; }
+  .structure dd {
+    margin: 0;
+    order: -1;
+    font-size: clamp(20px, 2.6vw, 31px);
+    font-weight: 660;
+    letter-spacing: -.05em;
+    color: var(--k-ink);
+  }
+  .recap-chart ol {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 2px;
+    padding: 0;
+    margin: 6px 0 0;
+    list-style: none;
+  }
+  .recap-chart li { display: flex; flex-direction: column; justify-content: end; align-items: center; gap: 3px; }
+  .recap-chart span { font-size: clamp(11px, 1.32vw, 16px); font-weight: 600; }
+  .recap-chart i {
+    height: max(1px, calc(var(--count) * clamp(5px, .93vw, 9px)));
+    background: color-mix(in srgb, var(--k-ink) 32%, var(--k-muted));
+    width: 55%;
+    border-radius: 1px;
+  }
+  .recap-chart li:has(.visually-hidden) i { opacity: .6; }
+  .chart-label { color: var(--k-muted); font-size: clamp(10px, 1.23vw, 15px); letter-spacing: -.02em; margin-top: 3px; }
+  .highlights { grid-template-rows: auto; grid-auto-rows: 1fr; }
+  .highlights h2 { padding-bottom: clamp(10px, 1.8vw, 22px); }
+  .moment { display: contents; }
+  .moment label { grid-column: 1; }
+  .photos {
+    display: none;
+    grid-column: 2;
+    grid-row: 1 / span var(--rows);
+    grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: clamp(3px, .5vw, 8px);
+    width: 100%;
+    aspect-ratio: 1.44;
+    align-self: center;
+  }
+  .moment:has(:checked) .photos { display: grid; }
+  .photos a { position: relative; }
+  .photos img { position: absolute; width: 100%; height: 100%; object-fit: cover; border-radius: 2px; }
+  .photos:has(> :nth-child(2):last-child) img { object-fit: contain; }
+  .mosaic { grid-template-columns: repeat(6, 1fr); grid-template-rows: 3fr 2fr; }
+  .mosaic a { grid-column: span 2; }
+  .mosaic a:nth-child(-n+2) { grid-column: span 3; }
+  .all-heading {
+    border-top: 1px solid var(--k-ink);
+    padding-block: var(--space);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  @media (min-width: 1110px) {
+    .recap { --space: 20px; }
+  }
+  @media (max-width: 620px) {
+    .recap { --space: 13px; }
+    .pair { grid-template-columns: 100%; }
+    .summary { gap: 10px; }
+    .structure { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .structure dl { display: contents; }
+    .structure h2, .structure dl div { flex-direction: column; gap: 5px; font-size: clamp(12px, 3.5vw, 15px); }
+    .structure strong { font-size: clamp(35px, 10.25vw, 50px); }
+    .structure dd { font-size: clamp(23px, 6.85vw, 32px); }
+    .recap-chart { padding-top: 10px; border-top: 1px solid var(--k-rule); }
+    .chart-label { font-size: clamp(9px, 2.85vw, 12px); }
+    .highlights { grid-auto-rows: auto; }
+    .photos { grid-column: 1; grid-row: 2; margin-bottom: 8px; }
+    .all-heading :global(.archive-search) { width: 48%; }
+  }
   .recap-builds {
     --timeline-label-width: 5.25rem;
     --timeline-rule: var(--k-rule);
@@ -258,88 +389,5 @@ const timeline = activeMonths.toReversed().map((month) => {
   .recap-date:last-child .recap-date-builds { padding-bottom: 0; }
   @media (max-width: 660px) {
     .recap-builds { --timeline-label-width: 4.25rem; }
-  }
-  .recap-year-nav .recap-year-links {
-    display: grid;
-    gap: 0;
-    margin-top: 4px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--k-rule);
-  }
-
-  .monthly-chart {
-    --plot-height: clamp(124px, 15vw, 188px);
-    display: grid;
-    grid-template-columns: 1.5rem minmax(0, 1fr);
-    gap: clamp(4px, 1vw, 12px);
-    margin-top: 22px;
-    font-variant-numeric: tabular-nums;
-  }
-
-  .chart-axis,
-  .chart-guides {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    height: var(--plot-height);
-  }
-
-  .chart-axis span {
-    color: var(--k-muted);
-    font-size: .6875rem;
-    line-height: 0;
-    text-align: right;
-  }
-
-  .chart-plot { position: relative; }
-
-  .chart-guides {
-    position: absolute;
-    inset: 0 0 auto;
-    pointer-events: none;
-  }
-
-  .chart-guides span { border-top: 1px solid var(--k-rule); }
-  .chart-guides span:last-child { border-color: var(--k-muted); }
-
-  .chart-columns {
-    position: relative;
-    display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    text-align: center;
-  }
-
-  .chart-track {
-    display: flex;
-    align-items: end;
-    justify-content: center;
-    height: var(--plot-height);
-  }
-
-  .chart-bar {
-    position: relative;
-    width: min(56%, 40px);
-    height: var(--bar-height);
-    border-radius: 4px 4px 0 0;
-    background: #514537;
-  }
-
-  .chart-bar span {
-    position: absolute;
-    bottom: calc(100% + 4px);
-    left: 50%;
-    transform: translateX(-50%);
-    color: var(--k-ink);
-    font-size: .75rem;
-    font-weight: 640;
-    line-height: 1.2;
-  }
-
-  .chart-label {
-    display: block;
-    margin-top: 8px;
-    color: var(--k-muted);
-    font-size: clamp(.625rem, 1.5vw, .75rem);
-    white-space: nowrap;
   }
 </style>
